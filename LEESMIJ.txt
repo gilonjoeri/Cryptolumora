@@ -11,10 +11,9 @@ Wat zit er in dit pakket?
 Dezelfde bestanden staan ook in je GitHub-repository gilonjoeri/Cryptolumora.
 
 
-STAP 1 - Het domein cryptolumora.com registreren
-1. Ga naar de website van Telenet (of een andere domeinregistrar).
-2. Registreer cryptolumora.com.
-3. Bewaar je login: je hebt die nodig in stap 3.
+STAP 1 - Het domein cryptolumora.com
+Het domein is geregistreerd bij Easyhost (easyhost.be). De DNS staat ook bij Easyhost
+(naamservers ns1, ns2 en ns3.easyhost.be).
 
 
 STAP 2 - De site online zetten met GitHub Pages
@@ -33,14 +32,22 @@ Daarna:
 6. Zodra het domein werkt (stap 3), zet je "Enforce HTTPS" aan.
 
 
-STAP 3 - De DNS-instellingen bij je domein
-Log in bij Telenet (of je registrar), open de DNS-instellingen van cryptolumora.com en voeg toe:
-  Type A     naam @    waarde 185.199.108.153
-  Type A     naam @    waarde 185.199.109.153
-  Type A     naam @    waarde 185.199.110.153
-  Type A     naam @    waarde 185.199.111.153
-  Type CNAME naam www  waarde gilonjoeri.github.io
-Het kan tot 24 uur duren voor dit overal werkt.
+STAP 3 - De DNS-instellingen bij Easyhost
+Ga in Easyhost naar "Mijn producten" > "DNS & forwarding management" > "Manage DNS" (of
+"Beheer DNS") naast cryptolumora.com. Nu wijzen cryptolumora.com en www.cryptolumora.com
+naar de parkeerpagina van Easyhost (IP 217.21.190.175). Dat pas je zo aan:
+
+A-records (links "A-records"):
+  - Wijzig het bestaande A-record zonder naam (het hoofddomein) via de drie puntjes >
+    "Edit record" naar 185.199.108.153.
+  - Voeg met "+ Add" nog drie A-records toe, telkens met een LEEG naamveld:
+    185.199.109.153, 185.199.110.153 en 185.199.111.153.
+  - Verwijder het A-record met de naam "www" (drie puntjes rechts).
+CNAME-records (links "CNAME-records"):
+  - Klik "Add", naam: www, bestemming: gilonjoeri.github.io, TTL 3600 laten staan.
+MX-records: NIET aanraken (mx.mailprotect.be). Die zijn nodig voor je e-mail.
+
+Het duurt meestal 1 tot 4 uur voor de wijziging overal werkt.
 
 
 STAP 4 - Google AdSense
@@ -52,7 +59,8 @@ STAP 4 - Google AdSense
 
 
 STAP 5 - E-mailadres en colofon
-- Zorg dat info@cryptolumora.com werkt (bijvoorbeeld als doorstuuradres bij je registrar).
+- Zorg dat info@cryptolumora.com werkt: in Easyhost via "Mijn producten" > "E-mailhosting" >
+  "Beheer e-mail" > "Aliassen" > "Toevoegen", met als bestemming je eigen e-mailadres.
 - De colofon (pagina "Over ons") vermeldt nu alleen "CryptoLumora - Belgie - info@cryptolumora.com".
   Wil of moet je er je naam, adres of KBO-nummer bij? Laat het me weten, dan pas ik het aan in
   alle zes talen.
