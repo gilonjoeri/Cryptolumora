@@ -1,18 +1,20 @@
 ### 0
-Wochenüberblick
+Heute
 ### 1
-Diese Woche in Krypto
+Wochenüberblick
 ### 2
-Jeden Montag die wichtigsten Krypto-News, mit Quellen und was sie für Sie bedeuten.
+Diese Woche in Krypto
 ### 3
-Wir fassen die News in eigenen Worten zusammen und verlinken die Quellen. Das ist keine Kauf- oder Verkaufsempfehlung. Dollarbeträge stammen aus den Quellen.
+Jeden Montag die wichtigsten Krypto-News, mit Quellen und was sie für Sie bedeuten.
 ### 4
-Nach Thema filtern
+Wir fassen die News in eigenen Worten zusammen und verlinken die Quellen. Das ist keine Kauf- oder Verkaufsempfehlung. Dollarbeträge stammen aus den Quellen.
 ### 5
-Diese Woche in Krypto bei CryptoLumora
+Nach Thema filtern
 ### 6
-Termine
+Diese Woche in Krypto bei CryptoLumora
 ### 7
-Archiv
+Termine
 ### 8
+Archiv
+### 9
 Frühere Überblicke erscheinen hier.

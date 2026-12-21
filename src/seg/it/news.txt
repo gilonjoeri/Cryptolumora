@@ -1,18 +1,20 @@
 ### 0
-Riepilogo settimanale
+Oggi
 ### 1
-Questa settimana nelle cripto
+Riepilogo settimanale
 ### 2
-Ogni lunedì le notizie cripto più importanti, con le fonti e cosa significano per te.
+Questa settimana nelle cripto
 ### 3
-Riassumiamo le notizie con parole nostre e rimandiamo alle fonti. Non è un consiglio di acquisto o vendita. Gli importi in dollari sono quelli riportati dalle fonti.
+Ogni lunedì le notizie cripto più importanti, con le fonti e cosa significano per te.
 ### 4
-Filtra per tema
+Riassumiamo le notizie con parole nostre e rimandiamo alle fonti. Non è un consiglio di acquisto o vendita. Gli importi in dollari sono quelli riportati dalle fonti.
 ### 5
-Questa settimana nelle cripto su CryptoLumora
+Filtra per tema
 ### 6
-Agenda
+Questa settimana nelle cripto su CryptoLumora
 ### 7
-Archivio
+Agenda
 ### 8
+Archivio
+### 9
 Qui compaiono i riepiloghi precedenti.

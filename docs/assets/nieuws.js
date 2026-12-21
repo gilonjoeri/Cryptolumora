@@ -12,7 +12,25 @@
     return weeks.find(w => wkId(w) === h) || weeks.find(w => w.items.some(it => CB.slug(it.titel) === h)) || weeks[0];
   };
 
+  const renderDaily = () => {
+    const d = window.CB_DAG, wrap = $('d-wrap');
+    if (!d || !wrap) return;
+    wrap.hidden = false;
+    $('d-k').textContent = `${L('Vandaag', 'Today', 'Aujourd’hui', 'Hoy', 'Heute', 'Oggi')} · ${d.datum}`;
+    $('d-h').textContent = d.titel;
+    $('d-kort').textContent = d.kort;
+    $('d-figs').innerHTML = (d.cijfers || []).map(c => `<div><small>${esc(c.label)}</small><b>${esc(c.waarde)}</b><span>${esc(c.sub)}</span></div>`).join('');
+    $('d-list').innerHTML = (d.items || []).filter(CB.forMe).map(it => `<article class="art">
+        <span class="tag ${esc(it.cat)}">${esc(CB.cat(it.cat))}</span>${it.land ? `<span class="tag land">${esc(CB.landName(it.land))}</span>` : ''}
+        <h2>${esc(it.titel)}</h2>
+        <p>${esc(it.tekst)}</p>
+        <div class="why"><b>${L('Wat betekent dit voor jou?', 'What does this mean for you?', 'Qu’est-ce que cela signifie pour vous ?', '¿Qué significa para ti?', 'Was bedeutet das für Sie?', 'Cosa significa per te?')}</b>${esc(it.waarom)}</div>
+        <div class="src">${L('Bronnen', 'Sources', 'Sources', 'Fuentes', 'Quellen', 'Fonti')}: ${it.bronnen.map(b => `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.naam)}</a>`).join(' · ')}</div>
+      </article>`).join('');
+  };
+
   const render = () => {
+    renderDaily();
     const w = pickWeek();
     if (!w) { $('n-list').innerHTML = `<p>${L('Nog geen weekoverzicht beschikbaar.', 'No weekly round-up available yet.', 'Pas encore de résumé hebdomadaire.', 'Todavía no hay resumen semanal.', 'Noch kein Wochenüberblick verfügbar.', 'Nessun riepilogo settimanale disponibile.')}</p>`; return; }
     $('n-k').textContent = `${WK} ${w.week} · ${w.periode} · ${L('gepubliceerd', 'published', 'publié le', 'publicado el', 'veröffentlicht am', 'pubblicato il')} ${w.gepubliceerd}`;

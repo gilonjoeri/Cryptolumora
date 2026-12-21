@@ -1,18 +1,20 @@
 ### 0
-Résumé hebdomadaire
+Aujourd'hui
 ### 1
-Cette semaine dans la crypto
+Résumé hebdomadaire
 ### 2
-Chaque lundi, l'actualité crypto la plus importante, avec les sources et ce que cela signifie pour vous.
+Cette semaine dans la crypto
 ### 3
-Nous résumons l'actualité avec nos propres mots et renvoyons vers les sources. Ce n'est pas un conseil d'achat ou de vente. Les montants en dollars sont ceux des sources.
+Chaque lundi, l'actualité crypto la plus importante, avec les sources et ce que cela signifie pour vous.
 ### 4
-Filtrer par thème
+Nous résumons l'actualité avec nos propres mots et renvoyons vers les sources. Ce n'est pas un conseil d'achat ou de vente. Les montants en dollars sont ceux des sources.
 ### 5
-Cette semaine dans la crypto sur CryptoLumora
+Filtrer par thème
 ### 6
-Agenda
+Cette semaine dans la crypto sur CryptoLumora
 ### 7
-Archives
+Agenda
 ### 8
+Archives
+### 9
 Les résumés précédents apparaissent ici.
