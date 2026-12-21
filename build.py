@@ -487,7 +487,8 @@ def footer(p, lang):
         if i == 2:
             items.append(f'<li><button class="linkish" type="button" data-consent>{tx["consent"]}</button></li>')
         cols.append(f'<div><h4>{h}</h4><ul>{"".join(items)}</ul></div>')
-    data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in DATA(lang))
+    data_files = DATA(lang) + ([f"daily-{lang}.js"] if p["key"] == "news" else [])
+    data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in data_files)
     scripts = "".join(f'<script src="{pre}assets/{j}"></script>\n' for j in p["js"])
     return f"""</main>
 <footer class="foot"><div class="wrap">

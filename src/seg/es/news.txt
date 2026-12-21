@@ -1,18 +1,20 @@
 ### 0
-Resumen semanal
+Hoy
 ### 1
-Esta semana en cripto
+Resumen semanal
 ### 2
-Cada lunes, las noticias cripto más importantes, con fuentes y lo que significan para ti.
+Esta semana en cripto
 ### 3
-Resumimos las noticias con nuestras propias palabras y enlazamos a las fuentes. No es un consejo de compra o venta. Los importes en dólares son los que dan las fuentes.
+Cada lunes, las noticias cripto más importantes, con fuentes y lo que significan para ti.
 ### 4
-Filtrar por tema
+Resumimos las noticias con nuestras propias palabras y enlazamos a las fuentes. No es un consejo de compra o venta. Los importes en dólares son los que dan las fuentes.
 ### 5
-Esta semana en cripto en CryptoLumora
+Filtrar por tema
 ### 6
-Agenda
+Esta semana en cripto en CryptoLumora
 ### 7
-Archivo
+Agenda
 ### 8
+Archivo
+### 9
 Aquí aparecen los resúmenes anteriores.

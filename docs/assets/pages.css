@@ -173,6 +173,10 @@ body[data-page=news] .nfigs div{background:rgb(255 255 255/.1);border:1px solid 
 body[data-page=news] .nfigs small{display:block;font-size:14px;color:rgb(255 255 255/.8);font-weight:700}
 body[data-page=news] .nfigs b{display:block;font-size:clamp(22px,2.4vw,28px);margin:2px 0}
 body[data-page=news] .nfigs span{font-size:13.5px;color:rgb(255 255 255/.8)}
+body[data-page=news] .dband{padding-bottom:0}
+body[data-page=news] .dband .nfigs div{background:var(--card);border-color:var(--line)}
+body[data-page=news] .dband .nfigs small{color:var(--muted)}
+body[data-page=news] .dband .nfigs span{color:var(--muted)}
 body[data-page=news] .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 body[data-page=news] .filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 14.5px Arial,Helvetica,sans-serif;cursor:pointer}
 body[data-page=news] .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
