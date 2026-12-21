@@ -1,0 +1,65 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Seguimiento</div>
+<h1>Mi cartera cripto</h1>
+<p class="lead">Lleva el control de lo que tienes, de cuánto vale hoy y de lo diversificado que estás. Todo queda privado en tu navegador: no vemos ni guardamos nada.</p>
+<div class="pf-top">
+<div><small>Valor actual</small><b id="p-waarde">—</b></div>
+<div><small>Invertido</small><b id="p-inleg">—</b></div>
+<div><small>Ganancia o pérdida</small><b id="p-wv">—</b></div>
+<div><small>Si la cripto cae un 60 %</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Añadir una moneda</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Moneda</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Número de monedas</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Precio de compra por moneda (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Añadir</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Cancelar</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Ejemplo</span><span class="small muted">Son posiciones inventadas para mostrar cómo funciona.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Borrar el ejemplo</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Moneda</th><th scope="col" class="num">Cantidad</th><th scope="col" class="num">Precio de compra</th><th scope="col" class="num">Precio actual</th><th scope="col" class="num">Valor</th><th scope="col" class="num">Ganancia / pérdida</th><th scope="col"><span class="sr">Acciones</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Copiar los datos como copia de seguridad</button> <button class="btn ghost" type="button" id="p-wis">Borrarlo todo</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Distribución</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Añade monedas para ver tu distribución.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Control de diversificación</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">Tus ahorros e inversiones totales en euros (opcional)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="Por ejemplo 40000"></div>
+<p class="small muted" style="margin:10px 0 0">Este control describe los riesgos de tu distribución. No es un consejo para comprar o vender nada.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Por qué importa tanto diversificar</h2>
+<p>Una sola moneda puede perder casi todo su valor en poco tiempo. En mayo de 2022, TerraUSD y LUNA se hundieron en pocos días y se evaporaron decenas de miles de millones de dólares. En noviembre de 2022 quebró la plataforma FTX y sus clientes no pudieron acceder a su dinero durante meses. Quien lo tenía todo en una moneda o en una plataforma lo perdió todo de golpe.</p>
+<p>Diversificar limita el daño de un solo revés, pero no protege de una caída de todo el mercado: en un desplome, casi todas las monedas caen a la vez. Por eso este control también mira qué parte de tu patrimonio total está en cripto. Lee más en <a href="estrategias.html">estrategias</a> y <a href="riesgos.html">riesgos</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Deshacer</button></div>

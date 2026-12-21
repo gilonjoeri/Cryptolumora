@@ -1,0 +1,128 @@
+### 0
+Guía de España · actualizada en diciembre de 2026
+### 1
+Cripto en España: comprar, normas e impuestos
+### 2
+En España, las ganancias cripto forman parte de las rentas del ahorro y tributan del 19 al 30 %. Incluso cambiar una moneda por otra cuenta como una venta. Así funciona, cómo comprar con seguridad y qué hay que declarar.
+### 3
+Cripto en España: comprar, normas e impuestos
+### 4
+Tipos de la base del ahorro
+### 5
+Impuesto sobre las ganancias cripto en 2026
+### 6
+[1]Hasta 6.000 €[/1][2]19 %[/2]
+### 7
+[1]De 6.000 a 50.000 €[/1][2]21 %[/2]
+### 8
+[1]De 50.000 a 200.000 €[/1][2]23 %[/2]
+### 9
+[1]De 200.000 a 300.000 €[/1][2]27 %[/2]
+### 10
+[1]Más de 300.000 €[/1][2]30 %[/2]
+### 11
+Capítulos
+### 12
+[1]Comprar con seguridad[/1][2]Normas y supervisión[/2][3]Impuestos[/3][4]Calculadora[/4][5]Declaración[/5][6]Fuentes[/6]
+### 13
+Comprar cripto en España, paso a paso
+### 14
+[1]Elige una plataforma con licencia MiCA.[/1] Desde el 1 de julio de 2026 ya no basta con estar inscrito en el Banco de España: las plataformas necesitan una licencia europea MiCA. Consulta el registro de ESMA y las advertencias de la CNMV.
+### 15
+[1]Abre una cuenta y verifica tu identidad.[/1] Es obligatorio por ley. Una plataforma que no comprueba tu identidad no trabaja según las normas europeas.
+### 16
+[1]Ingresa un importe pequeño.[/1] Normalmente por transferencia, Bizum o tarjeta. Empieza con poco para aprender sin arriesgar mucho.
+### 17
+[1]Mira todos los costes.[/1] Las comisiones de compraventa, el diferencial y las comisiones de retirada pueden sumar varios puntos porcentuales en importes pequeños.
+### 18
+[1]Decide dónde guardar tu cripto.[/1] En la plataforma es fácil; en tu propio monedero tienes más control y más responsabilidad. Lee la explicación sobre [2]monederos y custodia[/2].
+### 19
+[1]Apunta cada operación.[/1] Fecha, importe, precio y comisiones, también los cambios entre monedas. Los necesitarás para tu declaración.
+### 20
+[1]No hay garantía de depósitos.[/1] El Fondo de Garantía de Depósitos no cubre la cripto. Si una plataforma quiebra, solo recuperas tus monedas si estaban separadas del dinero de la plataforma, como exige MiCA.
+### 21
+Normas y supervisión
+### 22
+MiCA: la ley cripto de la UE
+### 23
+El reglamento europeo MiCA se aplica plenamente desde el 30 de diciembre de 2024. Las plataformas necesitan licencia, deben separar los activos de los clientes, dar información clara y proteger a sus clientes frente al abuso de mercado. En España el periodo transitorio terminó el 1 de julio de 2026 y se cerró el antiguo registro de proveedores cripto del Banco de España.
+### 24
+La CNMV
+### 25
+La Comisión Nacional del Mercado de Valores (CNMV) concede las licencias MiCA en España, supervisa la publicidad de cripto y publica advertencias sobre entidades no autorizadas. La publicidad de cripto debe llevar una advertencia de riesgo clara.
+### 26
+Impuestos sobre la cripto
+### 27
+Para los particulares, las ganancias con cripto son ganancias patrimoniales. Se suman a tus otras rentas del ahorro, como intereses y dividendos, y tributan con los tipos de la base del ahorro: del 19 % hasta el 30 % para la parte que supera los 300.000 €.
+### 28
+¿Cuándo pagas impuestos?
+### 29
+cuando vendes cripto por euros;
+### 30
+cuando cambias cripto por otra cripto: en España es una permuta que tributa;
+### 31
+cuando pagas un producto o servicio con cripto.
+### 32
+Tener cripto no tributa en el IRPF. Para saber qué monedas has vendido, España usa el método FIFO: las primeras monedas que compraste son las primeras que vendes.
+### 33
+Pérdidas
+### 34
+Las pérdidas se pueden compensar con otras ganancias patrimoniales y, en parte, con otras rentas del ahorro. Lo que sobre se puede compensar en los cuatro años siguientes.
+### 35
+Impuesto sobre el Patrimonio
+### 36
+La cripto cuenta para el Impuesto sobre el Patrimonio y el impuesto de solidaridad de las grandes fortunas. La mayoría de la gente queda por debajo de los mínimos, que varían según la comunidad autónoma.
+### 37
+Un partido político ha propuesto gravar las ganancias cripto mucho más, hasta un 47 %. Es solo una propuesta, no una ley.
+### 38
+Calculadora: ¿cuánto pagas por tu ganancia cripto?
+### 39
+Una estimación simplificada para 2026, sin diferencias autonómicas. Introduce los importes en euros.
+### 40
+[1]Ganancia cripto neta este año[/1][2/]
+### 41
+[1]Otras rentas del ahorro (intereses, dividendos, ganancias)[/1][2/]
+### 42
+[1]Base del ahorro[/1][2]—[/2]
+### 43
+[1]Impuesto por tu ganancia cripto[/1][2]—[/2]
+### 44
+[1]Tipo medio sobre la cripto[/1][2]—[/2]
+### 45
+[1]Tipo más alto alcanzado[/1][2]—[/2]
+### 46
+Verde: lo que te queda de tu ganancia. Rojo: impuestos. Importes de ejemplo ya rellenados. Es una estimación, no asesoramiento fiscal.
+### 47
+Declaración e información
+### 48
+[1]Decláralo tú mismo.[/1] Incluye cada venta y cada permuta en tu declaración de la renta (IRPF), en el apartado de ganancias por transmisión de monedas virtuales.
+### 49
+[1]Cripto en el extranjero: modelo 721.[/1] Si a 31 de diciembre tienes más de 50.000 € en cripto en proveedores fuera de España, debes declararlo en el modelo 721.
+### 50
+[1]Hacienda lo ve.[/1] Las plataformas informan a la Agencia Tributaria y, con las normas europeas DAC8, las plataformas cripto de toda Europa transmiten datos de sus clientes desde 2026.
+### 51
+[1]El staking, los préstamos y los airdrops[/1] pueden tributar de otra forma, por ejemplo como rendimientos del capital. Si tienes dudas, pregunta a un asesor fiscal.
+### 52
+Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Para tu caso, consulta a la Agencia Tributaria o a un asesor fiscal.
+### 53
+Fuentes
+### 54
+[1]Agencia Tributaria – monedas virtuales y modelo 721[/1]
+### 55
+[1]CNMV – criptoactivos, MiCA y advertencias[/1]
+### 56
+[1]INCIBE – línea de ayuda en ciberseguridad 017[/1]
+### 57
+[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
+### 58
+En resumen
+### 59
+Del 19 al 30 % sobre las ganancias cripto.
+### 60
+Los cambios entre monedas también tributan.
+### 61
+FIFO: lo primero que entra es lo primero que sale.
+### 62
+Modelo 721 si tienes más de 50.000 € fuera.
+### 63
+Elige una plataforma con licencia MiCA.

@@ -1,0 +1,134 @@
+### 0
+Europese gids · bijgewerkt in december 2026
+### 1
+Crypto in Europa: de regels die overal gelden
+### 2
+Waar je ook woont in de EU, dezelfde cryptowet beschermt je: MiCA. Ook de belastingdiensten wisselen cryptogegevens uit volgens dezelfde regels. Dit betekent het voor jou, en zo verschillen de belastingen per land.
+### 3
+Crypto in Europa: de regels die overal gelden
+### 4
+Belangrijke data van de Europese cryptoregels
+### 5
+De Europese cryptowet
+### 6
+MiCA
+### 7
+[1]Volledig van kracht sinds[/1][2]30 dec. 2024[/2]
+### 8
+[1]Overgangsperiodes afgelopen[/1][2]Uiterlijk 1 juli 2026[/2]
+### 9
+[1]Travel rule[/1][2]Sinds 30 dec. 2024[/2]
+### 10
+[1]Melding aan de fiscus (DAC8)[/1][2]Vanaf 2026[/2]
+### 11
+[1]Depositogarantie voor crypto[/1][2]Geen[/2]
+### 12
+Hoofdstukken
+### 13
+[1]MiCA[/1][2]Een platform controleren[/2][3]Travel rule[/3][4]DAC8[/4][5]Belastingen per land[/5][6]Bronnen[/6]
+### 14
+MiCA: één cryptowet voor de hele EU
+### 15
+De verordening over markten in cryptoactiva (MiCA) geldt volledig sinds 30 december 2024. Ze is gelijk in alle 27 EU-landen, en ook Noorwegen, IJsland en Liechtenstein passen ze toe.
+### 16
+[1]Een vergunning voor elk platform.[/1] Beurzen, brokers en bewaarders hebben een vergunning nodig van een nationale toezichthouder. Daarmee mogen ze klanten in de hele EU bedienen.
+### 17
+[1]Je munten apart bewaard.[/1] Vergunde platformen moeten het vermogen van klanten gescheiden houden van hun eigen geld, zodat het bij een faillissement niet verdwijnt.
+### 18
+[1]Duidelijke informatie.[/1] Elke nieuwe munt heeft een whitepaper nodig met de belangrijkste risico's, en reclame moet eerlijk zijn en mag niet misleiden.
+### 19
+[1]Regels voor stablecoins.[/1] Uitgevers van stablecoins hebben een vergunning en voldoende reserves nodig.
+### 20
+[1]Marktmisbruik is verboden.[/1] Handel met voorkennis en koersmanipulatie zijn strafbaar.
+### 21
+De overgangsperiodes voor bestaande platformen liepen uiterlijk af op 1 juli 2026. Sindsdien mag een platform zonder MiCA-vergunning geen klanten in de EU meer bedienen.
+### 22
+[1]MiCA maakt crypto niet veilig.[/1] Het beschermt je tegen slechte platformen, niet tegen koersdalingen. Nergens in de EU bestaat er een depositogarantie voor crypto.
+### 23
+Zo controleer je een platform
+### 24
+[1]Zoek het op in het ESMA-register.[/1] De Europese toezichthouder ESMA houdt een openbaar register bij van alle vergunde cryptoaanbieders.
+### 25
+[1]Controleer de exacte naam en website.[/1] Oplichters kopiëren de namen van echte platformen. Vergelijk het webadres met dat in het register.
+### 26
+[1]Bekijk de waarschuwingslijst van de toezichthouder in je land.[/1] De meeste toezichthouders publiceren lijsten van aanbieders zonder vergunning.
+### 27
+[1]Let op sancties.[/1] De EU kan platformen verbieden; in december 2026 legde ze KuCoin Global een transactieverbod op.
+### 28
+De travel rule
+### 29
+Sinds 30 december 2024 gaat bij elke cryptoverzending tussen platformen de naam van verzender en ontvanger mee, net als bij een bankoverschrijving. Stuur je meer dan € 1.000 naar of van je eigen wallet, dan kan het platform vragen te bewijzen dat die wallet van jou is.
+### 30
+DAC8: de fiscus ziet je crypto
+### 31
+Door de Europese richtlijn DAC8 verzamelen cryptoplatformen sinds 1 januari 2026 informatie over hun klanten en geven ze die door aan de belastingdiensten. Die wisselen ze onderling uit, zodat ook een platform in een ander EU-land aan jouw land rapporteert. De eerste meldingen, over 2026, worden in 2027 verstuurd. Anoniem handelen op een Europees platform is daarmee zo goed als voorbij.
+### 32
+Belastingen per land
+### 33
+Belastingen op crypto zijn niet Europees: elk land heeft eigen regels. Een overzicht voor 2026:
+### 34
+Land
+### 35
+Hoe crypto belast wordt
+### 36
+Gids
+### 37
+België
+### 38
+10% op winsten boven een jaarlijkse vrijstelling van € 10.000
+### 39
+[1]Lees meer[/1]
+### 40
+Nederland
+### 41
+Box 3: 36% over een forfaitair rendement van 6,00% op je vermogen
+### 42
+[1]Lees meer[/1]
+### 43
+Frankrijk
+### 44
+31,4% flat tax als je verkoopt voor euro's
+### 45
+[1]Lees meer (Engels)[/1]
+### 46
+Spanje
+### 47
+19 tot 30% op winsten, ruilen inbegrepen
+### 48
+[1]Lees meer (Engels)[/1]
+### 49
+Duitsland
+### 50
+Belastingvrij na een jaar; daarvoor je persoonlijke tarief
+### 51
+[1]Lees meer (Engels)[/1]
+### 52
+Italië
+### 53
+33% op winsten, zonder vrijstelling
+### 54
+[1]Lees meer (Engels)[/1]
+### 55
+Woon je in een ander land? Zoek de regels op bij je belastingdienst of vraag het een belastingadviseur. Je kiest je land bovenaan elke pagina.
+### 56
+Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Regels en data kunnen nog veranderen.
+### 57
+Bronnen
+### 58
+[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
+### 59
+[1]EUR-Lex – Verordening (EU) 2023/1114 (MiCA)[/1]
+### 60
+[1]Europese Commissie – DAC8 en fiscale transparantie[/1]
+### 61
+In het kort
+### 62
+MiCA geldt in de hele EU.
+### 63
+Gebruik alleen platformen met een vergunning.
+### 64
+Controleer het ESMA-register.
+### 65
+De fiscus krijgt je gegevens.
+### 66
+Belastingen verschillen per land.

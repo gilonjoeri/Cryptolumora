@@ -1,0 +1,57 @@
+<section class="khead">
+<div class="wrap">
+<div class="kicker">Markets</div>
+<h1>Crypto prices in euro</h1>
+<p class="lead">The 50 largest cryptocurrencies, updated live. Star coins to follow them in your watchlist. Your choices stay in your own browser.</p>
+<div class="stats">
+<div class="stat"><small>Total market cap</small><b id="s-cap">—</b><span id="s-cap2">all cryptocurrencies combined</span></div>
+<div class="stat"><small>Bitcoin share</small><b id="s-dom">—</b><span>of the total market cap</span></div>
+<div class="stat"><small>Market sentiment</small><b id="s-fng">—</b><div class="gauge" aria-hidden="true"><i id="s-fng-i" style="left:50%"></i></div><span>Fear &amp; Greed index (0 = extreme fear, 100 = extreme greed)</span></div>
+</div>
+<p class="small muted" id="k-src">Loading prices…</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:10px">
+<div class="wrap">
+<div class="bar">
+<div class="grow"><label for="k-zoek">Search a coin</label><input id="k-zoek" type="search" placeholder="For example bitcoin or SOL" autocomplete="off"></div>
+<div><label for="k-sort">Sort by</label><select id="k-sort"><option value="cap">Market cap</option><option value="ch24">Biggest rise 24h</option><option value="ch24a">Biggest fall 24h</option><option value="ch7">Biggest rise 7 days</option><option value="price">Price</option><option value="name">Name</option></select></div>
+<div class="tabs" role="group" aria-label="View"><button type="button" id="t-all" aria-pressed="true">All coins</button><button type="button" id="t-fav" aria-pressed="false">Watchlist</button></div>
+</div>
+<div class="scroll">
+<table class="mt stack">
+<thead><tr><th scope="col"><span class="sr">Follow</span></th><th scope="col">#</th><th scope="col">Coin</th><th scope="col" class="num">Price</th><th scope="col" class="num">24 hours</th><th scope="col" class="num">7 days</th><th scope="col" class="num">Market cap</th><th scope="col">Last 7 days</th></tr></thead>
+<tbody id="k-body"><tr><td colspan="8" class="muted">Loading prices…</td></tr></tbody>
+</table>
+</div>
+<p class="small muted" style="margin-top:14px">Prices are indicative and can differ per platform. A star is not a recommendation: the watchlist is just a reminder.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<div class="card" style="margin-top:28px">
+<h2 style="font-size:24px">Convert: crypto and euro</h2>
+<div class="conv">
+<div><label for="c-bedrag">Amount</label><input id="c-bedrag" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+<div><label for="c-richting">Direction</label><select id="c-richting"><option value="e2c">Euro to coin</option><option value="c2e">Coin to euro</option></select></div>
+<div><label for="c-munt">Coin</label><select id="c-munt"></select></div>
+<div><span class="small muted">Result</span><output id="c-uit" for="c-bedrag c-munt c-richting">—</output></div>
+</div>
+<p class="small muted" style="margin:8px 0 0">Platforms usually charge fees and a spread too, so you will get a little less than this amount.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>How to read these figures</h2>
+<h3>Market cap</h3>
+<p>The price of one coin times the number of coins in circulation. It tells you how big a project is, not whether it is a good investment. A low price per coin does not make a coin 'cheap': a one-cent coin with hundreds of billions of units can be valued higher than bitcoin.</p>
+<h3>Bitcoin share (dominance)</h3>
+<p>How much of the whole crypto market consists of bitcoin. When the share rises, investors often flee to the largest coin. When it falls, more money goes to other coins (altcoins), but that is no guarantee of gains.</p>
+<h3>Sentiment: fear and greed</h3>
+<p>The Fear &amp; Greed index combines price moves, volatility and social media, among other things, into a number from 0 to 100. It describes the mood; it predicts nothing. Extreme fear can last for weeks, as in December 2026.</p>
+<h3>24 hours and 7 days</h3>
+<p>The price change over that period. With crypto, swings of 5 to 10% in a single day are no exception, so don't look at the short term only.</p>
+</div>
+</section>

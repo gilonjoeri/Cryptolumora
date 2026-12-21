@@ -1,0 +1,57 @@
+<section class="khead">
+<div class="wrap">
+<div class="kicker">Marchés</div>
+<h1>Cours des cryptos en euros</h1>
+<p class="lead">Les 50 plus grandes cryptomonnaies, mises à jour en direct. Ajoutez une étoile pour suivre une crypto dans votre liste de suivi. Vos choix restent dans votre navigateur.</p>
+<div class="stats">
+<div class="stat"><small>Capitalisation totale</small><b id="s-cap">—</b><span id="s-cap2">toutes les cryptomonnaies réunies</span></div>
+<div class="stat"><small>Part du bitcoin</small><b id="s-dom">—</b><span>de la capitalisation totale</span></div>
+<div class="stat"><small>Sentiment du marché</small><b id="s-fng">—</b><div class="gauge" aria-hidden="true"><i id="s-fng-i" style="left:50%"></i></div><span>Indice Fear &amp; Greed (0 = peur extrême, 100 = avidité extrême)</span></div>
+</div>
+<p class="small muted" id="k-src">Chargement des cours…</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:10px">
+<div class="wrap">
+<div class="bar">
+<div class="grow"><label for="k-zoek">Chercher une crypto</label><input id="k-zoek" type="search" placeholder="Par exemple bitcoin ou SOL" autocomplete="off"></div>
+<div><label for="k-sort">Trier par</label><select id="k-sort"><option value="cap">Capitalisation</option><option value="ch24">Plus forte hausse 24 h</option><option value="ch24a">Plus forte baisse 24 h</option><option value="ch7">Plus forte hausse 7 jours</option><option value="price">Cours</option><option value="name">Nom</option></select></div>
+<div class="tabs" role="group" aria-label="Afficher"><button type="button" id="t-all" aria-pressed="true">Toutes les cryptos</button><button type="button" id="t-fav" aria-pressed="false">Liste de suivi</button></div>
+</div>
+<div class="scroll">
+<table class="mt stack">
+<thead><tr><th scope="col"><span class="sr">Suivre</span></th><th scope="col">#</th><th scope="col">Crypto</th><th scope="col" class="num">Cours</th><th scope="col" class="num">24 heures</th><th scope="col" class="num">7 jours</th><th scope="col" class="num">Capitalisation</th><th scope="col">7 derniers jours</th></tr></thead>
+<tbody id="k-body"><tr><td colspan="8" class="muted">Chargement des cours…</td></tr></tbody>
+</table>
+</div>
+<p class="small muted" style="margin-top:14px">Les cours sont indicatifs et peuvent varier selon la plateforme. Une étoile n'est pas une recommandation : la liste de suivi n'est qu'un aide-mémoire.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<div class="card" style="margin-top:28px">
+<h2 style="font-size:24px">Convertir : crypto et euro</h2>
+<div class="conv">
+<div><label for="c-bedrag">Montant</label><input id="c-bedrag" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+<div><label for="c-richting">Sens</label><select id="c-richting"><option value="e2c">Euro vers crypto</option><option value="c2e">Crypto vers euro</option></select></div>
+<div><label for="c-munt">Crypto</label><select id="c-munt"></select></div>
+<div><span class="small muted">Résultat</span><output id="c-uit" for="c-bedrag c-munt c-richting">—</output></div>
+</div>
+<p class="small muted" style="margin:8px 0 0">Les plateformes facturent généralement des frais et un spread, vous recevrez donc un peu moins que ce montant.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Comment lire ces chiffres</h2>
+<h3>Capitalisation</h3>
+<p>Le cours d'une unité multiplié par le nombre d'unités en circulation. Elle indique la taille d'un projet, pas s'il s'agit d'un bon placement. Un prix bas par unité ne rend pas une crypto « bon marché » : une crypto à un centime avec des centaines de milliards d'unités peut valoir plus que le bitcoin.</p>
+<h3>Part du bitcoin (dominance)</h3>
+<p>La part du marché crypto total que représente le bitcoin. Quand elle monte, les investisseurs se réfugient souvent dans la plus grande crypto. Quand elle baisse, davantage d'argent va vers les autres cryptos (altcoins), mais ce n'est pas une garantie de gains.</p>
+<h3>Sentiment : peur et avidité</h3>
+<p>L'indice Fear &amp; Greed combine notamment les variations de prix, la volatilité et les réseaux sociaux en un chiffre de 0 à 100. Il décrit l'ambiance ; il ne prédit rien. La peur extrême peut durer des semaines, comme en décembre 2026.</p>
+<h3>24 heures et 7 jours</h3>
+<p>La variation du cours sur cette période. En crypto, des écarts de 5 à 10 % en une journée ne sont pas rares : ne regardez donc pas seulement le court terme.</p>
+</div>
+</section>

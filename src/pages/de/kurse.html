@@ -1,0 +1,57 @@
+<section class="khead">
+<div class="wrap">
+<div class="kicker">Märkte</div>
+<h1>Kryptokurse in Euro</h1>
+<p class="lead">Die 50 größten Kryptowährungen, live aktualisiert. Markieren Sie Coins mit einem Stern, um sie in Ihrer Watchlist zu verfolgen. Ihre Auswahl bleibt in Ihrem eigenen Browser.</p>
+<div class="stats">
+<div class="stat"><small>Gesamte Marktkapitalisierung</small><b id="s-cap">—</b><span id="s-cap2">alle Kryptowährungen zusammen</span></div>
+<div class="stat"><small>Anteil von Bitcoin</small><b id="s-dom">—</b><span>an der gesamten Marktkapitalisierung</span></div>
+<div class="stat"><small>Marktstimmung</small><b id="s-fng">—</b><div class="gauge" aria-hidden="true"><i id="s-fng-i" style="left:50%"></i></div><span>Fear-&amp;-Greed-Index (0 = extreme Angst, 100 = extreme Gier)</span></div>
+</div>
+<p class="small muted" id="k-src">Kurse werden geladen…</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:10px">
+<div class="wrap">
+<div class="bar">
+<div class="grow"><label for="k-zoek">Coin suchen</label><input id="k-zoek" type="search" placeholder="Zum Beispiel Bitcoin oder SOL" autocomplete="off"></div>
+<div><label for="k-sort">Sortieren nach</label><select id="k-sort"><option value="cap">Marktkapitalisierung</option><option value="ch24">Größter Anstieg 24 Std.</option><option value="ch24a">Größter Rückgang 24 Std.</option><option value="ch7">Größter Anstieg 7 Tage</option><option value="price">Kurs</option><option value="name">Name</option></select></div>
+<div class="tabs" role="group" aria-label="Ansicht"><button type="button" id="t-all" aria-pressed="true">Alle Coins</button><button type="button" id="t-fav" aria-pressed="false">Watchlist</button></div>
+</div>
+<div class="scroll">
+<table class="mt stack">
+<thead><tr><th scope="col"><span class="sr">Folgen</span></th><th scope="col">#</th><th scope="col">Coin</th><th scope="col" class="num">Kurs</th><th scope="col" class="num">24 Stunden</th><th scope="col" class="num">7 Tage</th><th scope="col" class="num">Marktkapitalisierung</th><th scope="col">Letzte 7 Tage</th></tr></thead>
+<tbody id="k-body"><tr><td colspan="8" class="muted">Kurse werden geladen…</td></tr></tbody>
+</table>
+</div>
+<p class="small muted" style="margin-top:14px">Die Kurse sind unverbindlich und können je nach Plattform abweichen. Ein Stern ist keine Empfehlung: Die Watchlist ist nur eine Gedächtnisstütze.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<div class="card" style="margin-top:28px">
+<h2 style="font-size:24px">Umrechnen: Krypto und Euro</h2>
+<div class="conv">
+<div><label for="c-bedrag">Betrag</label><input id="c-bedrag" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+<div><label for="c-richting">Richtung</label><select id="c-richting"><option value="e2c">Euro in Coin</option><option value="c2e">Coin in Euro</option></select></div>
+<div><label for="c-munt">Coin</label><select id="c-munt"></select></div>
+<div><span class="small muted">Ergebnis</span><output id="c-uit" for="c-bedrag c-munt c-richting">—</output></div>
+</div>
+<p class="small muted" style="margin:8px 0 0">Plattformen berechnen meist Gebühren und einen Spread, Sie erhalten also etwas weniger als diesen Betrag.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>So lesen Sie diese Zahlen</h2>
+<h3>Marktkapitalisierung</h3>
+<p>Der Preis einer Coin mal die Zahl der umlaufenden Coins. Sie zeigt, wie groß ein Projekt ist, nicht ob es eine gute Anlage ist. Ein niedriger Preis pro Coin macht eine Coin nicht „billig“: Eine Coin für einen Cent mit Hunderten Milliarden Einheiten kann höher bewertet sein als Bitcoin.</p>
+<h3>Anteil von Bitcoin (Dominanz)</h3>
+<p>Wie viel des gesamten Kryptomarkts auf Bitcoin entfällt. Steigt der Anteil, flüchten Anleger oft in die größte Coin. Sinkt er, fließt mehr Geld in andere Coins (Altcoins), doch das ist keine Garantie für Gewinne.</p>
+<h3>Stimmung: Angst und Gier</h3>
+<p>Der Fear-&amp;-Greed-Index fasst unter anderem Kursbewegungen, Volatilität und soziale Medien zu einer Zahl von 0 bis 100 zusammen. Er beschreibt die Stimmung; er sagt nichts voraus. Extreme Angst kann wochenlang anhalten, wie im Dezember 2026.</p>
+<h3>24 Stunden und 7 Tage</h3>
+<p>Die Kursänderung in diesem Zeitraum. Bei Krypto sind Schwankungen von 5 bis 10 % an einem einzigen Tag keine Ausnahme, schauen Sie also nicht nur auf die kurze Frist.</p>
+</div>
+</section>

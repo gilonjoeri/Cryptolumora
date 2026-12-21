@@ -1,0 +1,156 @@
+### 0
+Académie
+### 1
+Apprendre la crypto, de zéro à l'aise
+### 2
+Qu'est-ce qu'une blockchain, pourquoi le bitcoin a-t-il de la valeur et comment conserver ses cryptos en sécurité ? Ce guide l'explique calmement, en langage simple. Comptez une vingtaine de minutes de lecture.
+### 3
+Apprendre la crypto de zéro : le guide de CryptoLumora
+### 4
+Chapitres
+### 5
+[1]Qu'est-ce que la crypto ?[/1][2]Blockchain[/2][3]Bitcoin[/3][4]Ethereum[/4][5]Altcoins et memecoins[/5][6]Stablecoins[/6][7]Portefeuilles et conservation[/7][8]Envoyer[/8][9]Pour aller plus loin[/9]
+### 6
+Qu'est-ce que la crypto ?
+### 7
+Les cryptomonnaies sont des actifs numériques qui ne sont émis ni par une banque ni par un État. Un réseau de milliers d'ordinateurs dans le monde tient ensemble le compte de qui possède quoi. Cela se fait dans un registre public : la blockchain. Tout le monde peut consulter ce registre ; personne ne peut le modifier seul.
+### 8
+Le mot « crypto » vient de la cryptographie : les mathématiques qui garantissent que seul le propriétaire d'une crypto peut la dépenser. Vous prouvez que vous êtes propriétaire avec une clé secrète, une sorte de mot de passe très long. Qui détient la clé détient les cryptos.
+### 9
+[1]2009[/1][2]Le bitcoin, première cryptomonnaie, est lancé[/2]
+### 10
+[1]21 millions[/1][2]Nombre maximal de bitcoins qui existeront jamais[/2]
+### 11
+[1]Des milliers[/1][2]D'autres cryptos et jetons, la plupart sans valeur durable[/2]
+### 12
+Dans l'UE, la crypto s'appelle officiellement « crypto-actifs ». Ce n'est pas une monnaie légale comme l'euro : un commerçant n'est pas obligé de l'accepter, et il n'y a pas de garantie des dépôts si une plateforme fait faillite.
+### 13
+Comment fonctionne une blockchain ?
+### 14
+Imaginez un registre qui n'est pas tenu par une seule banque, mais dont des milliers d'ordinateurs possèdent une copie identique. Les nouvelles transactions sont regroupées dans un [1]bloc[/1]. Chaque bloc contient une empreinte numérique (un « hash ») du bloc précédent. Cela forme une chaîne de blocs : une block-chain.
+### 15
+Si quelqu'un essaie de falsifier une ancienne transaction, l'empreinte de ce bloc change et tous les blocs suivants ne correspondent plus. Les autres ordinateurs du réseau rejettent la version falsifiée. C'est pourquoi une blockchain est très difficile à manipuler.
+### 16
+Qui décide quel bloc est ajouté ?
+### 17
+Il existe deux grands systèmes :
+### 18
+[1]La preuve de travail[/1] (bitcoin) : des « mineurs » font tourner des ordinateurs puissants pour résoudre des énigmes. Le premier qui réussit ajoute le bloc suivant et reçoit de nouveaux bitcoins en récompense. Cela consomme beaucoup d'électricité, mais rend les attaques très coûteuses.
+### 19
+[1]La preuve d'enjeu[/1] (ethereum et bien d'autres) : des « validateurs » bloquent leurs propres cryptos en garantie. Celui qui triche perd une partie de cette mise. Cela consomme beaucoup moins d'énergie.
+### 20
+Le bitcoin : de l'or numérique ?
+### 21
+Le bitcoin a été imaginé en 2008 par une personne se faisant appeler Satoshi Nakamoto, dont l'identité réelle reste inconnue. Le réseau a démarré en janvier 2009. Le bitcoin est la cryptomonnaie la plus grande et la plus connue.
+### 22
+Ce qui rend le bitcoin particulier, c'est son offre fixe : il n'y en aura jamais plus de 21 millions. Environ tous les quatre ans, la récompense des mineurs est divisée par deux (le « halving »), de sorte que les nouveaux bitcoins apparaissent de plus en plus lentement. Le dernier halving a eu lieu en avril 2024. Ses partisans comparent donc le bitcoin à de l'or numérique.
+### 23
+[1]Attention :[/1] la rareté seule ne crée pas de valeur. Le bitcoin ne verse ni intérêts, ni loyer, ni bénéfice. Son prix dépend entièrement de ce que d'autres sont prêts à payer. Cela explique les fortes variations : d'un record d'environ 110 000 € en octobre 2025 à environ 44 000 € en décembre 2026.
+### 24
+Vous n'êtes pas obligé d'acheter un bitcoin entier. Un bitcoin se divise en cent millions de « satoshis » (sats) : vous pouvez donc en acheter un petit morceau pour quelques euros.
+### 25
+Ethereum et les smart contracts
+### 26
+Ethereum est la deuxième blockchain. Là où le bitcoin vise surtout à être une monnaie, ethereum est une sorte d'ordinateur mondial. Les développeurs peuvent y déployer des [1]smart contracts[/1] : des programmes qui exécutent automatiquement ce qui a été convenu, sans intermédiaire.
+### 27
+On y trouve notamment :
+### 28
+[1]La DeFi[/1] (finance décentralisée) : emprunter, prêter et échanger sans banque. Les rendements élevés vont souvent de pair avec des risques élevés et des piratages.
+### 29
+[1]Les jetons[/1] : les cryptos propres à des projets, construites sur ethereum.
+### 30
+[1]Les NFT[/1] : des preuves de propriété numériques uniques, par exemple d'œuvres d'art ou de billets.
+### 31
+[1]Les réseaux de couche 2[/1] : des réseaux plus rapides et moins chers qui s'appuient sur ethereum.
+### 32
+Depuis septembre 2022, ethereum utilise la preuve d'enjeu. La crypto du réseau s'appelle l'ether (ETH). Chaque action coûte des frais, appelés « gas ».
+### 33
+Altcoins, jetons et memecoins
+### 34
+Toutes les cryptos autres que le bitcoin s'appellent des [1]altcoins[/1]. Certaines ont leur propre blockchain (comme Solana, Cardano ou XRP) ; d'autres sont des jetons sur une blockchain existante. Il en existe des dizaines de milliers. La grande majorité disparaît après quelques années ou ne vaut presque plus rien.
+### 35
+[1]Les memecoins[/1] comme Dogecoin ou Shiba Inu sont nés d'une blague et n'ont généralement pas d'autre but que la spéculation. Leur prix est porté par le buzz sur les réseaux sociaux. Ils peuvent se multiplier en peu de temps, mais perdre tout aussi vite 80 à 99 %.
+### 36
+À quoi regarder dans une crypto
+### 37
+Que fait réellement le projet ?
+### 38
+Qui est derrière, et ces personnes sont-elles connues ?
+### 39
+Combien de cryptos les fondateurs détiennent-ils ?
+### 40
+La crypto est-elle échangée sur de grandes plateformes régulées ?
+### 41
+Signaux d'alerte
+### 42
+Gain garanti ou « maintenant ou jamais »
+### 43
+Promotion par des influenceurs payés
+### 44
+Pas de créateurs, ou des créateurs anonymes
+### 45
+On peut acheter, mais pas vendre
+### 46
+Stablecoins
+### 47
+Un stablecoin est une cryptomonnaie qui vise une valeur fixe, généralement un dollar ou un euro. L'émetteur dit détenir des réserves pour cela, comme de la trésorerie et des obligations d'État. Des exemples connus sont l'USDC et l'EURC (de Circle) et l'USDT (de Tether).
+### 48
+Dans l'UE, la loi crypto [1]MiCA[/1] fixe des règles strictes pour les stablecoins. Les émetteurs ont besoin d'un agrément. Les stablecoins qui n'en ont pas, comme l'USDT, disparaissent donc peu à peu des plateformes européennes.
+### 49
+[1]Stable ne veut pas dire sûr.[/1] En mai 2022, le stablecoin TerraUSD, qui n'était pas adossé à de vraies réserves, s'est effondré. Des milliers d'investisseurs ont presque tout perdu. Un stablecoin n'est fiable que si son émetteur et ses réserves le sont.
+### 50
+Portefeuilles : comment conserver ses cryptos ?
+### 51
+Un portefeuille ne stocke pas vos cryptos elles-mêmes, car elles se trouvent sur la blockchain. Un portefeuille stocke vos [1]clés[/1] : la preuve que les cryptos vous appartiennent. Il existe en gros deux façons :
+### 52
+Auprès d'une plateforme (dépositaire)
+### 53
+La plateforme gère les clés pour vous
+### 54
+Simple ; un mot de passe oublié peut être réinitialisé
+### 55
+Si la plateforme fait faillite ou est piratée, vous pouvez tout perdre (comme avec FTX en 2022)
+### 56
+Auto-conservation
+### 57
+Vous gérez les clés dans votre propre portefeuille
+### 58
+Personne ne peut bloquer vos cryptos
+### 59
+Perdez votre phrase de récupération et vos cryptos sont perdues à jamais. Personne ne peut vous aider.
+### 60
+La phrase de récupération (seed phrase)
+### 61
+Quand vous créez votre propre portefeuille, vous recevez 12 ou 24 mots. Avec ces mots, n'importe qui, partout dans le monde, peut restaurer votre portefeuille et le vider. Donc :
+### 62
+Écrivez-les sur papier ou gravez-les sur du métal. Gardez-les en lieu sûr, éventuellement à deux endroits.
+### 63
+N'en faites jamais de photo ni de capture d'écran, et ne les mettez pas dans le cloud, vos e-mails ou vos notes.
+### 64
+[1]Ne les donnez jamais[/1] à personne. Aucun service d'assistance, portefeuille ou plateforme ne vous les demandera. Celui qui les demande est un escroc.
+### 65
+Portefeuilles chauds et froids
+### 66
+Un [1]portefeuille chaud[/1] est une application sur votre téléphone ou ordinateur, connectée à internet : pratique pour de petits montants. Un [2]portefeuille froid[/2] ou portefeuille matériel est un appareil séparé qui garde vos clés hors ligne : plus sûr pour des montants plus importants. Achetez toujours un portefeuille matériel directement chez le fabricant, jamais d'occasion.
+### 67
+Envoyer des cryptos : trois choses à savoir
+### 68
+[1]Une transaction est irréversible.[/1] Aucune banque n'annule le paiement. Envoyé, c'est envoyé.
+### 69
+[1]Choisissez le bon réseau.[/1] Une même crypto peut exister sur plusieurs réseaux. Si vous envoyez vers une adresse d'un autre réseau, vous perdez souvent votre argent. Testez avec un petit montant.
+### 70
+[1]Vérifiez l'adresse entière.[/1] Il existe des logiciels malveillants qui remplacent une adresse copiée par celle d'un escroc. Vérifiez aussi les premiers et les derniers caractères.
+### 71
+Pour aller plus loin
+### 72
+Vous connaissez maintenant les bases. Lisez la suite sur {{guide:l'achat de crypto et les impôts %s}}, [1]les stratégies pour limiter le risque[/1] et [2]les dangers et les techniques d'arnaque[/2]. Un terme pas clair ? Cherchez-le dans le [3]glossaire[/3].
+### 73
+Accès rapide
+### 74
+{{guide:Les impôts %s}}
+### 75
+[1]Repérer les arnaques[/1]
+### 76
+[1]Glossaire[/1]
+### 77
+[1]L'actualité de la semaine[/1]

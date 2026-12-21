@@ -1,0 +1,134 @@
+### 0
+Guide européen · mis à jour en décembre 2026
+### 1
+La crypto en Europe : les règles qui s'appliquent partout
+### 2
+Où que vous viviez dans l'UE, la même loi crypto vous protège : MiCA. Les administrations fiscales échangent aussi les données crypto selon les mêmes règles. Voici ce que cela signifie pour vous, et comment la fiscalité varie selon les pays.
+### 3
+La crypto en Europe : les règles qui s'appliquent partout
+### 4
+Dates clés des règles crypto de l'UE
+### 5
+La loi crypto de l'UE
+### 6
+MiCA
+### 7
+[1]Pleinement applicable depuis[/1][2]30 déc. 2024[/2]
+### 8
+[1]Fin des périodes de transition[/1][2]1er juil. 2026 au plus tard[/2]
+### 9
+[1]Règle de voyage[/1][2]Depuis le 30 déc. 2024[/2]
+### 10
+[1]Déclaration au fisc (DAC8)[/1][2]À partir de 2026[/2]
+### 11
+[1]Garantie des dépôts pour la crypto[/1][2]Aucune[/2]
+### 12
+Chapitres
+### 13
+[1]MiCA[/1][2]Vérifier une plateforme[/2][3]Règle de voyage[/3][4]DAC8[/4][5]Impôts par pays[/5][6]Sources[/6]
+### 14
+MiCA : une seule loi crypto pour toute l'UE
+### 15
+Le règlement sur les marchés de crypto-actifs (MiCA) s'applique pleinement depuis le 30 décembre 2024. Il est le même dans les 27 pays de l'UE, et la Norvège, l'Islande et le Liechtenstein l'appliquent aussi.
+### 16
+[1]Un agrément pour chaque plateforme.[/1] Les plateformes d'échange, les courtiers et les dépositaires ont besoin d'un agrément d'une autorité nationale. Avec cet agrément, ils peuvent servir des clients dans toute l'UE.
+### 17
+[1]Vos cryptos séparées.[/1] Les plateformes agréées doivent séparer les actifs des clients des leurs, pour qu'ils ne disparaissent pas en cas de faillite.
+### 18
+[1]Une information claire.[/1] Chaque nouvelle crypto a besoin d'un livre blanc présentant les principaux risques, et la publicité doit être loyale et non trompeuse.
+### 19
+[1]Des règles pour les stablecoins.[/1] Les émetteurs de stablecoins ont besoin d'un agrément et de réserves suffisantes.
+### 20
+[1]Les abus de marché sont interdits.[/1] Le délit d'initié et la manipulation de cours sont punissables.
+### 21
+Les périodes de transition pour les plateformes existantes ont pris fin le 1er juillet 2026 au plus tard. Depuis, une plateforme sans agrément MiCA ne peut plus servir de clients dans l'UE.
+### 22
+[1]MiCA ne rend pas la crypto sûre.[/1] Il vous protège contre les mauvaises plateformes, pas contre les chutes de cours. Il n'existe de garantie des dépôts pour la crypto nulle part dans l'UE.
+### 23
+Comment vérifier une plateforme
+### 24
+[1]Cherchez-la dans le registre de l'ESMA.[/1] L'autorité européenne ESMA tient un registre public de tous les prestataires crypto agréés.
+### 25
+[1]Vérifiez le nom exact et le site web.[/1] Les escrocs copient les noms de vraies plateformes. Comparez l'adresse web avec celle du registre.
+### 26
+[1]Consultez la liste noire de l'autorité de votre pays.[/1] La plupart des autorités publient des listes de prestataires non autorisés.
+### 27
+[1]Attention aux sanctions.[/1] L'UE peut interdire des plateformes ; en décembre 2026, elle a imposé une interdiction de transactions à KuCoin Global.
+### 28
+La règle de voyage
+### 29
+Depuis le 30 décembre 2024, chaque transfert de crypto entre plateformes est accompagné du nom de l'expéditeur et du destinataire, comme un virement bancaire. Si vous envoyez plus de 1 000 € vers ou depuis votre propre portefeuille, la plateforme peut vous demander de prouver que ce portefeuille vous appartient.
+### 30
+DAC8 : le fisc voit vos cryptos
+### 31
+Avec la directive européenne DAC8, les plateformes crypto collectent des informations sur leurs clients depuis le 1er janvier 2026 et les transmettent au fisc. Les administrations se les échangent, si bien qu'une plateforme d'un autre pays de l'UE fait aussi rapport à votre pays. Les premières déclarations, portant sur 2026, sont envoyées en 2027. Le trading anonyme sur une plateforme européenne, c'est pratiquement fini.
+### 32
+Impôts par pays
+### 33
+La fiscalité de la crypto n'est pas européenne : chaque pays a ses propres règles. Un résumé pour 2026 :
+### 34
+Pays
+### 35
+Comment la crypto est imposée
+### 36
+Guide
+### 37
+Belgique
+### 38
+10 % sur les plus-values au-delà d'une exonération annuelle de 10 000 €
+### 39
+[1]En savoir plus[/1]
+### 40
+Pays-Bas
+### 41
+Box 3 : 36 % sur un rendement fictif de 6,00 % de votre patrimoine
+### 42
+[1]En savoir plus (en anglais)[/1]
+### 43
+France
+### 44
+Flat tax de 31,4 % quand vous vendez contre des euros
+### 45
+[1]En savoir plus[/1]
+### 46
+Espagne
+### 47
+19 à 30 % sur les plus-values, échanges compris
+### 48
+[1]En savoir plus (en anglais)[/1]
+### 49
+Allemagne
+### 50
+Exonéré après un an ; avant, votre taux personnel
+### 51
+[1]En savoir plus (en anglais)[/1]
+### 52
+Italie
+### 53
+33 % sur les plus-values, sans exonération
+### 54
+[1]En savoir plus (en anglais)[/1]
+### 55
+Vous vivez dans un autre pays ? Renseignez-vous auprès de votre administration fiscale ou demandez à un conseiller fiscal. Vous pouvez choisir votre pays en haut de chaque page.
+### 56
+Cette explication est une information générale fondée sur les règles connues en décembre 2026. Les règles et les dates peuvent encore changer.
+### 57
+Sources
+### 58
+[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
+### 59
+[1]EUR-Lex – Règlement (UE) 2023/1114 (MiCA)[/1]
+### 60
+[1]Commission européenne – DAC8 et transparence fiscale[/1]
+### 61
+En bref
+### 62
+MiCA s'applique dans toute l'UE.
+### 63
+N'utilisez que des plateformes agréées.
+### 64
+Consultez le registre de l'ESMA.
+### 65
+Le fisc reçoit vos données.
+### 66
+La fiscalité varie selon les pays.

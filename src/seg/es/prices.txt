@@ -1,0 +1,90 @@
+### 0
+Mercados
+### 1
+Precios de las criptomonedas en euros
+### 2
+Las 50 mayores criptomonedas, actualizadas en directo. Marca monedas con una estrella para seguirlas en tu lista. Tus elecciones se quedan en tu navegador.
+### 3
+[1]Capitalización total[/1][2]—[/2][3]todas las criptomonedas juntas[/3]
+### 4
+[1]Cuota de bitcoin[/1][2]—[/2][3]de la capitalización total[/3]
+### 5
+[1]Sentimiento del mercado[/1][2]—[/2]
+### 6
+[1]Índice Fear &amp; Greed (0 = miedo extremo, 100 = codicia extrema)[/1]
+### 7
+Cargando precios…
+### 8
+Por ejemplo bitcoin o SOL
+### 9
+[1]Buscar una moneda[/1][2/]
+### 10
+[1]Ordenar por[/1]
+### 11
+Capitalización
+### 12
+Mayor subida 24 h
+### 13
+Mayor caída 24 h
+### 14
+Mayor subida 7 días
+### 15
+Precio
+### 16
+Nombre
+### 17
+Ver
+### 18
+[1]Todas las monedas[/1][2]Lista de seguimiento[/2]
+### 19
+[1]Seguir[/1]
+### 20
+Moneda
+### 21
+Precio
+### 22
+24 horas
+### 23
+7 días
+### 24
+Capitalización
+### 25
+Últimos 7 días
+### 26
+Cargando precios…
+### 27
+Los precios son orientativos y pueden variar según la plataforma. Una estrella no es una recomendación: la lista de seguimiento es solo un recordatorio.
+### 28
+Convertir: cripto y euro
+### 29
+[1]Importe[/1][2/]
+### 30
+[1]Sentido[/1]
+### 31
+De euro a moneda
+### 32
+De moneda a euro
+### 33
+[1]Moneda[/1]
+### 34
+[1]Resultado[/1]
+### 35
+Las plataformas suelen cobrar comisiones y un diferencial (spread), así que recibirás algo menos que este importe.
+### 36
+Cómo leer estas cifras
+### 37
+Capitalización
+### 38
+El precio de una moneda multiplicado por el número de monedas en circulación. Indica el tamaño de un proyecto, no si es una buena inversión. Un precio bajo por moneda no la hace «barata»: una moneda de un céntimo con cientos de miles de millones de unidades puede valer más que bitcoin.
+### 39
+Cuota de bitcoin (dominancia)
+### 40
+Qué parte de todo el mercado cripto es bitcoin. Cuando la cuota sube, los inversores suelen refugiarse en la moneda más grande. Cuando baja, va más dinero a otras monedas (altcoins), pero eso no garantiza ganancias.
+### 41
+Sentimiento: miedo y codicia
+### 42
+El índice Fear &amp; Greed combina, entre otras cosas, los movimientos de precio, la volatilidad y las redes sociales en un número del 0 al 100. Describe el ambiente; no predice nada. El miedo extremo puede durar semanas, como en diciembre de 2026.
+### 43
+24 horas y 7 días
+### 44
+La variación del precio en ese periodo. En cripto, oscilaciones del 5 al 10 % en un solo día no son una excepción, así que no mires solo el corto plazo.

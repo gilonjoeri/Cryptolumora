@@ -1,0 +1,138 @@
+### 0
+À lire avant de vous lancer
+### 1
+Les risques de la crypto, sans détour
+### 2
+La crypto peut monter vite, mais chuter encore plus vite. En plus, des escrocs visent les débutants. {{stat}}
+### 3
+[1]Faire l'autotest[/1][2]Arnaqué ? Comment le signaler[/2]
+### 4
+Jusqu'où les cours sont tombés (du sommet au creux, en gros)
+### 5
+[1]Bitcoin 2017–2018[/1][2]−84 %[/2]
+### 6
+[1]Bitcoin 2021–2022[/1][2]−77 %[/2]
+### 7
+[1]Bitcoin oct. 2025 – déc. 2026 (en euros)[/1][2]−60 %[/2]
+### 8
+[1]LUNA, mai 2022[/1][2]−99,9 %[/2]
+### 9
+Chiffres arrondis. Et le bitcoin reste la crypto la plus grande et la plus stable.
+### 10
+Chapitres
+### 11
+[1]Les grands risques[/1][2]Arnaques[/2][3]Signaux d'alerte[/3][4]Signaler une fraude[/4][5]Autotest[/5]
+### 12
+Les grands risques
+### 13
+De fortes chutes de cours
+### 14
+Le bitcoin a connu plusieurs chutes de 50 à 80 %, et les petites cryptos de presque 100 %. La reprise peut prendre des années, ou ne jamais venir.
+### 15
+Tout sur une seule crypto
+### 16
+Si vous mettez tout sur une seule cryptomonnaie, toute votre mise dépend d'un projet, d'une équipe et d'une communauté. Si cela tourne mal, comme avec LUNA en 2022, vous perdez tout. Ne placez jamais de grosses sommes sur un seul investissement crypto.
+### 17
+Effet de levier et emprunts
+### 18
+Avec des produits à effet de levier, vous tradez avec de l'argent emprunté. Un petit mouvement dans le mauvais sens et votre position est fermée automatiquement. Le 4 décembre 2026, 3,6 milliards de dollars de positions ont été liquidés en une seule journée.
+### 19
+La plateforme s'effondre
+### 20
+Les plateformes peuvent faire faillite (FTX en 2022), être piratées ou interdites (KuCoin Global dans l'UE, décembre 2026). Il n'y a pas de garantie des dépôts pour la crypto.
+### 21
+Clés perdues
+### 22
+Si vous perdez votre phrase de récupération, ou si quelqu'un d'autre la connaît, vos cryptos sont perdues à jamais. Aucune banque ni aucun service d'assistance ne peut vous aider.
+### 23
+L'émotion : FOMO et panique
+### 24
+La peur de rater quelque chose (FOMO) pousse à acheter après de fortes hausses, et la panique à vendre au plus bas. Un plan établi à l'avance aide ; voir les [1]stratégies[/1].
+### 25
+Comment opèrent les escrocs
+### 26
+Les escrocs sont bien organisés, parlent parfaitement votre langue et utilisent de plus en plus l'IA. Voici les techniques les plus courantes.
+### 27
+Fausse plateforme aux gains inventés
+### 28
+Par une publicité, un groupe WhatsApp ou un « coach », vous arrivez sur une plateforme d'apparence professionnelle. Vous voyez votre mise grossir vite. Quand vous voulez retirer, vous devez d'abord payer des « impôts » ou des « frais ». Vous ne revoyez jamais cet argent.
+### 29
+Signal : retrait possible seulement après un paiement supplémentaire.
+### 30
+Deepfake d'une célébrité
+### 31
+Un faux article ou une fausse vidéo avec une personne connue qui se serait enrichie grâce à une plateforme crypto. L'image et la voix sont fabriquées par IA.
+### 32
+Signal : une célébrité qui fait soudain la promotion d'un produit d'investissement.
+### 33
+Arnaque sentimentale
+### 34
+Quelqu'un vous contacte via une application de rencontre ou les réseaux sociaux et gagne votre confiance pendant des semaines. Vient ensuite la proposition d'investir ensemble en crypto, sur « sa » plateforme.
+### 35
+Signal : un amour en ligne qui tourne autour de l'argent.
+### 36
+Hameçonnage avec vos vraies données
+### 37
+Un SMS ou un e-mail qui connaît votre nom, votre adresse et même votre portefeuille matériel, avec une demande urgente de « vérifier » votre portefeuille. Grâce à des fuites de données, comme chez le transporteur de Trezor en décembre 2026, les escrocs en savent de plus en plus sur vous.
+### 38
+Signal : toute demande de votre phrase de récupération.
+### 39
+Faux service d'assistance
+### 40
+Vous posez une question sur les réseaux sociaux et recevez aussitôt un message du « support ». On vous demande de connecter votre portefeuille à un site ou de partager votre écran.
+### 41
+Signal : un support qui vous contacte en premier.
+### 42
+Pump and dump et rug pull
+### 43
+Une nouvelle crypto est promue à grand bruit jusqu'à ce que le cours monte. Puis les créateurs vendent tout d'un coup, ou disparaissent avec l'argent.
+### 44
+Signal : « cette crypto va faire x100, entrez maintenant ».
+### 45
+Arnaque au recouvrement
+### 46
+Après une arnaque, un « avocat » ou un « cabinet » vous contacte pour récupérer votre argent, contre un paiement à l'avance. C'est une deuxième arnaque. Les fraudeurs se font parfois même passer pour un régulateur ou la police.
+### 47
+Signal : une promesse de récupérer de l'argent contre une avance.
+### 48
+Adresse empoisonnée
+### 49
+Un logiciel malveillant remplace une adresse de portefeuille copiée par celle de l'escroc, ou vous recevez de petites transactions d'une adresse presque identique à une adresse que vous connaissez.
+### 50
+Signal : vérifiez toujours l'adresse entière.
+### 51
+Signaux d'alerte : arrêtez immédiatement si vous voyez ceci
+### 52
+Des rendements garantis, ou « sans risque ».
+### 53
+Des rendements de plus de quelques pour cent par mois.
+### 54
+L'urgence : « aujourd'hui seulement », « dernières places ».
+### 55
+Quelqu'un qui vous contacte à l'improviste pour parler placements.
+### 56
+Une demande de votre phrase de récupération, clé privée ou mot de passe.
+### 57
+Installer un logiciel ou partager votre écran.
+### 58
+Envoyer de l'argent à une personne au lieu d'une plateforme.
+### 59
+Un retrait seulement après un paiement supplémentaire.
+### 60
+La plateforme ne figure pas dans le registre MiCA de l'ESMA.
+### 61
+La plateforme figure sur la liste noire de {{reg}}.
+### 62
+Des célébrités qui font la promotion d'une plateforme dans une publicité.
+### 63
+Un « coach » dans un groupe WhatsApp ou Telegram.
+### 64
+Arnaqué ou dans le doute ? Voici quoi faire
+### 65
+Plus vous agissez vite, plus vous limitez les dégâts. N'ayez pas honte : les escrocs sont des professionnels.
+### 66
+Autotest : êtes-vous prêt à acheter de la crypto ?
+### 67
+Huit questions. Vos réponses ne sont enregistrées nulle part.
+### 68
+[1]Voir mon résultat[/1][2]Recommencer[/2]

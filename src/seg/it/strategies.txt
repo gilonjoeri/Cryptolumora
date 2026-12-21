@@ -1,0 +1,198 @@
+### 0
+Strategie
+### 1
+Fai un piano, così non decidono le emozioni
+### 2
+Nessuno può prevedere il prezzo di domani. Una strategia però ti aiuta a non vendere nel panico e a non comprare troppo per avidità. Ecco gli approcci più noti, con vantaggi e svantaggi.
+### 3
+[1]Nessun consiglio di acquisto o vendita.[/1] CryptoLumora non ti dice mai quale moneta comprare né quando vendere. La consulenza personale sulle cripto è un servizio che richiede autorizzazione nell'UE e, onestamente, nessuno sa dove andrà il prezzo. Spieghiamo come funzionano le strategie, così puoi decidere meglio da solo.
+### 4
+Capitoli
+### 5
+[1]Strategie[/1][2]Calcolatore PAC[/2][3]Capire i segnali[/3][4]Checklist per comprare e vendere[/4]
+### 6
+Le strategie più note
+### 7
+Le barre rosse mostrano quanto rischio e tempo richiede di solito un approccio.
+### 8
+Distribuire nel tempo (PAC o DCA)
+### 9
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 10
+Compri per un importo fisso in momenti fissi, per esempio 50 € al mese. Quando il prezzo è basso ottieni più monete, quando è alto meno. Così non devi indovinare il «momento giusto».
+### 11
+[1]Vantaggi[/1]
+### 12
+Tranquillo e semplice
+### 13
+Meno rimpianti per il tempismo sbagliato
+### 14
+[1]Svantaggi[/1]
+### 15
+Non protegge da un calo duraturo
+### 16
+Costi fissi per ogni acquisto
+### 17
+Compra e tieni
+### 18
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 19
+Compri e lasci lì per anni, qualunque cosa faccia il prezzo. Nel mondo cripto si chiama «HODL». Devi riuscire a sopportare cali del 60-80% senza vendere.
+### 20
+[1]Vantaggi[/1]
+### 21
+Poco lavoro e costi bassi
+### 22
+Nessuna decisione emotiva
+### 23
+[1]Svantaggi[/1]
+### 24
+Lunghi periodi in perdita
+### 25
+Funziona solo se la moneta sopravvive
+### 26
+Nucleo e satelliti
+### 27
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 28
+Una grande parte (il nucleo) è nelle monete più grandi e più vecchie. Una piccola parte (i satelliti) in progetti più piccoli. Così il fallimento di un piccolo progetto resta limitato.
+### 29
+[1]Vantaggi[/1]
+### 30
+Limiti chiari per livello di rischio
+### 31
+Spazio per imparare
+### 32
+[1]Svantaggi[/1]
+### 33
+In un crollo nucleo e satelliti scendono insieme
+### 34
+Ribilanciamento
+### 35
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 36
+Scegli in anticipo una ripartizione, per esempio tra cripto e risparmi. Se si sposta troppo, la rimetti a posto. Così prendi automaticamente profitto quando le cripto salgono molto e il tuo rischio resta sotto controllo.
+### 37
+[1]Vantaggi[/1]
+### 38
+Mantiene il rischio al livello che hai scelto
+### 39
+[1]Svantaggi[/1]
+### 40
+Ogni vendita può essere tassata
+### 41
+Richiede disciplina
+### 42
+Prendere profitto con un piano
+### 43
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 44
+Decidi in anticipo a quali prezzi vendi ogni volta una parte e a quale perdita ti fermi. Uno stop-loss aiuta, ma nei crolli improvvisi a volte vende a un prezzo molto più basso.
+### 45
+[1]Vantaggi[/1]
+### 46
+Le decisioni sono prese prima che arrivi l'emozione
+### 47
+[1]Svantaggi[/1]
+### 48
+Potresti vendere troppo presto
+### 49
+Vendere fa scattare le tasse
+### 50
+Trading attivo e day trading
+### 51
+Rischio [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 52
+Comprare e vendere in rapida successione per sfruttare piccoli movimenti. La maggior parte dei trader privati perde soldi per commissioni, spread ed emozioni. {{trade}}
+### 53
+[1]Vantaggi[/1]
+### 54
+In teoria può dare guadagni rapidi
+### 55
+[1]Svantaggi[/1]
+### 56
+Costi alti e stress
+### 57
+Con la leva puoi perdere tutto
+### 58
+Lo staking, in cui blocchi monete in cambio di una ricompensa, non è di per sé una strategia. Il rendimento può sparire, uscire può richiedere un periodo di attesa e la piattaforma può smettere, come MetaMask ha annunciato per gennaio 2027.
+### 59
+Calcolatore
+### 60
+Calcolatore PAC: investire ogni mese o tutto in una volta?
+### 61
+Scegli un andamento del prezzo immaginario e guarda cosa succede con un importo mensile fisso, rispetto a investire tutto in una volta. I prezzi sono scenari inventati per mostrare il principio, non una previsione.
+### 62
+[1]Importo al mese (€)[/1][2/]
+### 63
+[1]Numero di mesi[/1][2/]
+### 64
+[1]Andamento del prezzo[/1]
+### 65
+Prima giù, poi ripresa
+### 66
+Salita costante
+### 67
+Laterale con oscillazioni
+### 68
+Calo senza ripresa
+### 69
+Salita rapida, poi crollo
+### 70
+[1]Commissione per acquisto (%)[/1][2/]
+### 71
+[1]Totale investito[/1][2]—[/2]
+### 72
+[1]Valore con il PAC[/1][2]—[/2]
+### 73
+[1]Valore se tutto in una volta[/1][2]—[/2]
+### 74
+[1]Prezzo medio di acquisto (PAC)[/1][2]—[/2]
+### 75
+[1]Prezzo (a destra, prezzo iniziale = 100)[/1][2]Valore con il PAC[/2][3]Importo investito[/3]
+### 76
+Capire i segnali (e i loro limiti)
+### 77
+Sui social leggi ogni giorno «segnali di acquisto». È utile sapere cosa significano, ma nessun segnale è una garanzia. Col senno di poi raccontano spesso una bella storia; prima, lasciano dubbi.
+### 78
+Media mobile
+### 79
+Il prezzo medio degli ultimi 50 o 200 giorni, o delle ultime 200 settimane. Un prezzo molto sotto la media indica un calo profondo. A dicembre 2026 gli analisti vedevano bitcoin circa il 34% sotto la sua media a 200 settimane, cosa storicamente rara. Non dice se scenderà ancora.
+### 80
+RSI (indice di forza relativa)
+### 81
+Un numero da 0 a 100 che misura quanto velocemente si è mosso il prezzo di recente. Sotto 30 si parla di «ipervenduto», sopra 70 di «ipercomprato». Nei trend forti l'RSI a volte resta in quelle zone per settimane.
+### 82
+Paura e avidità
+### 83
+L'indice Fear &amp; Greed misura l'umore. Alcuni investitori vedono la paura estrema come un'occasione, ma può durare a lungo: a inizio dicembre 2026 l'indice era a 3 su 100 ed è rimasto così basso per settimane.
+### 84
+Il ciclo dell'halving
+### 85
+Circa ogni quattro anni la ricompensa dei miner di bitcoin si dimezza. In passato sono seguiti spesso rialzi e poi forti cali. Con così pochi cicli non è una legge, e i grandi investitori come gli ETF cambiano il mercato.
+### 86
+Soldi che entrano negli ETF
+### 87
+I fondi che detengono bitcoin pubblicano ogni giorno quanti soldi entrano o escono. Grandi uscite pesano spesso sul prezzo, come a dicembre 2026. Anche questo può cambiare in fretta.
+### 88
+La tua checklist prima di comprare o vendere
+### 89
+Spunta con sincerità. Se non puoi spuntare tutto, aspetta ancora un po'. Questa lista non salva nulla: sparisce quando chiudi la pagina.
+### 90
+0 su 8 spuntati
+### 91
+[1][2/]Sono soldi che non mi servono per spese fisse, emergenze o debiti.[/1]
+### 92
+[1][2/]Se domani l'importo vale il 70% in meno, posso sopportarlo economicamente ed emotivamente.[/1]
+### 93
+[1][2/]Capisco cosa fa questa moneta o questo progetto, con parole mie.[/1]
+### 94
+[1][2/]Nessuno mi mette fretta: niente «ora o mai più», nessun influencer, nessuno sconosciuto che mi ha contattato.[/1]
+### 95
+[1][2/]La piattaforma ha un'autorizzazione MiCA e non è nella lista degli avvisi dell'autorità di vigilanza ({{reg}}).[/1]
+### 96
+[1][2/]Dopo questo acquisto, la maggior parte dei miei soldi non è in una sola moneta.[/1]
+### 97
+[1][2/]So in anticipo quando venderò (una parte), anche in perdita.[/1]
+### 98
+[1][2/]Conosco le regole fiscali e annoto questa operazione per la dichiarazione dei redditi.[/1]

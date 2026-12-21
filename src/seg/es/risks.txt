@@ -1,0 +1,138 @@
+### 0
+Lee esto antes de empezar
+### 1
+Los riesgos de la cripto, sin rodeos
+### 2
+La cripto puede subir rápido, pero bajar aún más rápido. Además, hay estafadores que van a por los principiantes. {{stat}}
+### 3
+[1]Hacer el autotest[/1][2]¿Te han estafado? Cómo denunciarlo[/2]
+### 4
+Cuánto han caído los precios (de máximo a mínimo, aproximadamente)
+### 5
+[1]Bitcoin 2017–2018[/1][2]−84 %[/2]
+### 6
+[1]Bitcoin 2021–2022[/1][2]−77 %[/2]
+### 7
+[1]Bitcoin oct. 2025 – dic. 2026 (en euros)[/1][2]−60 %[/2]
+### 8
+[1]LUNA, mayo de 2022[/1][2]−99,9 %[/2]
+### 9
+Cifras redondeadas. Y bitcoin sigue siendo la moneda más grande y estable.
+### 10
+Capítulos
+### 11
+[1]Los grandes riesgos[/1][2]Estafas[/2][3]Señales de alarma[/3][4]Denunciar un fraude[/4][5]Autotest[/5]
+### 12
+Los grandes riesgos
+### 13
+Caídas bruscas de precio
+### 14
+Bitcoin ha sufrido varias veces caídas del 50 al 80 %, y las monedas pequeñas, de casi el 100 %. La recuperación puede tardar años o no llegar nunca.
+### 15
+Todo en una sola moneda
+### 16
+Si lo pones todo en una criptomoneda, toda tu inversión depende de un proyecto, un equipo y una comunidad. Si sale mal, como con LUNA en 2022, lo pierdes todo. Nunca pongas grandes sumas en una sola inversión cripto.
+### 17
+Apalancamiento y préstamos
+### 18
+Con productos apalancados operas con dinero prestado. Un pequeño movimiento en contra y tu posición se cierra automáticamente. El 4 de diciembre de 2026 se liquidaron posiciones por 3.600 millones de dólares en un solo día.
+### 19
+La plataforma se hunde
+### 20
+Las plataformas pueden quebrar (FTX en 2022), ser hackeadas o prohibidas (KuCoin Global en la UE, diciembre de 2026). No hay garantía de depósitos para la cripto.
+### 21
+Claves perdidas
+### 22
+Si pierdes tu frase de recuperación, o alguien más la conoce, tus monedas se pierden para siempre. Ningún banco ni servicio de ayuda puede ayudarte.
+### 23
+Emoción: FOMO y pánico
+### 24
+El miedo a quedarse fuera (FOMO) lleva a comprar tras grandes subidas, y el pánico a vender en el fondo. Un plan hecho de antemano ayuda; mira las [1]estrategias[/1].
+### 25
+Cómo actúan los estafadores
+### 26
+Los estafadores están bien organizados, hablan tu idioma con soltura y usan cada vez más la IA. Estos son los trucos más comunes.
+### 27
+Plataforma falsa con beneficios inventados
+### 28
+A través de un anuncio, un grupo de WhatsApp o un «coach» llegas a una plataforma de aspecto profesional. Ves crecer tu inversión rápido. Cuando quieres retirar, primero tienes que pagar «impuestos» o «comisiones». Ese dinero no lo vuelves a ver.
+### 29
+Señal: solo puedes retirar tras un pago extra.
+### 30
+Deepfake de un famoso
+### 31
+Un artículo o vídeo falso con una persona conocida que supuestamente se hizo rica con una plataforma cripto. La imagen y la voz están hechas con IA.
+### 32
+Señal: un famoso que de repente promociona un producto de inversión.
+### 33
+Estafa romántica
+### 34
+Alguien te contacta por una app de citas o redes sociales y se gana tu confianza durante semanas. Luego llega la propuesta de invertir juntos en cripto, en «su» plataforma.
+### 35
+Señal: un amor online que acaba hablando de dinero.
+### 36
+Phishing con tus datos reales
+### 37
+Un SMS o correo que conoce tu nombre, tu dirección e incluso tu monedero hardware, con una petición urgente de «verificar» tu monedero. Por filtraciones de datos, como la del socio de envíos de Trezor en diciembre de 2026, los estafadores saben cada vez más de ti.
+### 38
+Señal: cualquier petición de tu frase de recuperación.
+### 39
+Falso servicio de ayuda
+### 40
+Haces una pregunta en redes sociales y enseguida te escribe el «soporte». Te piden conectar tu monedero a una web o compartir tu pantalla.
+### 41
+Señal: un soporte que te contacta primero.
+### 42
+Pump and dump y rug pull
+### 43
+Una moneda nueva se promociona a lo grande hasta que sube el precio. Después los creadores lo venden todo de golpe o desaparecen con el dinero.
+### 44
+Señal: «esta moneda va a multiplicar por 100, entra ya».
+### 45
+Recuperadores de fondos
+### 46
+Tras una estafa te contacta un «abogado» o una «agencia» que puede recuperar tu dinero, a cambio de un pago por adelantado. Es una segunda estafa. A veces los estafadores incluso se hacen pasar por un supervisor o la policía.
+### 47
+Señal: prometen recuperar dinero a cambio de un anticipo.
+### 48
+Dirección envenenada
+### 49
+Un malware cambia una dirección de monedero copiada por la del estafador, o recibes pequeñas transacciones desde una dirección casi idéntica a una que conoces.
+### 50
+Señal: comprueba siempre la dirección completa.
+### 51
+Señales de alarma: para de inmediato si ves esto
+### 52
+Rentabilidades garantizadas o «sin riesgo».
+### 53
+Rentabilidades de más de un pequeño porcentaje al mes.
+### 54
+Prisas: «solo hoy», «últimas plazas».
+### 55
+Alguien que te contacta de la nada para hablar de inversiones.
+### 56
+Que te pidan tu frase de recuperación, clave privada o contraseña.
+### 57
+Instalar software o compartir tu pantalla.
+### 58
+Enviar dinero a una persona en lugar de a una plataforma.
+### 59
+Solo poder retirar tras un pago extra.
+### 60
+La plataforma no está en el registro MiCA de ESMA.
+### 61
+La plataforma está en la lista de advertencias de {{reg}}.
+### 62
+Famosos que promocionan una plataforma en un anuncio.
+### 63
+Un «coach» en un grupo de WhatsApp o Telegram.
+### 64
+¿Te han estafado o tienes dudas? Esto es lo que debes hacer
+### 65
+Cuanto antes actúes, más daño puedes evitar. No te avergüences: los estafadores son profesionales.
+### 66
+Autotest: ¿estás preparado para comprar cripto?
+### 67
+Ocho preguntas. Tus respuestas no se guardan en ningún sitio.
+### 68
+[1]Ver mi resultado[/1][2]Empezar de nuevo[/2]

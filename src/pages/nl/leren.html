@@ -1,0 +1,129 @@
+<section class="lhead">
+<div class="wrap">
+<div>
+<div class="kicker">Academie</div>
+<h1>Crypto leren, van nul tot zelfzeker</h1>
+<p class="lead">Wat is een blockchain, waarom heeft bitcoin waarde en hoe bewaar je crypto veilig? Deze gids legt het rustig uit, in gewone taal. Reken op ongeveer twintig minuten leestijd.</p>
+<div class="share" data-share="Crypto leren van nul: de gids van CryptoLumora"></div>
+</div>
+<svg class="chain" viewBox="0 0 520 230" role="img" aria-label="Schema: drie blokken die aan elkaar gekoppeld zijn, elk met transacties en de vingerafdruk van het vorige blok">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--brand2)"/></marker></defs>
+<g>
+<rect x="8" y="40" width="148" height="150" rx="14" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+<rect x="8" y="40" width="148" height="34" rx="14" fill="var(--brand)"/><rect x="8" y="60" width="148" height="14" fill="var(--brand)"/>
+<text x="24" y="63" style="fill:#fff">Blok 1</text>
+<text x="24" y="98">Anna → Ben</text><text x="24" y="118">0,1 BTC</text>
+<text x="24" y="146" class="sub">vingerafdruk</text><text x="24" y="164" class="sub">a3f9…</text>
+</g>
+<g>
+<rect x="186" y="40" width="148" height="150" rx="14" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+<rect x="186" y="40" width="148" height="34" rx="14" fill="var(--brand)"/><rect x="186" y="60" width="148" height="14" fill="var(--brand)"/>
+<text x="202" y="63" style="fill:#fff">Blok 2</text>
+<text x="202" y="98">Ben → Chloé</text><text x="202" y="118">0,05 BTC</text>
+<text x="202" y="146" class="sub">vorig: a3f9…</text><text x="202" y="164" class="sub">eigen: 7c21…</text>
+</g>
+<g>
+<rect x="364" y="40" width="148" height="150" rx="14" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>
+<rect x="364" y="40" width="148" height="34" rx="14" fill="var(--brand)"/><rect x="364" y="60" width="148" height="14" fill="var(--brand)"/>
+<text x="380" y="63" style="fill:#fff">Blok 3</text>
+<text x="380" y="98">Chloé → Dirk</text><text x="380" y="118">0,02 BTC</text>
+<text x="380" y="146" class="sub">vorig: 7c21…</text><text x="380" y="164" class="sub">eigen: e08b…</text>
+</g>
+<path d="M156 115h26" stroke="var(--brand2)" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M334 115h26" stroke="var(--brand2)" stroke-width="3" marker-end="url(#ar)"/>
+<text x="8" y="220" class="sub">Pas je één oud blok aan, dan klopt de vingerafdruk in alle volgende blokken niet meer.</text>
+</svg>
+</div>
+</section>
+
+<div class="wrap"><nav class="toc scroll sticky" aria-label="Hoofdstukken">
+<a href="#wat">Wat is crypto?</a><a href="#blockchain">Blockchain</a><a href="#bitcoin">Bitcoin</a><a href="#ethereum">Ethereum</a><a href="#altcoins">Altcoins en memecoins</a><a href="#stablecoins">Stablecoins</a><a href="#wallets">Wallets en bewaring</a><a href="#versturen">Versturen</a><a href="#verder">Verder lezen</a>
+</nav></div>
+
+<section class="band" style="padding-top:20px">
+<div class="wrap layout">
+<article class="prose">
+<h2 id="wat">Wat is crypto?</h2>
+<p>Cryptomunten zijn digitale bezittingen die niet door een bank of overheid worden uitgegeven. Een netwerk van duizenden computers wereldwijd houdt samen bij wie wat bezit. Dat gebeurt in een openbaar register: de blockchain. Iedereen kan dat register inkijken, niemand kan het in zijn eentje aanpassen.</p>
+<p>Het woord 'crypto' komt van cryptografie: de wiskunde die ervoor zorgt dat alleen de eigenaar van een munt die kan uitgeven. Je bewijst eigenaarschap met een geheime sleutel, een soort superlang wachtwoord. Wie die sleutel heeft, heeft de munten.</p>
+<div class="facts">
+<div><b>2009</b><span>Bitcoin, de eerste cryptomunt, gaat live</span></div>
+<div><b>21 miljoen</b><span>Maximum aantal bitcoins dat ooit zal bestaan</span></div>
+<div><b>Duizenden</b><span>Andere munten en tokens, de meeste zonder blijvende waarde</span></div>
+</div>
+<p>Crypto wordt in de EU officieel 'crypto-activa' genoemd. Het is geen wettig betaalmiddel zoals de euro: een winkel hoeft het niet te aanvaarden, en er is geen depositogarantie als een platform failliet gaat.</p>
+
+<h2 id="blockchain">Hoe werkt een blockchain?</h2>
+<p>Stel je een kasboek voor dat niet bij één bank ligt, maar waarvan duizenden computers een identieke kopie hebben. Nieuwe transacties worden gebundeld in een <strong>blok</strong>. Elk blok bevat een digitale vingerafdruk (een 'hash') van het vorige blok. Zo ontstaat een ketting van blokken: een block-chain.</p>
+<p>Wil iemand een oude transactie vervalsen, dan verandert de vingerafdruk van dat blok, en daardoor kloppen alle volgende blokken niet meer. De andere computers in het netwerk weigeren die vervalste versie. Daardoor is een blockchain heel moeilijk te manipuleren.</p>
+<h3>Wie beslist welk blok erbij komt?</h3>
+<p>Daarvoor bestaan twee hoofdsystemen:</p>
+<ul>
+<li><strong>Proof of work</strong> (bitcoin): 'miners' laten krachtige computers rekenpuzzels oplossen. Wie eerst klaar is, mag het volgende blok toevoegen en krijgt nieuwe bitcoins als beloning. Dat kost veel elektriciteit, maar maakt aanvallen erg duur.</li>
+<li><strong>Proof of stake</strong> (ethereum en veel andere): 'validators' zetten hun eigen munten in als onderpand. Wie vals speelt, verliest een deel van die inzet. Dit verbruikt veel minder energie.</li>
+</ul>
+
+<h2 id="bitcoin">Bitcoin: digitaal goud?</h2>
+<p>Bitcoin werd in 2008 bedacht door iemand die zich Satoshi Nakamoto noemde en wiens echte identiteit nog altijd onbekend is. Het netwerk startte in januari 2009. Bitcoin is de grootste en bekendste cryptomunt.</p>
+<p>Wat bitcoin bijzonder maakt, is de vaste voorraad: er komen er nooit meer dan 21 miljoen. Ongeveer elke vier jaar halveert de beloning voor miners (de 'halving'), waardoor er steeds trager nieuwe bitcoins bijkomen. De laatste halving was in april 2024. Aanhangers vergelijken bitcoin daarom met digitaal goud.</p>
+<div class="note warn"><strong>Let op:</strong> schaarste alleen maakt iets niet waardevol. Bitcoin levert geen rente, huur of winst op. De koers hangt volledig af van wat anderen ervoor willen betalen. Dat verklaart de grote schommelingen: van een record van ongeveer € 110.000 in oktober 2025 naar zo'n € 44.000 in december 2026.</div>
+<p>Je hoeft geen hele bitcoin te kopen. Eén bitcoin is deelbaar in honderd miljoen 'satoshi's' (sats). Je kunt dus ook voor een paar euro een stukje kopen.</p>
+
+<h2 id="ethereum">Ethereum en slimme contracten</h2>
+<p>Ethereum is de tweede grootste blockchain. Waar bitcoin vooral geld wil zijn, is ethereum een soort wereldwijde computer. Programmeurs kunnen er <strong>slimme contracten</strong> (smart contracts) op zetten: programma's die automatisch uitvoeren wat afgesproken is, zonder tussenpersoon.</p>
+<p>Daarop draaien onder meer:</p>
+<ul>
+<li><strong>DeFi</strong> (decentrale financiën): lenen, uitlenen en ruilen zonder bank. Hoge rendementen gaan vaak samen met hoge risico's en hacks.</li>
+<li><strong>Tokens</strong>: eigen munten van projecten, gebouwd bovenop ethereum.</li>
+<li><strong>NFT's</strong>: unieke digitale bewijzen van eigendom, bijvoorbeeld van kunst of tickets.</li>
+<li><strong>Layer 2-netwerken</strong>: snellere en goedkopere netwerken die op ethereum steunen.</li>
+</ul>
+<p>Sinds september 2022 werkt ethereum met proof of stake. De munt van het netwerk heet ether (ETH). Elke handeling kost een vergoeding, het 'gas'.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<h2 id="altcoins">Altcoins, tokens en memecoins</h2>
+<p>Alle munten behalve bitcoin noemen we <strong>altcoins</strong>. Sommige hebben een eigen blockchain (zoals Solana, Cardano of XRP), andere zijn tokens op een bestaande blockchain. Er bestaan er tienduizenden. Het overgrote deel verdwijnt na een paar jaar of wordt bijna waardeloos.</p>
+<p><strong>Memecoins</strong> zoals Dogecoin of Shiba Inu ontstonden als grap en hebben meestal geen ander doel dan speculatie. Hun koers wordt gedreven door hype op sociale media. Ze kunnen op korte tijd verveelvoudigen, maar net zo snel 80 tot 99% verliezen.</p>
+<div class="cmp">
+<div class="card"><h4>Waar je op let bij een munt</h4><ul><li>Wat doet het project echt?</li><li>Wie zit erachter, en zijn ze bekend?</li><li>Hoeveel munten hebben de oprichters zelf?</li><li>Wordt de munt op grote, gereguleerde platformen verhandeld?</li></ul></div>
+<div class="card"><h4>Alarmsignalen</h4><ul><li>Gegarandeerde winst of 'nu of nooit'</li><li>Beloftes van influencers die betaald worden</li><li>Geen of anonieme makers</li><li>Je kunt kopen, maar niet verkopen</li></ul></div>
+</div>
+
+<h2 id="stablecoins">Stablecoins</h2>
+<p>Een stablecoin is een cryptomunt die een vaste waarde wil hebben, meestal één dollar of één euro. De uitgever zegt daarvoor reserves aan te houden, zoals cash en staatsobligaties. Bekende voorbeelden zijn USDC en EURC (van Circle) en USDT (van Tether).</p>
+<p>In de EU gelden sinds de Europese cryptowet <strong>MiCA</strong> strenge regels voor stablecoins. Uitgevers hebben een vergunning nodig. Stablecoins zonder vergunning, zoals USDT, verdwijnen daardoor stap voor stap van Europese platformen.</p>
+<div class="note warn"><strong>Stabiel is niet hetzelfde als veilig.</strong> In mei 2022 stortte de stablecoin TerraUSD in, die niet door echte reserves gedekt was. Duizenden beleggers verloren bijna alles. Een stablecoin is zo betrouwbaar als zijn uitgever en zijn reserves.</div>
+
+<h2 id="wallets">Wallets: hoe bewaar je crypto?</h2>
+<p>Een wallet (portemonnee) bewaart niet je munten zelf, want die staan op de blockchain. Een wallet bewaart je <strong>sleutels</strong>: de bewijzen dat de munten van jou zijn. Er zijn grofweg twee manieren:</p>
+<div class="cmp">
+<div class="card"><h4>Bij een platform (custodial)</h4><ul><li>Het platform beheert de sleutels voor jou</li><li>Eenvoudig, wachtwoord vergeten is te herstellen</li><li>Gaat het platform failliet of wordt het gehackt, dan kun je alles kwijt zijn (zoals bij FTX in 2022)</li></ul></div>
+<div class="card"><h4>Zelf bewaren (self-custody)</h4><ul><li>Jij beheert de sleutels in een eigen wallet</li><li>Niemand kan je munten bevriezen</li><li>Herstelzin kwijt? Dan zijn je munten voor altijd weg. Niemand kan je helpen.</li></ul></div>
+</div>
+<h3>De herstelzin (seed phrase)</h3>
+<p>Als je een eigen wallet aanmaakt, krijg je 12 of 24 woorden. Met die woorden kan iedereen, overal ter wereld, je wallet herstellen en leeghalen. Daarom:</p>
+<ul>
+<li>Schrijf ze op papier of graveer ze in metaal. Bewaar ze op een veilige plek, eventueel op twee plaatsen.</li>
+<li>Maak er nooit een foto of schermafbeelding van en zet ze niet in de cloud, je mail of je notities.</li>
+<li>Geef ze <strong>nooit</strong> aan iemand. Geen helpdesk, wallet of beurs vraagt er ooit naar. Wie erom vraagt, is een oplichter.</li>
+</ul>
+<h3>Hot en cold wallets</h3>
+<p>Een <strong>hot wallet</strong> is een app op je gsm of computer, verbonden met het internet: handig voor kleine bedragen. Een <strong>cold wallet</strong> of hardwarewallet is een apart toestel dat je sleutels offline bewaart: veiliger voor grotere bedragen. Koop een hardwarewallet altijd rechtstreeks bij de fabrikant, nooit tweedehands.</p>
+
+<h2 id="versturen">Crypto versturen: drie dingen om te weten</h2>
+<ul>
+<li><strong>Een transactie is onomkeerbaar.</strong> Er is geen bank die een betaling terugdraait. Verstuurd is verstuurd.</li>
+<li><strong>Kies het juiste netwerk.</strong> Dezelfde munt kan op meerdere netwerken bestaan. Verstuur je naar een adres op een ander netwerk, dan ben je je geld vaak kwijt. Test met een klein bedrag.</li>
+<li><strong>Controleer het hele adres.</strong> Er bestaat malware die gekopieerde adressen vervangt door dat van een oplichter. Kijk ook de eerste en laatste tekens na.</li>
+</ul>
+
+<h2 id="verder">Verder lezen</h2>
+<p>Je kent nu de basis. Lees verder over {{guide:crypto kopen en belastingen %s}}, <a href="strategie.html">strategieën om risico te beperken</a> en <a href="gevaren.html">de gevaren en oplichtingstrucs</a>. Een term niet begrepen? Kijk in de <a href="woordenlijst.html">woordenlijst</a>.</p>
+</article>
+<aside class="aside">
+<div class="card"><h3>Snel naar</h3><ul style="padding-inline-start:1.1em;margin:0;display:grid;gap:6px"><li>{{guide:Belastingen %s}}</li><li><a href="gevaren.html">Oplichting herkennen</a></li><li><a href="woordenlijst.html">Woordenlijst</a></li><li><a href="nieuws.html">Nieuws van de week</a></li></ul></div>
+<div class="ad" data-slot="side"></div>
+</aside>
+</div>
+</section>

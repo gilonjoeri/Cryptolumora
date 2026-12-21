@@ -1,0 +1,286 @@
+### 0
+Dieses Archiv haben wir im Dezember 2026 nachträglich aus der damaligen Berichterstattung zusammengestellt. Dollarbeträge wie von den Quellen berichtet; die Monatsergebnisse von Bitcoin sind gerundet. Seit Dezember 2026 erscheint jede Woche ein ausführlicher Wochenüberblick.
+### 1
+Dezember 2026
+### 2
+Neue Tiefs, Zinserhöhungen und EU-Maßnahmen
+### 3
+Bitcoin fiel Anfang Dezember unter 51.000 $ und bis Mitte des Monats auf rund 43.800 $. Die US-Notenbank Fed und die EZB erhöhten die Zinsen, und die EU verhängte ein Transaktionsverbot gegen KuCoin Global. Das Ergebnis ist ein laufender Wert bis 19. Dezember.
+### 4
+Deutschland: Reform der Kryptosteuer stockt
+### 5
+Der Entwurf des Bundesfinanzministeriums, die steuerfreie Haltefrist für ab 2027 gekaufte Krypto abzuschaffen, wurde bis zum 16. Dezember nicht im Kabinett beschlossen. Vorerst bleibt die Ein-Jahres-Regel.
+### 6
+Fed und EZB erhöhen die Zinsen
+### 7
+Die US-Notenbank erhöhte Anfang Dezember die Zinsen, und die EZB folgte am 17. Dezember mit einer Anhebung des Einlagenzinses auf 2,75 %.
+### 8
+Transaktionsverbot gegen KuCoin Global
+### 9
+In ihrem 22. Sanktionspaket gegen Russland verbot die EU Transaktionen mit KuCoin Global. Europäische Kunden haben bis zum 7. Januar 2027 Zeit, ihr Guthaben abzuheben.
+### 10
+Niederländischer Senat beschließt neue Box 3
+### 11
+Am 15. Dezember stimmte der niederländische Senat dem neuen Box-3-System zu. Ab 2029 wird Krypto in der eigenen Wallet jedes Jahr auf die Wertänderung besteuert, auch wenn nichts verkauft wird.
+### 12
+Datenleck beim Versandpartner von Trezor wächst
+### 13
+Das Leck beim Versandpartner Skladon betraf am Ende 114.133 Kunden des Hardware-Wallet-Herstellers Trezor. Gezielte Phishing-SMS sind im Umlauf.
+### 14
+November 2026
+### 15
+Der schlechteste Monat seit 2022
+### 16
+Bitcoin verlor im November rund 23 % und schloss bei etwa 59.300 $, der schwächste Monat seit Juni 2022. Große Anleger zogen Rekordsummen aus Bitcoin-ETFs ab.
+### 17
+Von 81.000 $ auf 59.300 $
+### 18
+Anfang November notierte Bitcoin noch bei rund 81.000 $. Es folgte ein fast ununterbrochener Rückgang, und auch die meisten Altcoins fielen stark.
+### 19
+Rekordabflüsse aus Bitcoin-ETFs
+### 20
+US-Bitcoin-ETFs verzeichneten den größten monatlichen Nettoabfluss aller Zeiten, einer der Haupttreiber des Kursrückgangs.
+### 21
+Wahlen und Börsengänge ziehen Geld ab
+### 22
+Die US-Zwischenwahlen endeten mit einem deutlichen Sieg der Demokraten, und eine Reihe großer Börsengänge zog Kapital aus Krypto ab.
+### 23
+Erste Meldung eines Lecks beim Versandpartner von Trezor
+### 24
+Im November meldete Trezor einen Vorfall beim Versandpartner Skladon mit Daten von rund 27.000 Bestellungen. Im Dezember erwies sich das Leck als viel größer.
+### 25
+Oktober 2026
+### 26
+Der größte Kryptodiebstahl aller Zeiten, bei Binance
+### 27
+Am 29. Oktober erbeuteten Hacker rund 6,3 Milliarden $ aus den Hot Wallets von Binance. Der gesamte Kryptomarkt verlor im Oktober etwa 9 % an Wert.
+### 28
+CONSOB sperrt weitere illegale Kryptoseiten
+### 29
+Ende Oktober ließ die italienische Aufsicht acht weitere Websites mit Kryptobezug sperren. Von den bisher 1.861 gesperrten Seiten betreffen 250 Krypto.
+### 30
+Binance verliert 6,3 Milliarden $ an Hacker
+### 31
+In rund zwanzig Minuten flossen Gelder aus Hot Wallets auf zehn Blockchains ab. Das Analysehaus TRM Labs schreibt den Angriff der nordkoreanischen Gruppe TraderTraitor zu. Binance versprach, alle Verluste zu ersetzen, und Partner froren einen Teil der Beute ein.
+### 32
+Kein „Uptober“ in diesem Jahr
+### 33
+Bitcoin verlor im Oktober rund 7 % und Ether etwa 16 %. Der Fear-&-Greed-Index rutschte von 69 (Gier) auf 36 (Angst).
+### 34
+Robinhood kauft erstmals Bitcoin für sich selbst
+### 35
+Die Handelsplattform Robinhood kaufte Bitcoin für rund 25 Millionen $ für die eigene Bilanz.
+### 36
+September 2026
+### 37
+Ein gescheitertes Kryptogesetz und die erste Fed-Erhöhung seit 2023
+### 38
+Der US-Senat lehnte das Kryptogesetz CLARITY knapp ab, und die Fed erhöhte die Zinsen. Trotzdem schloss Bitcoin den Monat rund 7 % höher, bei etwa 84.000 $.
+### 39
+Deutschland: Gesetzentwurf zur Abschaffung der Haltefrist
+### 40
+Am 30. September veröffentlichte das Bundesfinanzministerium einen Referentenentwurf. Krypto, die nach dem 31. Dezember 2026 gekauft wird, würde als Kapitalertrag pauschal mit 25 % besteuert, egal wie lange man sie hält.
+### 41
+CLARITY Act scheitert mit 49 zu 50
+### 42
+Das Gesetz zur Regulierung des US-Kryptomarkts fand am 15. September keine Mehrheit im Senat. SEC und CFTC trieben danach eigene Regeln voran.
+### 43
+Fed, Bank of Japan und EZB erhöhen die Zinsen
+### 44
+Die Fed erhöhte am 16. September die Zinsen, die erste Erhöhung seit 2023. Die japanische Notenbank folgte, und auch die EZB erhöhte im September.
+### 45
+Stärkstes Quartal seit Langem
+### 46
+Bitcoin beendete das dritte Quartal rund 43 % höher, nach Verlusten im ersten und zweiten Quartal.
+### 47
+SEC erlaubt Handel mit tokenisierten Aktien
+### 48
+Mit einer befristeten Ausnahme dürfen bestimmte US-Plattformen tokenisierte Aktien auf einer Blockchain handeln.
+### 49
+August 2026
+### 50
+Der beste Monat des Jahres
+### 51
+Der August war der stärkste Kryptomonat 2026: Bitcoin stieg um rund 25 %, Ether um mehr als 32 % und Solana um mehr als 40 %.
+### 52
+Eine breite Rally
+### 53
+Zum ersten Mal in diesem Jahr stieg fast der ganze Markt gemeinsam. Ether hatte seinen besten August seit 2021.
+### 54
+Geld fließt zurück in ETFs
+### 55
+Bitcoin-ETFs nahmen im August netto rund 3,5 Milliarden $ ein, der bis dahin beste Monat 2026.
+### 56
+Lücke in Coldcard-Hardware-Wallets
+### 57
+Ein Softwarefehler in Coldcard-Geräten, vorhanden seit 2021, führte zu Verlusten von rund 130 Millionen $. Nutzer mussten ihre Coins umziehen.
+### 58
+Juli 2026
+### 59
+MiCA vollständig in Kraft
+### 60
+Am 1. Juli endete die Übergangsfrist des EU-Kryptogesetzes MiCA: Jede Kryptoplattform in der EU braucht jetzt eine Lizenz. Bitcoin erholte sich um rund 7 %.
+### 61
+Deutschland will steuerfreie Kryptogewinne abschaffen
+### 62
+Mit ihren Haushaltsplänen für 2027 kündigte die Bundesregierung an, dass Kryptogewinne nach einem Jahr nicht mehr steuerfrei werden sollen. Ein Gesetzentwurf sollte folgen.
+### 63
+Ende der Übergangsfrist
+### 64
+Plattformen ohne MiCA-Lizenz mussten ihr Europageschäft abwickeln. Das Register der EU-Aufsicht ESMA führte Anfang Juli 280 zugelassene Anbieter.
+### 65
+Eine Erholung ohne Begeisterung
+### 66
+Bitcoin stieg von rund 58.500 $ auf 62.800 $, doch die Handelsvolumen blieben niedrig.
+### 67
+Japan behandelt Krypto als Finanzprodukt
+### 68
+Japan stellte Krypto unter seine Regeln für Finanzinstrumente und machte damit den Weg für Bitcoin-ETFs frei.
+### 69
+Börse BitMart schließt
+### 70
+BitMart war eine von vielen Kryptobörsen, die dieses Jahr schlossen. Ein Grund mehr, Ihr Geld nicht zu lange auf einer einzigen Plattform zu lassen.
+### 71
+Spanien: nur noch Plattformen mit MiCA-Lizenz
+### 72
+Spanien nutzte die volle Übergangsfrist von 18 Monaten. Seit dem 1. Juli dürfen nur noch von der CNMV oder einer anderen EU-Aufsicht zugelassene Anbieter Kryptodienste anbieten, und die spanische Zentralbank schloss ihr altes Register.
+### 73
+Juni 2026
+### 74
+Bitcoin so tief wie seit fast zwei Jahren nicht
+### 75
+Bitcoin verlor im Juni mehr als 20 % und schloss bei rund 58.500 $. Ether fiel etwas stärker. Große Anleger zogen Milliarden aus den ETFs ab.
+### 76
+Italien: neun Anbieter unter MiCA zugelassen
+### 77
+Zum Ende der Übergangsfrist am 30. Juni hatten CONSOB und Banca d'Italia acht Kryptoanbieter zugelassen, und eine Bank hatte ihre Kryptodienste angemeldet. Kunden anderer Anbieter wurden aufgefordert, ihre Krypto umzuziehen.
+### 78
+Schlechtester Monat seit vier Jahren
+### 79
+Mit einem Verlust von rund 20,5 % war der Juni der schlechteste Bitcoin-Monat seit 2022. Der Fear-&-Greed-Index fiel Ende Juni auf 12.
+### 80
+Milliarden fließen aus Bitcoin-ETFs ab
+### 81
+Die Schätzungen gehen auseinander, doch im Juni flossen rund 4 bis 7 Milliarden $ aus US-Bitcoin-ETFs ab.
+### 82
+Strategy verkauft erstmals seit 2022 Bitcoin
+### 83
+Das Unternehmen von Michael Saylor, der größte Bitcoin-Halter unter den Firmen, meldete seinen ersten Verkauf seit Jahren.
+### 84
+ESMA warnt: Prüfen Sie Ihre Plattform
+### 85
+Die EU-Aufsicht forderte Anleger auf, im MiCA-Register zu prüfen, ob ihre Plattform nach dem 1. Juli weiterarbeiten darf.
+### 86
+Frankreich: Finanzamt darf Krypto auf Plattformen pfänden
+### 87
+Das französische Gesetz gegen Sozial- und Steuerbetrug vom 25. Juni erlaubt dem Finanzamt, Krypto bei einer Plattform zu pfänden und verkaufen zu lassen, um eine Steuerschuld einzutreiben. Das Gesetz regelt auch die Besteuerung von NFTs.
+### 88
+Mai 2026
+### 89
+Kurz über 80.000 $, dann wieder abwärts
+### 90
+Anfang Mai stieg Bitcoin erstmals seit Januar über 80.000 $, mit einem Hoch nahe 82.000 $. Der Monat endete trotzdem mit einem Verlust von rund 4 %, bei etwa 73.500 $.
+### 91
+Eine kurze Rally
+### 92
+Nach einem starken April stieg Bitcoin Anfang Mai auf rund 82.000 $, bevor er wieder abrutschte.
+### 93
+ETF-Anleger steigen aus
+### 94
+Im Mai flossen netto rund 2,4 Milliarden $ aus US-Bitcoin-ETFs ab, der größte Abfluss seit November 2025.
+### 95
+Entwurf eines US-Kryptogesetzes
+### 96
+Ein Ausschuss des US-Senats legte einen Entwurf von mehr als 300 Seiten für den CLARITY Act vor, der den Kryptomarkt regeln soll.
+### 97
+April 2026
+### 98
+Der beste Bitcoin-Monat seit einem Jahr
+### 99
+Bitcoin gewann rund 13 %, der beste Monat seit einem Jahr, gestützt durch neue ETF-Zuflüsse und große Käufe von Strategy.
+### 100
+Belgien beschließt 10 % Steuer auf Kryptogewinne
+### 101
+Am 2. April verabschiedete das belgische Parlament die Kapitalertragsteuer, rückwirkend zum 1. Januar. Das Gesetz besteuert realisierte Gewinne auf Finanzanlagen, Krypto inklusive, mit 10 %, bei einem jährlichen Freibetrag von rund 10.000 €.
+### 102
+Bester Monat seit einem Jahr
+### 103
+Bitcoin stieg auf rund 78.500 $, gestützt durch rund 1,9 Milliarden $ neue ETF-Zuflüsse.
+### 104
+Strategy kauft 56.000 Bitcoin
+### 105
+Strategy kaufte im April rund 56.235 Bitcoin für etwa 4,1 Milliarden $, ungefähr doppelt so viel, wie die Bitcoin-ETFs netto kauften.
+### 106
+Angriff auf Kelp DAO
+### 107
+Ein Angriff auf das Restaking-Projekt Kelp DAO am 18. April setzte auch die Kreditplattform Aave unter Druck. Es war der größte Sicherheitsvorfall des Monats.
+### 108
+März 2026
+### 109
+Endlich ein grüner Monat
+### 110
+Nach fünf Verlustmonaten in Folge schloss Bitcoin den März leicht im Plus, bei rund 68.000 $. Der Krieg zwischen den USA und dem Iran löste allerdings einen Energieschock aus.
+### 111
+Die Verlustserie endet
+### 112
+Bitcoin gewann rund 1,8 %, der erste Monatsanstieg seit September 2025. Bitcoin-ETFs verzeichneten wieder Nettozuflüsse.
+### 113
+Der zwanzigmillionste Bitcoin
+### 114
+Am 10. März wurde der zwanzigmillionste Bitcoin geschürft. Von den 21 Millionen, die es je geben wird, bleibt eine Million, verteilt über mehr als ein Jahrhundert.
+### 115
+Krieg und Energieschock
+### 116
+Der Konflikt zwischen den USA und dem Iran trieb die Ölpreise nach oben. Am 18. März ließ die Fed ihren Zins unverändert bei 3,50 bis 3,75 %.
+### 117
+Februar 2026
+### 118
+Panik: Bitcoin fällt auf 60.000 $
+### 119
+Der Februar begann mit einem harten Crash. Um den 5. und 6. Februar fiel Bitcoin kurz unter 61.000 $, und der Fear-&-Greed-Index sank auf 5, den tiefsten Wert aller Zeiten.
+### 120
+Crash in der ersten Woche
+### 121
+Der Ausverkauf traf alle Sektoren. Es war einer der schwächsten Jahresstarts für Krypto seit über einem Jahrzehnt.
+### 122
+Kevin Warsh als Fed-Chef nominiert
+### 123
+Anleger fürchteten nach der Nominierung von Kevin Warsh eine straffere Geldpolitik. Bitcoin verlor in den Wochen danach rund 30 %.
+### 124
+Ein fünfter Verlustmonat in Folge
+### 125
+Bitcoin schloss den Februar rund 15 % tiefer, etwa 48 % unter seinem Rekord vom Oktober 2025 von 126.500 $.
+### 126
+Niederländisches Unterhaus stimmt für neues Box-3-System
+### 127
+Am 12. Februar verabschiedete die Zweite Kammer der Niederlande das Gesetz über die Besteuerung des tatsächlichen Ertrags in Box 3. Das neue System besteuert tatsächliche Erträge, einschließlich nicht realisierter Gewinne auf Krypto. Der Senat musste noch abstimmen.
+### 128
+Januar 2026
+### 129
+Ein Fehlstart: Bitcoin unter 80.000 $
+### 130
+Nach einer Rally auf rund 97.000 $ Mitte Januar fiel Bitcoin am 31. Januar erstmals seit April 2025 unter 80.000 $. In der EU traten die DAC8-Regeln in Kraft.
+### 131
+Italien: Kryptosteuer steigt auf 33 %
+### 132
+Seit dem 1. Januar werden Kryptogewinne in Italien mit 33 % statt 26 % besteuert. E-Geld-Token in Euro bleiben bei 26 %, und der alte Freibetrag von 2.000 € ist weg.
+### 133
+Unter 80.000 $ nach ETF-Abflüssen
+### 134
+US-Bitcoin-ETFs verloren im Januar rund 1,6 Milliarden $. Bitcoin beendete den Monat rund 10 % tiefer, der vierte Verlustmonat in Folge.
+### 135
+EU-Regeln DAC8 starten
+### 136
+Seit dem 1. Januar geben Kryptoplattformen in der EU Daten über ihre Kunden und Transaktionen an die Steuerbehörden weiter. Anonymes Handeln auf einer europäischen Plattform ist vorbei.
+### 137
+Belgien: Kapitalertragsteuer von 10 % tritt in Kraft
+### 138
+Seit dem 1. Januar besteuert Belgien realisierte Gewinne auf Finanzanlagen, Krypto inklusive, oberhalb eines jährlichen Freibetrags mit 10 %.
+### 139
+Frankreich: Flat Tax steigt auf 31,4 %
+### 140
+Wegen eines höheren Sozialbeitrags (CSG) stieg die französische Flat Tax auf Kapitalerträge, Krypto inklusive, am 1. Januar von 30 % auf 31,4 %.
+### 141
+Geopolitische Unruhe
+### 142
+Spannungen um Venezuela und Grönland erschütterten die Aktienmärkte. Gold stieg auf Rekordhochs, während Krypto unter Druck geriet.

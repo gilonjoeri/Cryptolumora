@@ -1,0 +1,66 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Tracking</div>
+<h1>My crypto portfolio</h1>
+<p class="lead">Keep track of what you own, what it is worth today and how well you are diversified. Everything stays private in your own browser: we see and store nothing.</p>
+<div class="pf-top">
+<div><small>Value now</small><b id="p-waarde">—</b></div>
+<div><small>Invested</small><b id="p-inleg">—</b></div>
+<div><small>Profit or loss</small><b id="p-wv">—</b></div>
+<div><small>If crypto falls 60%</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Add a coin</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Coin</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Number of coins</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Purchase price per coin (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Add</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Cancel</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Sample data</span><span class="small muted">These are made-up holdings to show how it works.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Clear sample</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Coin</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Purchase price</th><th scope="col" class="num">Price now</th><th scope="col" class="num">Value</th><th scope="col" class="num">Profit / loss</th><th scope="col"><span class="sr">Actions</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Copy data as a backup</button>
+<button class="btn ghost" type="button" id="p-wis">Clear everything</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Allocation</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Add coins to see your allocation.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Diversification check</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">Your total savings and investments in euro (optional)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="For example 40000"></div>
+<p class="small muted" style="margin:10px 0 0">This check describes risks in your allocation. It is not advice to buy or sell anything.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Why diversification matters so much</h2>
+<p>A single coin can lose almost all its value in a short time. In May 2022 TerraUSD and LUNA collapsed within days and tens of billions of dollars evaporated. In November 2022 the exchange FTX went bankrupt, and customers could not access their money for months. Anyone with everything in one coin or on one platform lost it all at once.</p>
+<p>Diversifying limits the damage of a single setback, but it does not protect against a fall of the whole market: in a crash almost all coins fall together. That is why this check also looks at crypto's share of your total wealth. Read more under <a href="strategies.html">strategies</a> and <a href="risks.html">risks</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Undo</button></div>

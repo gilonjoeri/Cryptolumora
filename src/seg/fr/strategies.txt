@@ -1,0 +1,198 @@
+### 0
+Stratégies
+### 1
+Faites un plan, pour que les émotions ne décident pas
+### 2
+Personne ne peut prédire le cours de demain. Une stratégie vous aide toutefois à ne pas vendre dans la panique ni acheter trop par avidité. Voici les approches les plus connues, avec leurs avantages et leurs inconvénients.
+### 3
+[1]Aucun conseil d'achat ou de vente.[/1] CryptoLumora ne vous dit jamais quelle crypto acheter ni quand vendre. Le conseil personnalisé en crypto est un service soumis à agrément dans l'UE, et honnêtement, personne ne sait où va le cours. Nous expliquons comment fonctionnent les stratégies, pour que vous puissiez mieux décider vous-même.
+### 4
+Chapitres
+### 5
+[1]Stratégies[/1][2]Calculateur DCA[/2][3]Comprendre les signaux[/3][4]Check-list achat et vente[/4]
+### 6
+Les stratégies les plus connues
+### 7
+Les barres rouges montrent le niveau de risque et le temps qu'une approche demande généralement.
+### 8
+Étaler dans le temps (DCA)
+### 9
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 10
+Vous achetez pour un montant fixe à des moments fixes, par exemple 50 € chaque mois. Quand le cours est bas, vous obtenez plus d'unités ; quand il est haut, moins. Ainsi, vous n'avez pas à deviner le « bon moment ».
+### 11
+[1]Avantages[/1]
+### 12
+Calme et simple
+### 13
+Moins de regrets sur un mauvais timing
+### 14
+[1]Inconvénients[/1]
+### 15
+Ne protège pas d'une baisse durable
+### 16
+Frais fixes à chaque achat
+### 17
+Acheter et conserver
+### 18
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 19
+Vous achetez et laissez reposer pendant des années, quoi que fasse le cours. Dans la crypto, on appelle cela « HODL ». Vous devez pouvoir traverser des chutes de 60 à 80 % sans vendre.
+### 20
+[1]Avantages[/1]
+### 21
+Peu de travail et peu de frais
+### 22
+Pas de décisions émotionnelles
+### 23
+[1]Inconvénients[/1]
+### 24
+De longues périodes de pertes
+### 25
+Ne fonctionne que si la crypto survit
+### 26
+Cœur et satellites
+### 27
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 28
+Une grande partie (le cœur) est placée dans les cryptos les plus grandes et les plus anciennes. Une petite partie (les satellites) dans de plus petits projets. Ainsi, l'échec d'un petit projet reste limité.
+### 29
+[1]Avantages[/1]
+### 30
+Des limites claires par niveau de risque
+### 31
+De la place pour apprendre
+### 32
+[1]Inconvénients[/1]
+### 33
+Lors d'un krach, cœur et satellites chutent ensemble
+### 34
+Rééquilibrage
+### 35
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 36
+Vous choisissez une répartition à l'avance, par exemple entre crypto et épargne. Si elle s'écarte trop, vous la remettez d'aplomb. Vous prenez ainsi automatiquement des bénéfices quand la crypto monte fortement, et votre risque reste sous contrôle.
+### 37
+[1]Avantages[/1]
+### 38
+Garde votre risque au niveau choisi
+### 39
+[1]Inconvénients[/1]
+### 40
+Chaque vente peut être imposable
+### 41
+Demande de la discipline
+### 42
+Prendre ses bénéfices avec un plan
+### 43
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 44
+Vous décidez à l'avance à quels cours vous vendez une partie à chaque fois, et à quelle perte vous arrêtez. Un stop-loss aide, mais lors d'un krach soudain il vend parfois à un prix bien plus bas.
+### 45
+[1]Avantages[/1]
+### 46
+Les décisions sont prises avant que l'émotion ne frappe
+### 47
+[1]Inconvénients[/1]
+### 48
+Vous risquez de vendre trop tôt
+### 49
+Vendre est un fait imposable
+### 50
+Trading actif et day trading
+### 51
+Risque [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 52
+Acheter et vendre à la suite pour profiter de petits mouvements. La plupart des traders particuliers perdent de l'argent à cause des frais, des spreads et des émotions. {{trade}}
+### 53
+[1]Avantages[/1]
+### 54
+Peut en théorie rapporter vite
+### 55
+[1]Inconvénients[/1]
+### 56
+Frais élevés et stress
+### 57
+Avec l'effet de levier, vous pouvez tout perdre
+### 58
+Le staking, où vous bloquez des cryptos contre une récompense, n'est pas une stratégie en soi. Le rendement peut disparaître, sortir peut prendre un délai et la plateforme peut arrêter, comme MetaMask l'a annoncé pour janvier 2027.
+### 59
+Calculateur
+### 60
+Calculateur DCA : investir chaque mois ou tout d'un coup ?
+### 61
+Choisissez une évolution de prix imaginaire et voyez ce qui se passe avec un montant mensuel fixe, comparé à un investissement en une fois. Les prix sont des scénarios inventés pour montrer le principe, pas une prévision.
+### 62
+[1]Montant par mois (€)[/1][2/]
+### 63
+[1]Nombre de mois[/1][2/]
+### 64
+[1]Évolution du prix[/1]
+### 65
+D'abord une baisse, puis une reprise
+### 66
+Hausse régulière
+### 67
+Latéral avec des variations
+### 68
+Baisse sans reprise
+### 69
+Hausse rapide, puis krach
+### 70
+[1]Frais par achat (%)[/1][2/]
+### 71
+[1]Total investi[/1][2]—[/2]
+### 72
+[1]Valeur avec le DCA[/1][2]—[/2]
+### 73
+[1]Valeur si tout d'un coup[/1][2]—[/2]
+### 74
+[1]Prix d'achat moyen (DCA)[/1][2]—[/2]
+### 75
+[1]Cours (à droite, prix de départ = 100)[/1][2]Valeur avec le DCA[/2][3]Montant investi[/3]
+### 76
+Comprendre les signaux (et leurs limites)
+### 77
+Sur les réseaux sociaux, vous lisez chaque jour des « signaux d'achat ». Il est utile de savoir ce qu'ils veulent dire, mais aucun signal n'est une garantie. Après coup, ils font souvent une belle histoire ; avant, ils laissent planer le doute.
+### 78
+Moyenne mobile
+### 79
+Le prix moyen sur les 50 ou 200 derniers jours, ou les 200 dernières semaines. Un cours très en dessous de la moyenne signale une forte baisse. En décembre 2026, les analystes situaient le bitcoin environ 34 % sous sa moyenne sur 200 semaines, ce qui est historiquement rare. Cela ne dit pas s'il va encore baisser.
+### 80
+RSI (indice de force relative)
+### 81
+Un chiffre de 0 à 100 qui mesure la vitesse des mouvements récents du cours. Sous 30, on parle de « survente », au-dessus de 70 de « surachat ». Dans les fortes tendances, le RSI reste parfois des semaines dans ces zones.
+### 82
+Peur et avidité
+### 83
+L'indice Fear &amp; Greed mesure l'ambiance. Certains investisseurs voient la peur extrême comme une opportunité, mais elle peut durer longtemps : début décembre 2026, l'indice était à 3 sur 100, et il est resté aussi bas pendant des semaines.
+### 84
+Le cycle du halving
+### 85
+Environ tous les quatre ans, la récompense des mineurs de bitcoin est divisée par deux. Par le passé, des hausses ont souvent suivi, puis de fortes chutes. Avec si peu de cycles, ce n'est pas une loi, et les grands investisseurs comme les ETF changent le marché.
+### 86
+Les flux vers les ETF
+### 87
+Les fonds qui détiennent du bitcoin publient chaque jour combien d'argent entre ou sort. De fortes sorties pèsent souvent sur le cours, comme en décembre 2026. Cela aussi peut vite s'inverser.
+### 88
+Votre check-list avant d'acheter ou de vendre
+### 89
+Cochez honnêtement. Si vous ne pouvez pas tout cocher, attendez encore un peu. Cette liste ne conserve rien : elle disparaît quand vous fermez la page.
+### 90
+0 sur 8 cochés
+### 91
+[1][2/]C'est de l'argent dont je n'ai pas besoin pour les charges fixes, les imprévus ou des dettes.[/1]
+### 92
+[1][2/]Si le montant vaut 70 % de moins demain, je peux le supporter financièrement et émotionnellement.[/1]
+### 93
+[1][2/]Je comprends ce que fait cette crypto ou ce projet, avec mes propres mots.[/1]
+### 94
+[1][2/]Personne ne me met la pression : pas de « maintenant ou jamais », pas d'influenceur, pas d'inconnu qui m'a contacté.[/1]
+### 95
+[1][2/]La plateforme a un agrément MiCA et ne figure pas sur la liste noire de {{reg}}.[/1]
+### 96
+[1][2/]Après cet achat, la majeure partie de mon argent n'est pas sur une seule crypto.[/1]
+### 97
+[1][2/]Je sais à l'avance quand je vendrai (une partie), même à perte.[/1]
+### 98
+[1][2/]Je connais les règles fiscales et je note cette transaction pour ma déclaration.[/1]

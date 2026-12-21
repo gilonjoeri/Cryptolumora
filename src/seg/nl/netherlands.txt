@@ -1,0 +1,132 @@
+### 0
+Nederlandse gids · bijgewerkt in december 2026
+### 1
+Crypto in Nederland: kopen, regels en belastingen
+### 2
+In Nederland betaal je geen belasting bij elke verkoop. Je crypto telt mee als vermogen in box 3. Zo werkt dat in 2026, dit verandert er vanaf 2029 en deze regels beschermen je.
+### 3
+Crypto in Nederland: kopen, regels en belastingen
+### 4
+Kerncijfers van box 3 in 2026
+### 5
+Box 3-heffing op crypto in 2026
+### 6
+[1]Forfaitair rendement op crypto[/1][2]6,00%[/2]
+### 7
+[1]Heffingsvrij vermogen per persoon[/1][2]€ 59.357[/2]
+### 8
+[1]Peildatum[/1][2]1 januari[/2]
+### 9
+[1]Belasting op werkelijk rendement[/1][2]Vanaf 2029[/2]
+### 10
+[1]Ingehouden door platform[/1][2]Nee, zelf aangeven[/2]
+### 11
+Hoofdstukken
+### 12
+[1]Veilig kopen[/1][2]Regels en toezicht[/2][3]Box 3 nu[/3][4]Rekentool[/4][5]Vanaf 2029[/5][6]Aangifte[/6][7]Bronnen[/7]
+### 13
+Crypto kopen in Nederland, stap voor stap
+### 14
+[1]Kies een platform met een MiCA-vergunning.[/1] Elk cryptoplatform dat actief is in de EU heeft een Europese MiCA-vergunning nodig. Controleer het register van de Europese toezichthouder ESMA en de waarschuwingslijst van de AFM.
+### 15
+[1]Open een account en bevestig je identiteit.[/1] Dat is wettelijk verplicht. Een platform dat je identiteit niet controleert, werkt niet volgens de Europese regels.
+### 16
+[1]Stort een klein bedrag.[/1] Meestal met iDEAL of een overschrijving. Begin klein, zodat je leert hoe het werkt zonder veel te riskeren.
+### 17
+[1]Kijk naar alle kosten.[/1] Transactiekosten, de spread (het verschil tussen koop- en verkoopprijs) en opnamekosten kunnen bij kleine bedragen oplopen tot enkele procenten.
+### 18
+[1]Bepaal waar je je crypto bewaart.[/1] Op het platform is makkelijk; in je eigen wallet heb je meer controle en meer verantwoordelijkheid. Lees de uitleg over [2]wallets en bewaren[/2].
+### 19
+[1]Noteer de waarde op 1 januari.[/1] Voor box 3 telt de waarde van je crypto op 1 januari. Bewaar elk jaar een schermafbeelding of overzicht.
+### 20
+[1]Er is geen depositogarantie.[/1] Het Nederlandse depositogarantiestelsel dekt geen crypto. Gaat een platform failliet, dan krijg je je munten alleen terug als ze gescheiden van het geld van het platform werden bewaard, zoals MiCA eist.
+### 21
+Regels en toezicht
+### 22
+MiCA: de Europese cryptowet
+### 23
+De Europese verordening MiCA geldt volledig sinds 30 december 2024. Platformen hebben een vergunning nodig, moeten het vermogen van klanten gescheiden houden, duidelijke informatie geven en klanten beschermen tegen marktmisbruik. In Nederland was de overgangsperiode voor bestaande platformen kort: die liep af op 30 juni 2025.
+### 24
+De AFM
+### 25
+De Autoriteit Financiële Markten (AFM) verleent in Nederland de MiCA-vergunningen, houdt toezicht op cryptoplatformen en waarschuwt voor aanbieders zonder vergunning. Bekijk het register en de waarschuwingen voor je een account opent.
+### 26
+Box 3: zo wordt crypto nu belast
+### 27
+Nederland belast niet je echte winst op crypto. De Belastingdienst gaat ervan uit dat je een vast rendement op je vermogen haalt, en belast dat. Crypto valt onder 'overige bezittingen', samen met aandelen en fondsen.
+### 28
+[1]Waarde op 1 januari.[/1] Tel de waarde van je spaargeld, beleggingen en crypto op 1 januari op, min je schulden.
+### 29
+[1]Forfaitair rendement.[/1] Voor 2026 gaat de Belastingdienst uit van 6,00% op overige bezittingen zoals crypto, en 1,28% op spaargeld (een voorlopig cijfer).
+### 30
+[1]Heffingsvrij vermogen.[/1] De eerste € 59.357 per persoon is vrijgesteld; € 118.714 als je een fiscale partner hebt.
+### 31
+[1]Tarief.[/1] Je betaalt 36% over het forfaitaire rendement op het deel van je vermogen boven het heffingsvrije bedrag.
+### 32
+Crypto verkopen of ruilen tijdens het jaar heeft geen direct fiscaal gevolg: de waarde op 1 januari telt. Was je werkelijke rendement lager dan het forfaitaire rendement, dan kun je dat mogelijk aantonen via de tegenbewijsregeling.
+### 33
+Heel actief handelen
+### 34
+Handel je zo intensief dat het verder gaat dan normaal vermogensbeheer, dan kan de Belastingdienst je winst belasten als inkomen in box 1, tegen tarieven tot ongeveer 50%.
+### 35
+Rekentool: hoeveel box 3-heffing?
+### 36
+Een vereenvoudigde schatting voor 2026, zonder schulden. Vul de waarden op 1 januari in euro in.
+### 37
+[1]Crypto[/1][2/]
+### 38
+[1]Andere beleggingen (aandelen, fondsen)[/1][2/]
+### 39
+[1]Spaargeld[/1][2/]
+### 40
+[1][2/] Ik heb een fiscale partner[/1]
+### 41
+[1]Totaal vermogen[/1][2]—[/2]
+### 42
+[1]Heffingsvrij[/1][2]—[/2]
+### 43
+[1]Belastbaar rendement[/1][2]—[/2]
+### 44
+[1]Box 3-heffing (36%)[/1][2]—[/2]
+### 45
+[1]Waarvan door crypto[/1][2]—[/2]
+### 46
+Groen: heffingsvrij deel van je vermogen. Rood: belast deel. Voorbeeldbedragen ingevuld. Dit is een schatting, geen belastingadvies.
+### 47
+Vanaf 2029: belasting op je werkelijke rendement
+### 48
+Op 15 december 2026 nam de Eerste Kamer de wet op box 3 op basis van werkelijk rendement aan. Vanaf 2029 betaal je belasting op wat je vermogen echt opbrengt. Voor crypto is dat de waardeverandering over het jaar, ook als je niet verkoopt. Een stijging wordt belast; een daling kun je verrekenen met latere winsten.
+### 49
+De aangenomen wet heeft een tarief van 35,5%, met een hoger tarief boven een bepaald rendement, en een heffingsvrij rendement per persoon. De regering wil crypto later, vanaf 2030, onder een aparte vermogenswinstbelasting brengen, maar daarvoor is een eigen wet nodig. Bedragen en data kunnen tot dan nog veranderen.
+### 50
+Aangifte en melden
+### 51
+[1]Zelf aangeven.[/1] Vul de waarde van je crypto op 1 januari in bij 'overige bezittingen' in box 3 van je aangifte inkomstenbelasting, ook crypto op buitenlandse platformen en in je eigen wallet.
+### 52
+[1]De Belastingdienst ziet het.[/1] Door de Europese DAC8-regels geven cryptoplatformen vanaf 2026 informatie over hun klanten door aan de belastingdiensten.
+### 53
+[1]Staking, uitlenen en mining[/1] kunnen anders belast worden, bijvoorbeeld in box 1. Twijfel je, vraag het een belastingadviseur.
+### 54
+Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Voor je eigen situatie raadpleeg je de Belastingdienst of een belastingadviseur.
+### 55
+Bronnen
+### 56
+[1]Belastingdienst – box 3 en crypto[/1]
+### 57
+[1]Rijksoverheid – box 3 op basis van werkelijk rendement[/1]
+### 58
+[1]AFM – crypto en MiCA[/1]
+### 59
+[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
+### 60
+In het kort
+### 61
+Crypto telt mee als vermogen in box 3.
+### 62
+De waarde op 1 januari telt, niet je verkopen.
+### 63
+36% over een forfaitair rendement van 6,00%.
+### 64
+Vanaf 2029: belasting op je werkelijke rendement.
+### 65
+Kies een platform met een MiCA-vergunning.

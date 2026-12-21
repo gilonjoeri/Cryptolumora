@@ -1,0 +1,65 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Monitoraggio</div>
+<h1>Il mio portafoglio cripto</h1>
+<p class="lead">Tieni d'occhio cosa possiedi, quanto vale oggi e quanto sei diversificato. Tutto resta privato nel tuo browser: non vediamo e non salviamo nulla.</p>
+<div class="pf-top">
+<div><small>Valore attuale</small><b id="p-waarde">—</b></div>
+<div><small>Investito</small><b id="p-inleg">—</b></div>
+<div><small>Guadagno o perdita</small><b id="p-wv">—</b></div>
+<div><small>Se le cripto scendono del 60%</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Aggiungi una moneta</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Moneta</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Numero di monete</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Prezzo di acquisto per moneta (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Aggiungi</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Annulla</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Esempio</span><span class="small muted">Sono posizioni inventate per mostrare come funziona.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Cancella l'esempio</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Moneta</th><th scope="col" class="num">Quantità</th><th scope="col" class="num">Prezzo di acquisto</th><th scope="col" class="num">Prezzo attuale</th><th scope="col" class="num">Valore</th><th scope="col" class="num">Guadagno / perdita</th><th scope="col"><span class="sr">Azioni</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Copia i dati come backup</button> <button class="btn ghost" type="button" id="p-wis">Cancella tutto</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Ripartizione</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Aggiungi monete per vedere la tua ripartizione.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Controllo della diversificazione</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">I tuoi risparmi e investimenti totali in euro (facoltativo)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="Per esempio 40000"></div>
+<p class="small muted" style="margin:10px 0 0">Questo controllo descrive i rischi della tua ripartizione. Non è un consiglio di comprare o vendere qualcosa.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Perché diversificare conta così tanto</h2>
+<p>Una sola moneta può perdere quasi tutto il suo valore in poco tempo. A maggio 2022 TerraUSD e LUNA sono crollate in pochi giorni e sono svaniti decine di miliardi di dollari. A novembre 2022 l'exchange FTX è fallito e i clienti non hanno potuto accedere ai loro soldi per mesi. Chi aveva tutto su una moneta o su una piattaforma ha perso tutto in un colpo.</p>
+<p>Diversificare limita i danni di un singolo imprevisto, ma non protegge da un calo dell'intero mercato: in un crollo quasi tutte le monete scendono insieme. Per questo il controllo guarda anche alla quota di cripto sul tuo patrimonio totale. Leggi di più in <a href="strategie.html">strategie</a> e <a href="rischi.html">rischi</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Annulla</button></div>

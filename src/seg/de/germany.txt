@@ -1,0 +1,138 @@
+### 0
+Deutschland-Ratgeber · aktualisiert im Dezember 2026
+### 1
+Krypto in Deutschland: kaufen, Regeln und Steuern
+### 2
+In Deutschland ist Krypto, die Sie nach mehr als einem Jahr verkaufen, steuerfrei. Verkaufen Sie früher, zahlen Sie Ihren persönlichen Einkommensteuersatz, es sei denn, Ihre Gewinne bleiben unter 1.000 €. So funktioniert es, und das würde die geplante Reform ändern.
+### 3
+Krypto in Deutschland: kaufen, Regeln und Steuern
+### 4
+Eckdaten der Kryptosteuer in Deutschland
+### 5
+Haltefrist für steuerfreie Gewinne
+### 6
+1 Jahr
+### 7
+[1]Verkauf nach mehr als einem Jahr[/1][2]Steuerfrei[/2]
+### 8
+[1]Verkauf innerhalb eines Jahres[/1][2]Persönlicher Steuersatz[/2]
+### 9
+[1]Freigrenze, alle privaten Veräußerungen[/1][2]Unter 1.000 €[/2]
+### 10
+[1]Freigrenze für Staking- und Lending-Einkünfte[/1][2]Unter 256 €[/2]
+### 11
+[1]Geplante Reform ab 2027[/1][2]Noch kein Gesetz[/2]
+### 12
+Kapitel
+### 13
+[1]Sicher kaufen[/1][2]Regeln und Aufsicht[/2][3]Steuern[/3][4]Rechner[/4][5]Geplante Reform[/5][6]Steuererklärung[/6][7]Quellen[/7]
+### 14
+Krypto kaufen in Deutschland, Schritt für Schritt
+### 15
+[1]Wählen Sie eine Plattform mit MiCA-Lizenz.[/1] Seit Ende 2025 brauchen Plattformen in Deutschland eine europäische MiCA-Lizenz. Prüfen Sie die Unternehmensdatenbank der BaFin, das ESMA-Register und die Verbraucherwarnungen der BaFin.
+### 16
+[1]Eröffnen Sie ein Konto und weisen Sie sich aus.[/1] Das ist gesetzlich vorgeschrieben. Eine Plattform, die Ihre Identität nicht prüft, arbeitet nicht nach europäischen Regeln.
+### 17
+[1]Zahlen Sie einen kleinen Betrag ein.[/1] Meist per Überweisung oder Karte. Fangen Sie klein an, damit Sie lernen, ohne viel zu riskieren.
+### 18
+[1]Achten Sie auf alle Kosten.[/1] Handelsgebühren, Spread und Auszahlungsgebühren können bei kleinen Beträgen mehrere Prozent ausmachen.
+### 19
+[1]Entscheiden Sie, wo Sie Ihre Krypto aufbewahren.[/1] Auf der Plattform ist es einfach; in Ihrer eigenen Wallet haben Sie mehr Kontrolle und mehr Verantwortung. Lesen Sie die Erklärung zu [2]Wallets und Aufbewahrung[/2].
+### 20
+[1]Notieren Sie jedes Kaufdatum.[/1] In Deutschland entscheidet die Haltedauer, ob Sie Steuern zahlen. Bewahren Sie Datum, Menge und Preis jedes Kaufs und Verkaufs auf.
+### 21
+[1]Es gibt keine Einlagensicherung.[/1] Die deutsche Einlagensicherung deckt keine Krypto ab. Geht eine Plattform pleite, bekommen Sie Ihre Coins nur zurück, wenn sie vom Geld der Plattform getrennt verwahrt wurden, wie MiCA es verlangt.
+### 22
+Regeln und Aufsicht
+### 23
+MiCA: das EU-Kryptogesetz
+### 24
+Die europäische Verordnung MiCA gilt seit dem 30. Dezember 2024 vollständig. Plattformen brauchen eine Lizenz, müssen Kundenvermögen getrennt halten, klar informieren und ihre Kunden vor Marktmissbrauch schützen. In Deutschland endete die Übergangsfrist für bestehende Anbieter Ende Dezember 2025.
+### 25
+Die BaFin
+### 26
+Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) erteilt in Deutschland die MiCA-Lizenzen und beaufsichtigt Kryptoplattformen. In ihrer Unternehmensdatenbank können Sie prüfen, ob ein Anbieter seine Dienste anbieten darf, und die BaFin warnt öffentlich vor Anbietern ohne Erlaubnis.
+### 27
+Steuern auf Krypto
+### 28
+Für Privatanleger gilt Krypto als „anderes Wirtschaftsgut“. Gewinne aus dem Verkauf sind private Veräußerungsgeschäfte (§ 23 des Einkommensteuergesetzes).
+### 29
+Die einjährige Haltefrist
+### 30
+Liegt zwischen Kauf und Verkauf mehr als ein Jahr, ist Ihr Gewinn komplett steuerfrei, egal wie hoch er ist. Verkaufen Sie innerhalb eines Jahres, wird der Gewinn Ihrem Einkommen hinzugerechnet und mit Ihrem persönlichen Steuersatz zwischen 14 und 45 % besteuert. Deutschland nutzt die FIFO-Methode: Die zuerst gekauften Coins gelten als zuerst verkauft.
+### 31
+Die Freigrenze von 1.000 €
+### 32
+Gewinne aus allen privaten Veräußerungen eines Jahres zusammen bleiben steuerfrei, wenn sie unter 1.000 € liegen. Das ist eine Freigrenze, kein Freibetrag: Ab 1.000 € wird der gesamte Betrag besteuert. Verluste aus privaten Veräußerungen lassen sich mit Gewinnen aus privaten Veräußerungen verrechnen, auch im Vorjahr oder in späteren Jahren.
+### 33
+Was zählt als Verkauf?
+### 34
+Krypto gegen Euro verkaufen;
+### 35
+Krypto gegen andere Krypto tauschen;
+### 36
+mit Krypto ein Produkt oder eine Dienstleistung bezahlen.
+### 37
+Staking und Lending
+### 38
+Belohnungen aus Staking und Lending sind Einkünfte und bleiben nur steuerfrei, wenn sie insgesamt unter 256 € im Jahr liegen. Staking verlängert die Haltefrist Ihrer Coins nicht.
+### 39
+Rechner: steuerfrei oder steuerpflichtig?
+### 40
+Eine vereinfachte Schätzung für 2026, ohne Kirchensteuer. Beträge in Euro eingeben.
+### 41
+[1]Gewinne mit Coins, bis zu einem Jahr gehalten[/1][2/]
+### 42
+[1]Gewinne mit Coins, länger als ein Jahr gehalten[/1][2/]
+### 43
+[1]Andere private Veräußerungsgewinne in diesem Jahr[/1][2/]
+### 44
+[1]Ihr persönlicher Steuersatz (%)[/1][2/]
+### 45
+[1]Steuerfrei[/1][2]—[/2]
+### 46
+[1]Steuerpflichtig[/1][2]—[/2]
+### 47
+[1]Geschätzte Steuer[/1][2]—[/2]
+### 48
+[1]Freigrenze[/1][2]—[/2]
+### 49
+Grün: steuerfreie Gewinne. Rot: steuerpflichtige Gewinne. Beispielbeträge sind eingetragen. Das ist eine Schätzung, keine Steuerberatung.
+### 50
+Die geplante Reform
+### 51
+Mit seinen Haushaltsplänen für 2027, vorgestellt im Juli 2026, kündigte die Bundesregierung an, die steuerfreie Haltefrist abschaffen zu wollen. Am 30. September 2026 veröffentlichte das Bundesfinanzministerium einen Referentenentwurf: Krypto, die nach dem 31. Dezember 2026 gekauft wird, würde zu den Einkünften aus Kapitalvermögen zählen und pauschal mit 25 % besteuert, egal wie lange Sie sie halten. Für vorher gekaufte Krypto blieben die alten Regeln.
+### 52
+Das ist kein Gesetz. Der Entwurf wurde bis zur Kabinettssitzung am 16. Dezember 2026 nicht beschlossen, und ob und wie die Reform 2027 wieder aufgegriffen wird, ist offen. Wir berichten in den [1]News der Woche[/1], sobald etwas entschieden ist.
+### 53
+Steuererklärung und Meldungen
+### 54
+[1]Selbst erklären.[/1] Steuerpflichtige private Veräußerungsgeschäfte tragen Sie in der Anlage SO Ihrer Steuererklärung ein.
+### 55
+[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Deutschland umgesetzt durch das Kryptowerte-Steuertransparenzgesetz, melden Plattformen die Transaktionen ihrer Kunden. Das Bundeszentralamt für Steuern erhält die Meldungen für 2026 bis zum 31. Juli 2027.
+### 56
+[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis, dass die Haltefrist abgelaufen ist.
+### 57
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
+### 58
+Quellen
+### 59
+[1]Bundesministerium der Finanzen – Besteuerung von Kryptowerten[/1]
+### 60
+[1]BaFin – Kryptowerte, MiCA und Unternehmensdatenbank[/1]
+### 61
+[1]Bundeszentralamt für Steuern – DAC8-Meldungen[/1]
+### 62
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+### 63
+Kurz gesagt
+### 64
+Länger als ein Jahr gehalten: steuerfrei.
+### 65
+Innerhalb eines Jahres: persönlicher Steuersatz.
+### 66
+Unter 1.000 € private Veräußerungsgewinne: keine Steuer.
+### 67
+Die Reform für 2027 ist noch kein Gesetz.
+### 68
+Wählen Sie eine Plattform mit MiCA-Lizenz.

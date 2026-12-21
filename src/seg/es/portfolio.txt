@@ -1,0 +1,64 @@
+### 0
+Seguimiento
+### 1
+Mi cartera cripto
+### 2
+Lleva el control de lo que tienes, de cuánto vale hoy y de lo diversificado que estás. Todo queda privado en tu navegador: no vemos ni guardamos nada.
+### 3
+[1]Valor actual[/1][2]—[/2]
+### 4
+[1]Invertido[/1][2]—[/2]
+### 5
+[1]Ganancia o pérdida[/1][2]—[/2]
+### 6
+[1]Si la cripto cae un 60 %[/1][2]—[/2]
+### 7
+Añadir una moneda
+### 8
+[1]Moneda[/1]
+### 9
+0,05
+### 10
+[1]Número de monedas[/1][2/]
+### 11
+[1]Precio de compra por moneda (€)[/1][2/]
+### 12
+[1]Añadir[/1][2]Cancelar[/2]
+### 13
+[1]Ejemplo[/1][2]Son posiciones inventadas para mostrar cómo funciona.[/2][3]Borrar el ejemplo[/3]
+### 14
+Moneda
+### 15
+Cantidad
+### 16
+Precio de compra
+### 17
+Precio actual
+### 18
+Valor
+### 19
+Ganancia / pérdida
+### 20
+[1]Acciones[/1]
+### 21
+[1]Copiar los datos como copia de seguridad[/1] [2]Borrarlo todo[/2]
+### 22
+Distribución
+### 23
+Añade monedas para ver tu distribución.
+### 24
+Control de diversificación
+### 25
+Por ejemplo 40000
+### 26
+[1]Tus ahorros e inversiones totales en euros (opcional)[/1][2/]
+### 27
+Este control describe los riesgos de tu distribución. No es un consejo para comprar o vender nada.
+### 28
+Por qué importa tanto diversificar
+### 29
+Una sola moneda puede perder casi todo su valor en poco tiempo. En mayo de 2022, TerraUSD y LUNA se hundieron en pocos días y se evaporaron decenas de miles de millones de dólares. En noviembre de 2022 quebró la plataforma FTX y sus clientes no pudieron acceder a su dinero durante meses. Quien lo tenía todo en una moneda o en una plataforma lo perdió todo de golpe.
+### 30
+Diversificar limita el daño de un solo revés, pero no protege de una caída de todo el mercado: en un desplome, casi todas las monedas caen a la vez. Por eso este control también mira qué parte de tu patrimonio total está en cripto. Lee más en [1]estrategias[/1] y [2]riesgos[/2].
+### 31
+[1][/1][2]Deshacer[/2]

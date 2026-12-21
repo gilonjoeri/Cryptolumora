@@ -1,0 +1,38 @@
+### 0
+À propos
+### 1
+Des explications honnêtes sur la crypto, pour l'Europe
+### 2
+CryptoLumora est un site indépendant sur la crypto, conçu en Belgique pour des lecteurs de toute l'Europe. Lumen signifie lumière en latin, et c'est ce que nous voulons apporter dans un marché plein de battage : des explications calmes, l'actualité de la semaine et les risques que d'autres préfèrent taire.
+### 3
+Nos principes
+### 4
+[1]Aucun conseil d'achat ou de vente.[/1] Nous ne vous disons jamais quelle crypto acheter ni quand vendre. Nous expliquons, pour que vous puissiez décider vous-même.
+### 5
+[1]Les risques d'abord.[/1] À chaque hausse correspond l'histoire des chutes. C'est pourquoi un avertissement sur les risques figure en haut de chaque page.
+### 6
+[1]Sources à l'appui.[/1] Chaque actualité renvoie aux sources sur lesquelles elle s'appuie, pour que vous puissiez vérifier vous-même.
+### 7
+[1]Votre pays, vos règles.[/1] La fiscalité et la supervision varient selon les pays. Nous présentons les règles de la Belgique, des Pays-Bas, de la France, de l'Espagne, de l'Allemagne et de l'Italie, et les règles européennes pour tous les autres. Vous choisissez votre pays en haut de chaque page.
+### 8
+Comment naît le résumé de la semaine
+### 9
+Chaque lundi paraît un nouveau résumé de la semaine en six langues. Nous suivons des sources d'information internationales et nationales, sélectionnons ce qui compte le plus pour les lecteurs en Europe et le résumons avec nos propres mots, en expliquant chaque fois ce que cela signifie pour vous. Une actualité qui ne concerne qu'un pays est montrée aux lecteurs de ce pays. Nous utilisons des outils d'IA pour rassembler, résumer et traduire ; les sources figurent toujours avec l'article. Vous repérez quand même une erreur ? Dites-le-nous et nous la corrigerons.
+### 10
+Comment nous gagnons de l'argent
+### 11
+CryptoLumora est gratuit et financé par des publicités Google AdSense. Ces publicités sont choisies automatiquement par Google et clairement marquées « Publicité ». Une publicité sur ce site n'est pas une recommandation de notre part. Nous n'écrivons pas d'articles payés. Si cela devait changer, nous l'indiquerions clairement comme publicité, avec l'avertissement obligatoire sur les risques.
+### 12
+Contact
+### 13
+Des questions, des remarques ou une erreur repérée ? Écrivez-nous à [1]{{email}}[/1]. Nous ne répondons pas aux questions sur ce que vous devriez personnellement acheter ou vendre.
+### 14
+Vous pensez avoir été arnaqué ? Lisez d'abord [1]que faire en cas de fraude[/1].
+### 15
+Mentions légales
+### 16
+CryptoLumora &middot; Belgique &middot; {{email}}[1/]Lisez aussi notre [2]politique de confidentialité et de cookies[/2] et l'[3]avertissement[/3].
+### 17
+Partager CryptoLumora
+### 18
+CryptoLumora : des explications honnêtes sur la crypto

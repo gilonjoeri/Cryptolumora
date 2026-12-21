@@ -1,0 +1,64 @@
+### 0
+Monitoraggio
+### 1
+Il mio portafoglio cripto
+### 2
+Tieni d'occhio cosa possiedi, quanto vale oggi e quanto sei diversificato. Tutto resta privato nel tuo browser: non vediamo e non salviamo nulla.
+### 3
+[1]Valore attuale[/1][2]—[/2]
+### 4
+[1]Investito[/1][2]—[/2]
+### 5
+[1]Guadagno o perdita[/1][2]—[/2]
+### 6
+[1]Se le cripto scendono del 60%[/1][2]—[/2]
+### 7
+Aggiungi una moneta
+### 8
+[1]Moneta[/1]
+### 9
+0,05
+### 10
+[1]Numero di monete[/1][2/]
+### 11
+[1]Prezzo di acquisto per moneta (€)[/1][2/]
+### 12
+[1]Aggiungi[/1][2]Annulla[/2]
+### 13
+[1]Esempio[/1][2]Sono posizioni inventate per mostrare come funziona.[/2][3]Cancella l'esempio[/3]
+### 14
+Moneta
+### 15
+Quantità
+### 16
+Prezzo di acquisto
+### 17
+Prezzo attuale
+### 18
+Valore
+### 19
+Guadagno / perdita
+### 20
+[1]Azioni[/1]
+### 21
+[1]Copia i dati come backup[/1] [2]Cancella tutto[/2]
+### 22
+Ripartizione
+### 23
+Aggiungi monete per vedere la tua ripartizione.
+### 24
+Controllo della diversificazione
+### 25
+Per esempio 40000
+### 26
+[1]I tuoi risparmi e investimenti totali in euro (facoltativo)[/1][2/]
+### 27
+Questo controllo descrive i rischi della tua ripartizione. Non è un consiglio di comprare o vendere qualcosa.
+### 28
+Perché diversificare conta così tanto
+### 29
+Una sola moneta può perdere quasi tutto il suo valore in poco tempo. A maggio 2022 TerraUSD e LUNA sono crollate in pochi giorni e sono svaniti decine di miliardi di dollari. A novembre 2022 l'exchange FTX è fallito e i clienti non hanno potuto accedere ai loro soldi per mesi. Chi aveva tutto su una moneta o su una piattaforma ha perso tutto in un colpo.
+### 30
+Diversificare limita i danni di un singolo imprevisto, ma non protegge da un calo dell'intero mercato: in un crollo quasi tutte le monete scendono insieme. Per questo il controllo guarda anche alla quota di cripto sul tuo patrimonio totale. Leggi di più in [1]strategie[/1] e [2]rischi[/2].
+### 31
+[1][/1][2]Annulla[/2]

@@ -1,0 +1,156 @@
+### 0
+Academia
+### 1
+Aprende cripto, de cero a con confianza
+### 2
+¿Qué es una blockchain, por qué tiene valor bitcoin y cómo guardar cripto de forma segura? Esta guía lo explica con calma y en lenguaje sencillo. Calcula unos veinte minutos de lectura.
+### 3
+Aprende cripto desde cero: la guía de CryptoLumora
+### 4
+Capítulos
+### 5
+[1]¿Qué es cripto?[/1][2]Blockchain[/2][3]Bitcoin[/3][4]Ethereum[/4][5]Altcoins y memecoins[/5][6]Stablecoins[/6][7]Monederos y custodia[/7][8]Enviar[/8][9]Seguir leyendo[/9]
+### 6
+¿Qué es cripto?
+### 7
+Las criptomonedas son activos digitales que no emite un banco ni un gobierno. Una red de miles de ordenadores en todo el mundo lleva entre todos la cuenta de quién posee qué. Eso ocurre en un registro público: la blockchain. Cualquiera puede consultar ese registro; nadie puede cambiarlo por su cuenta.
+### 8
+La palabra «cripto» viene de la criptografía: las matemáticas que garantizan que solo el dueño de una moneda puede gastarla. Demuestras que eres el dueño con una clave secreta, una especie de contraseña muy larga. Quien tiene esa clave tiene las monedas.
+### 9
+[1]2009[/1][2]Se lanza bitcoin, la primera criptomoneda[/2]
+### 10
+[1]21 millones[/1][2]Número máximo de bitcoins que existirán jamás[/2]
+### 11
+[1]Miles[/1][2]De otras monedas y tokens, la mayoría sin valor duradero[/2]
+### 12
+En la UE, la cripto se llama oficialmente «criptoactivos». No es moneda de curso legal como el euro: una tienda no está obligada a aceptarla y no hay garantía de depósitos si una plataforma quiebra.
+### 13
+¿Cómo funciona una blockchain?
+### 14
+Imagina un libro de cuentas que no lleva un solo banco, sino del que miles de ordenadores tienen una copia idéntica. Las nuevas transacciones se agrupan en un [1]bloque[/1]. Cada bloque contiene una huella digital (un «hash») del bloque anterior. Así se forma una cadena de bloques: una block-chain.
+### 15
+Si alguien intenta falsificar una transacción antigua, la huella de ese bloque cambia y ninguno de los bloques siguientes encaja. Los demás ordenadores de la red rechazan la versión falsa. Por eso una blockchain es muy difícil de manipular.
+### 16
+¿Quién decide qué bloque se añade?
+### 17
+Hay dos sistemas principales:
+### 18
+[1]Prueba de trabajo[/1] (bitcoin): los «mineros» usan ordenadores potentes para resolver acertijos. El primero que lo consigue añade el siguiente bloque y recibe bitcoins nuevos como recompensa. Consume mucha electricidad, pero hace los ataques muy caros.
+### 19
+[1]Prueba de participación[/1] (ethereum y muchas otras): los «validadores» bloquean sus propias monedas como garantía. Quien hace trampa pierde parte de esa garantía. Consume mucha menos energía.
+### 20
+Bitcoin: ¿oro digital?
+### 21
+Bitcoin lo ideó en 2008 alguien que se hacía llamar Satoshi Nakamoto, cuya identidad real sigue siendo desconocida. La red arrancó en enero de 2009. Bitcoin es la criptomoneda más grande y conocida.
+### 22
+Lo especial de bitcoin es su oferta fija: nunca habrá más de 21 millones. Aproximadamente cada cuatro años la recompensa de los mineros se reduce a la mitad (el «halving»), así que los bitcoins nuevos se crean cada vez más despacio. El último halving fue en abril de 2024. Por eso sus defensores comparan bitcoin con el oro digital.
+### 23
+[1]Ojo:[/1] la escasez por sí sola no da valor. Bitcoin no paga intereses, alquiler ni beneficios. Su precio depende por completo de lo que otros estén dispuestos a pagar. Eso explica las grandes oscilaciones: de un récord de unos 110.000 € en octubre de 2025 a unos 44.000 € en diciembre de 2026.
+### 24
+No tienes que comprar un bitcoin entero. Un bitcoin se divide en cien millones de «satoshis» (sats), así que puedes comprar un trocito por unos pocos euros.
+### 25
+Ethereum y los contratos inteligentes
+### 26
+Ethereum es la segunda blockchain más grande. Mientras bitcoin quiere ser sobre todo dinero, ethereum es una especie de ordenador mundial. Los desarrolladores pueden desplegar en ella [1]contratos inteligentes[/1]: programas que ejecutan automáticamente lo acordado, sin intermediarios.
+### 27
+Entre otras cosas, funcionan en ella:
+### 28
+[1]DeFi[/1] (finanzas descentralizadas): pedir prestado, prestar e intercambiar sin banco. Las rentabilidades altas suelen ir de la mano de riesgos altos y hackeos.
+### 29
+[1]Tokens[/1]: monedas propias de proyectos, construidas sobre ethereum.
+### 30
+[1]NFT[/1]: pruebas digitales de propiedad únicas, por ejemplo de arte o entradas.
+### 31
+[1]Redes de capa 2[/1]: redes más rápidas y baratas que se apoyan en ethereum.
+### 32
+Desde septiembre de 2022 ethereum usa prueba de participación. La moneda de la red se llama ether (ETH). Cada acción cuesta una comisión, llamada «gas».
+### 33
+Altcoins, tokens y memecoins
+### 34
+Todas las monedas que no son bitcoin se llaman [1]altcoins[/1]. Algunas tienen su propia blockchain (como Solana, Cardano o XRP); otras son tokens sobre una blockchain existente. Hay decenas de miles. La gran mayoría desaparece al cabo de unos años o casi no vale nada.
+### 35
+[1]Las memecoins[/1] como Dogecoin o Shiba Inu nacieron como una broma y no suelen tener otro fin que la especulación. Su precio lo mueve el bombo en redes sociales. Pueden multiplicarse en poco tiempo, pero perder igual de rápido entre un 80 y un 99 %.
+### 36
+En qué fijarte en una moneda
+### 37
+¿Qué hace realmente el proyecto?
+### 38
+¿Quién está detrás y es gente conocida?
+### 39
+¿Cuántas monedas tienen los fundadores?
+### 40
+¿Se negocia en plataformas grandes y reguladas?
+### 41
+Señales de alarma
+### 42
+Beneficio garantizado o «ahora o nunca»
+### 43
+Promoción por influencers pagados
+### 44
+Sin creadores, o creadores anónimos
+### 45
+Puedes comprar, pero no vender
+### 46
+Stablecoins
+### 47
+Una stablecoin es una criptomoneda que busca mantener un valor fijo, normalmente un dólar o un euro. El emisor dice tener reservas para ello, como efectivo y bonos del Estado. Ejemplos conocidos son USDC y EURC (de Circle) y USDT (de Tether).
+### 48
+En la UE, la ley cripto [1]MiCA[/1] fija normas estrictas para las stablecoins. Los emisores necesitan licencia. Las stablecoins sin ella, como USDT, van desapareciendo de las plataformas europeas.
+### 49
+[1]Estable no es lo mismo que seguro.[/1] En mayo de 2022 se hundió la stablecoin TerraUSD, que no estaba respaldada por reservas reales. Miles de inversores lo perdieron casi todo. Una stablecoin solo es tan fiable como su emisor y sus reservas.
+### 50
+Monederos: ¿cómo se guarda la cripto?
+### 51
+Un monedero no guarda las monedas en sí, porque viven en la blockchain. Un monedero guarda tus [1]claves[/1]: la prueba de que las monedas son tuyas. Hay a grandes rasgos dos formas:
+### 52
+En una plataforma (custodia)
+### 53
+La plataforma gestiona las claves por ti
+### 54
+Fácil; una contraseña olvidada se puede restablecer
+### 55
+Si la plataforma quiebra o la hackean, puedes perderlo todo (como con FTX en 2022)
+### 56
+Autocustodia
+### 57
+Gestionas las claves en tu propio monedero
+### 58
+Nadie puede bloquear tus monedas
+### 59
+Si pierdes tu frase de recuperación, tus monedas se pierden para siempre. Nadie puede ayudarte.
+### 60
+La frase de recuperación (frase semilla)
+### 61
+Al crear tu propio monedero recibes 12 o 24 palabras. Con esas palabras cualquiera, en cualquier parte del mundo, puede restaurar tu monedero y vaciarlo. Por eso:
+### 62
+Escríbelas en papel o grábalas en metal. Guárdalas en un lugar seguro, quizá en dos sitios.
+### 63
+Nunca les hagas una foto ni una captura de pantalla, y no las guardes en la nube, el correo o tus notas.
+### 64
+[1]Nunca[/1] se las des a nadie. Ningún servicio de ayuda, monedero o plataforma te las pedirá. Quien las pide es un estafador.
+### 65
+Monederos calientes y fríos
+### 66
+Un [1]monedero caliente[/1] es una app en tu móvil u ordenador, conectada a internet: práctica para importes pequeños. Un [2]monedero frío[/2] o monedero hardware es un dispositivo aparte que guarda tus claves sin conexión: más seguro para importes mayores. Compra siempre un monedero hardware directamente al fabricante, nunca de segunda mano.
+### 67
+Enviar cripto: tres cosas que debes saber
+### 68
+[1]Una transacción es irreversible.[/1] No hay un banco que anule el pago. Lo enviado, enviado está.
+### 69
+[1]Elige la red correcta.[/1] La misma moneda puede existir en varias redes. Si envías a una dirección de otra red, a menudo pierdes el dinero. Prueba con un importe pequeño.
+### 70
+[1]Comprueba la dirección completa.[/1] Hay malware que cambia una dirección copiada por la de un estafador. Revisa también los primeros y los últimos caracteres.
+### 71
+Seguir leyendo
+### 72
+Ya conoces lo básico. Sigue leyendo sobre {{guide:comprar cripto e impuestos %s}}, [1]estrategias para limitar el riesgo[/1] y [2]los peligros y los trucos de las estafas[/2]. ¿No has entendido un término? Búscalo en el [3]glosario[/3].
+### 73
+Ir a
+### 74
+{{guide:Impuestos %s}}
+### 75
+[1]Detectar estafas[/1]
+### 76
+[1]Glosario[/1]
+### 77
+[1]Las noticias de esta semana[/1]

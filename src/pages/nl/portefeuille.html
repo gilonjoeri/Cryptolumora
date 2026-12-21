@@ -1,0 +1,66 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Opvolging</div>
+<h1>Mijn cryptoportefeuille</h1>
+<p class="lead">Houd bij wat je bezit, wat het vandaag waard is en hoe goed je gespreid bent. Alles blijft privé in je eigen browser: we zien en bewaren niets.</p>
+<div class="pf-top">
+<div><small>Waarde nu</small><b id="p-waarde">—</b></div>
+<div><small>Ingelegd</small><b id="p-inleg">—</b></div>
+<div><small>Winst of verlies</small><b id="p-wv">—</b></div>
+<div><small>Als crypto 60% daalt</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Munt toevoegen</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Munt</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Aantal munten</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Aankoopprijs per munt (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Toevoegen</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Annuleren</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Voorbeeldgegevens</span><span class="small muted">Dit zijn verzonnen posities om te tonen hoe het werkt.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Voorbeeld wissen</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Munt</th><th scope="col" class="num">Aantal</th><th scope="col" class="num">Aankoopprijs</th><th scope="col" class="num">Koers nu</th><th scope="col" class="num">Waarde</th><th scope="col" class="num">Winst / verlies</th><th scope="col"><span class="sr">Acties</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Gegevens kopiëren als back-up</button>
+<button class="btn ghost" type="button" id="p-wis">Alles wissen</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Verdeling</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Voeg munten toe om je verdeling te zien.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Spreidingscheck</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">Je totale spaargeld en beleggingen in euro (optioneel)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="Bijvoorbeeld 40000"></div>
+<p class="small muted" style="margin:10px 0 0">Deze check beschrijft risico's in je verdeling. Het is geen advies om iets te kopen of te verkopen.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Waarom spreiding zo belangrijk is</h2>
+<p>Eén munt kan in korte tijd bijna al zijn waarde verliezen. In mei 2022 stortten TerraUSD en LUNA binnen enkele dagen in en verdampte tientallen miljarden dollar. In november 2022 ging de beurs FTX failliet, en klanten konden maandenlang niet aan hun geld. Wie alles op één munt of één platform had staan, verloor in één klap alles.</p>
+<p>Spreiden verkleint de schade van één tegenvaller, maar beschermt niet tegen een daling van de hele markt: in een crash dalen bijna alle munten samen. Daarom kijkt deze check ook naar het aandeel van crypto in je totale vermogen. Lees meer bij <a href="strategie.html">strategieën</a> en <a href="gevaren.html">gevaren</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Ongedaan maken</button></div>

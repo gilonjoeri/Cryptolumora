@@ -1,0 +1,94 @@
+### 0
+[1][2][/2][3]Nuevo: el resumen de esta semana[/3][/1]
+### 1
+Cripto, explicado con claridad
+### 2
+Las noticias cripto más importantes de la semana, precios en euros y guías honestas sobre bitcoin, monederos y las normas fiscales de tu país. Hecho en Bélgica para lectores de toda Europa, con los riesgos bien visibles, no en la letra pequeña.
+### 3
+[1]Leer el resumen semanal[/1][2]Empezar por lo básico[/2]
+### 4
+Independiente
+### 5
+Sin consejos de compra o venta
+### 6
+Normas de tu país
+### 7
+[1]El mercado en euros[/1][2][3][/3]Cargando…[/2]
+### 8
+[1]Cargando precios…[/1]
+### 9
+[1]&nbsp;[/1][2]Todos los precios &rarr;[/2]
+### 10
+Esta semana
+### 11
+Esta semana en cripto
+### 12
+[1]Resumen completo[/1]
+### 13
+Archivo
+### 14
+El año cripto 2026, mes a mes
+### 15
+Bitcoin cotizaba en torno a 90.000 $ a principios de enero y cayó por debajo de 45.000 $ en diciembre. Haz clic en un mes para leer lo que pasó.
+### 16
+[1]Ir al archivo[/1]
+### 17
+Resultado mensual de bitcoin en 2026
+### 18
+Resultado mensual de bitcoin en dólares, redondeado. *Diciembre: hasta el 19 de diciembre.
+### 19
+¿Nuevo en cripto?
+### 20
+Empieza aquí
+### 21
+Cripto para principiantes
+### 22
+¿Qué es una blockchain, por qué tiene valor bitcoin y en qué se diferencia de ethereum y las stablecoins? Explicado con calma, sin jerga.
+### 23
+[1]Leer la guía &rarr;[/1][2/] {{homecards}} [3]
+### 24
+Riesgos y estafas
+### 25
+Caídas del 60 %, falsos influencers, phishing y hackeos. Aprende las señales de alarma y haz el autotest antes de empezar.
+### 26
+[1]Conoce los riesgos &rarr;[/1][2/]
+### 27
+Antes de poner un solo euro
+### 28
+Cinco reglas que protegen tu bolsillo
+### 29
+Las criptomonedas pueden perder la mitad de su valor en pocos meses. Bitcoin ha caído cerca de un 60 % desde su máximo de octubre de 2025. Con estas reglas puedes sobrevivir a una caída así.
+### 30
+[1]Hacer el autotest[/1]
+### 31
+Solo dinero que puedas permitirte perder
+### 32
+No los ahorros para el alquiler, los estudios o imprevistos. Cuenta con que puedes perderlo todo.
+### 33
+Nunca todo en una sola moneda
+### 34
+No pongas una gran suma en una sola criptomoneda, y haz que la cripto sea una parte pequeña de tu patrimonio total.
+### 35
+Sin apalancamiento ni préstamos
+### 36
+Con dinero prestado o productos apalancados puedes perderlo todo en minutos.
+### 37
+Nunca compartas tu frase de recuperación
+### 38
+Ningún servicio de ayuda, monedero o plataforma de verdad te pedirá nunca tus 12 o 24 palabras de recuperación.
+### 39
+Comprueba la plataforma
+### 40
+Elige una plataforma con licencia europea MiCA y consulta la lista de advertencias de {{reg}}.
+### 41
+Gratis y privadas
+### 42
+Herramientas útiles
+### 43
+[1][2]Seguimiento de cartera[/2][3]Sigue el valor, las ganancias y las pérdidas. Tus datos se quedan en tu navegador.[/3][/1] [4][5]Precios y lista de seguimiento[/5][6]Las 50 mayores monedas en euros. Marca tus favoritas con una estrella.[/6][/4] [7][8]Calculadora DCA[/8][9]Mira cómo resulta invertir cada mes con precios que suben, bajan o van a saltos.[/9][/7] {{toolcards}}
+### 44
+¿Conoces a alguien que empieza con cripto?
+### 45
+Envíale CryptoLumora. Unas explicaciones honestas pueden ahorrarle mucho dinero.
+### 46
+CryptoLumora: cripto, explicado con claridad

@@ -1,0 +1,90 @@
+### 0
+Märkte
+### 1
+Kryptokurse in Euro
+### 2
+Die 50 größten Kryptowährungen, live aktualisiert. Markieren Sie Coins mit einem Stern, um sie in Ihrer Watchlist zu verfolgen. Ihre Auswahl bleibt in Ihrem eigenen Browser.
+### 3
+[1]Gesamte Marktkapitalisierung[/1][2]—[/2][3]alle Kryptowährungen zusammen[/3]
+### 4
+[1]Anteil von Bitcoin[/1][2]—[/2][3]an der gesamten Marktkapitalisierung[/3]
+### 5
+[1]Marktstimmung[/1][2]—[/2]
+### 6
+[1]Fear-&amp;-Greed-Index (0 = extreme Angst, 100 = extreme Gier)[/1]
+### 7
+Kurse werden geladen…
+### 8
+Zum Beispiel Bitcoin oder SOL
+### 9
+[1]Coin suchen[/1][2/]
+### 10
+[1]Sortieren nach[/1]
+### 11
+Marktkapitalisierung
+### 12
+Größter Anstieg 24 Std.
+### 13
+Größter Rückgang 24 Std.
+### 14
+Größter Anstieg 7 Tage
+### 15
+Kurs
+### 16
+Name
+### 17
+Ansicht
+### 18
+[1]Alle Coins[/1][2]Watchlist[/2]
+### 19
+[1]Folgen[/1]
+### 20
+Coin
+### 21
+Kurs
+### 22
+24 Stunden
+### 23
+7 Tage
+### 24
+Marktkapitalisierung
+### 25
+Letzte 7 Tage
+### 26
+Kurse werden geladen…
+### 27
+Die Kurse sind unverbindlich und können je nach Plattform abweichen. Ein Stern ist keine Empfehlung: Die Watchlist ist nur eine Gedächtnisstütze.
+### 28
+Umrechnen: Krypto und Euro
+### 29
+[1]Betrag[/1][2/]
+### 30
+[1]Richtung[/1]
+### 31
+Euro in Coin
+### 32
+Coin in Euro
+### 33
+[1]Coin[/1]
+### 34
+[1]Ergebnis[/1]
+### 35
+Plattformen berechnen meist Gebühren und einen Spread, Sie erhalten also etwas weniger als diesen Betrag.
+### 36
+So lesen Sie diese Zahlen
+### 37
+Marktkapitalisierung
+### 38
+Der Preis einer Coin mal die Zahl der umlaufenden Coins. Sie zeigt, wie groß ein Projekt ist, nicht ob es eine gute Anlage ist. Ein niedriger Preis pro Coin macht eine Coin nicht „billig“: Eine Coin für einen Cent mit Hunderten Milliarden Einheiten kann höher bewertet sein als Bitcoin.
+### 39
+Anteil von Bitcoin (Dominanz)
+### 40
+Wie viel des gesamten Kryptomarkts auf Bitcoin entfällt. Steigt der Anteil, flüchten Anleger oft in die größte Coin. Sinkt er, fließt mehr Geld in andere Coins (Altcoins), doch das ist keine Garantie für Gewinne.
+### 41
+Stimmung: Angst und Gier
+### 42
+Der Fear-&amp;-Greed-Index fasst unter anderem Kursbewegungen, Volatilität und soziale Medien zu einer Zahl von 0 bis 100 zusammen. Er beschreibt die Stimmung; er sagt nichts voraus. Extreme Angst kann wochenlang anhalten, wie im Dezember 2026.
+### 43
+24 Stunden und 7 Tage
+### 44
+Die Kursänderung in diesem Zeitraum. Bei Krypto sind Schwankungen von 5 bis 10 % an einem einzigen Tag keine Ausnahme, schauen Sie also nicht nur auf die kurze Frist.

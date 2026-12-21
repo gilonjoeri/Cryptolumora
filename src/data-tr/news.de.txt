@@ -1,0 +1,132 @@
+### 0
+14.–20. Dezember 2026
+### 1
+21. Dezember 2026
+### 2
+Bitcoin schwankt stark, die EU stellt KuCoin kalt und Phishing nimmt zu
+### 3
+Bitcoin schwankte diese Woche zwischen rund 43.800 $ und knapp über 47.000 $ und endete etwa dort, wo die Woche begann. Ether erholte sich stärker. Die EZB erhöhte die Zinsen zum dritten Mal in diesem Jahr, die EU verhängte ein Transaktionsverbot gegen KuCoin Global, und eine Reihe von Datenlecks befeuert gezieltes Phishing.
+### 4
+Bitcoin
+### 5
+≈ 47.000 $
+### 6
+19. Dez. · rund 60 % unter dem Hoch vom Okt. 2025
+### 7
+Ether
+### 8
+≈ 1.574 $
+### 9
+19. Dez. · ein Sprung von rund 10 %
+### 10
+EZB-Einlagenzins
+### 11
+2,75 %
+### 12
+ab 23. Dezember
+### 13
+Stimmung
+### 14
+Extreme Angst
+### 15
+Fear-&-Greed-Index im Dezember
+### 16
+Bitcoin rutscht auf 43.800 $ und springt wieder über 47.000 $
+### 17
+Bitcoin begann die Woche am Montag bei rund 47.200 $, rutschte aber am Dienstag und Mittwoch auf etwa 43.800 $ ab, weil die Zinsangst wuchs und Geld aus Bitcoin-ETFs abfloss. Am Samstag stieg der Kurs wieder über 47.000 $, als diese Abflüsse stoppten und Trader, die auf einen Rückgang gesetzt hatten, ihre Positionen schließen mussten (ein sogenannter Short Squeeze). On-Chain-Daten zeigen, dass der Anteil der Bitcoins im Verlust so hoch ist wie seit elf Jahren nicht mehr, und JPMorgan beschrieb die Positionierung der Anleger als deutlich pessimistisch.
+### 18
+Tagesbewegungen von 5 % oder mehr bleiben normal. Wer nahe dem Hoch von 2025 gekauft hat, sitzt jetzt auf hohen Verlusten. Deshalb sagen wir: Investieren Sie nur Geld, dessen Verlust Sie wirklich verkraften können.
+### 19
+Ether fällt unter 1.400 $ und erholt sich dann um 10 %
+### 20
+Ethereum fiel zu Wochenbeginn unter 1.400 $ und sprang am Samstag um rund 10 % auf etwa 1.574 $, den höchsten Stand seit Anfang Dezember. Gleichzeitig verlassen mehr Validatoren das Staking, als neu hinzukommen. Die Wallet-App MetaMask kündigte an, ihren Staking-Dienst am 31. Januar einzustellen.
+### 21
+Staking ist nicht risikofrei: Ein Dienst kann eingestellt werden, und der Ausstieg kann eine Wartezeit haben. Lesen Sie immer die Bedingungen, bevor Sie Coins festlegen.
+### 22
+Die EZB erhöht die Zinsen zum dritten Mal in diesem Jahr
+### 23
+Am 17. Dezember hob die Europäische Zentralbank ihren Einlagenzins von 2,50 % auf 2,75 % an, gültig ab 23. Dezember. Sie verweist auf den Energieschock, der die Inflation hoch hält; die Inflation im Euroraum lag im November bei 3,7 %. Auch die US-Notenbank Fed (Anfang Dezember) und die Bank of Japan (diese Woche) erhöhten ihre Zinsen.
+### 24
+Höhere Zinsen machen Sparen und Anleihen attraktiver und ziehen oft Geld aus riskanten Anlagen wie Krypto ab. Auch Kredite im Euroraum werden teurer.
+### 25
+EU verbietet Transaktionen mit KuCoin Global: Abheben bis 7. Januar
+### 26
+In ihrem 22. Sanktionspaket gegen Russland verhängte die EU ein Transaktionsverbot gegen die Börse KuCoin Global. Betroffene europäische Kunden haben bis zum 7. Januar 2027 Zeit, die Geschäftsbeziehung zu beenden und ihr Guthaben abzuheben. KuCoin bestreitet die Entscheidung und will vor Gericht ziehen. Laut der Börse ist die österreichische Gesellschaft KuCoin EU nicht betroffen.
+### 27
+Haben Sie noch Krypto bei KuCoin Global? Warten Sie nicht bis zum letzten Tag. Es zeigt auch, warum die Wahl einer Plattform mit europäischer MiCA-Lizenz wichtig ist.
+### 28
+Niederländischer Senat beschließt neue Box 3: Krypto ab 2029 jährlich auf Wertzuwachs besteuert
+### 29
+Am 15. Dezember verabschiedete der niederländische Senat das Gesetz über die Besteuerung des tatsächlichen Ertrags in Box 3 und ein Änderungsgesetz. Ab dem 1. Januar 2029 besteuert Box 3 Ihren tatsächlichen Ertrag. Krypto in der eigenen Wallet wird dann jedes Jahr auf die Wertänderung besteuert, auch wenn Sie nichts verkaufen; Aktien und die meisten anderen Anlagen erst beim Verkauf. Die Regierung nennt einen Satz von 35,5 % (38,5 % auf Erträge über 60.000 €) und einen steuerfreien Ertrag von 1.800 €. Ab 2030 will sie Krypto ebenfalls erst beim Verkauf besteuern, dafür braucht es aber ein eigenes Gesetz. 2027 und 2028 bleibt das heutige System mit fiktiven Erträgen bestehen.
+### 30
+2027 und 2028 ändert sich für Sie nichts. Ab 2029 kann ein steigender Kurs Steuern kosten, auch wenn Sie nicht verkaufen. Details können sich noch ändern.
+### 31
+ESMA: Prüfen Sie, ob Ihr Kryptoanbieter zugelassen ist
+### 32
+Am 15. Dezember veröffentlichte die europäische Aufsicht ESMA eine neue Warnung an Verbraucher, die nationale Aufsichten wie die CONSOB weitergaben. Seit dem 1. Juli 2026 dürfen nur zugelassene Anbieter Kryptodienste für Kunden in der EU erbringen, und nur bei ihnen gilt der Schutz von MiCA. Ein bekannter Name reicht nicht.
+### 33
+Bevor Sie ein Konto eröffnen oder Coins verschieben, suchen Sie den genauen Namen der Plattform im ESMA-Register. Das dauert zwei Minuten und kann Ihnen viel Geld sparen.
+### 34
+Deutschland: Reform der Kryptosteuer scheitert vorerst im Kabinett
+### 35
+Der Entwurf des Bundesfinanzministeriums, ab 2027 gekaufte Krypto als Kapitaleinkünfte mit pauschal 25 % und ohne einjährige Haltefrist zu besteuern, wurde bis zur Kabinettssitzung am 16. Dezember nicht beschlossen. Ob und wie der Plan 2027 zurückkommt, ist offen. Bis dahin gelten die heutigen Regeln: Gewinne mit Coins, die Sie länger als ein Jahr halten, bleiben steuerfrei.
+### 36
+Vorerst ändert sich nichts. Bewahren Sie Kaufdaten und Transaktionsberichte auf: Sie belegen, wie lange Sie Ihre Coins halten, was auch immer aus der Reform wird.
+### 37
+Bybit EU baut den Stablecoin USDT ab
+### 38
+Weil Tether (USDT) keine Zulassung nach den MiCA-Regeln der EU hat, baut Bybit EU seit dem 14. Dezember seine USDT-Dienste schrittweise ab. Sieben USDT-Handelspaare verschwinden am 8. Januar 2027. Bis zum 28. Februar 2027 können Kunden USDT kostenlos eins zu eins in USDC tauschen. Auszahlungen bleiben möglich.
+### 39
+Unter MiCA verschwinden Stablecoins ohne Lizenz nach und nach von europäischen Plattformen. Prüfen Sie, welche Stablecoins Ihre Plattform noch unterstützt.
+### 40
+Datenleck beim Versandpartner von Trezor trifft 114.133 Kunden
+### 41
+Bei Skladon, einem Versandpartner des Hardware-Wallet-Herstellers Trezor, gelangten Namen, Adressen, Telefonnummern und E-Mail-Adressen von 114.133 Kunden nach außen. Manche erhielten bereits Phishing-SMS mit ihrem Namen und dem gekauften Gerät. Laut Trezor sind die Wallets selbst, PINs und Wiederherstellungsphrasen nicht betroffen. Diese Woche wurden auch Lecks bei Etherscan und bei Partnern von Coinbase und Bybit gemeldet.
+### 42
+Eine Nachricht, die Ihren Namen und Ihr Gerät kennt, ist deshalb noch lange nicht echt. Geben Sie nie Ihre Wiederherstellungsphrase (Seed-Phrase) ein: Kein Unternehmen wird je danach fragen.
+### 43
+Neue Hacks bei Bridges und DeFi-Projekten
+### 44
+Über die Bridge von Gala Games konnte ein Angreifer Milliarden GALA-Token erzeugen; The Block beziffert den Schaden auf rund 4,5 Millionen $. Auch das Netzwerk Initia (rund 3,5 Millionen $) und Anfang des Monats Hylo (rund 5,2 Millionen $) wurden geplündert.
+### 45
+Bridges und junge DeFi-Projekte bleiben beliebte Ziele. Setzen Sie nie mehr ein, als Sie gut verlieren können.
+### 46
+Die Kryptobranche beschleunigt den Schutz vor Quantencomputern
+### 47
+Bitcoin-Entwickler überarbeiteten ihren Vorschlag „Waystone“ für quantenresistente Signaturen und strichen den umstrittenen Teil „Tripwire“. Auch Coinbase, Binance, Canton und Bittensor kündigten Schritte an, und Circle strebt bis März 2027 einen quantensicheren USDC an.
+### 48
+Leistungsstarke Quantencomputer könnten die heutige Kryptografie irgendwann bedrohen. Grund zur Panik gibt es nicht, aber das wird eines der großen Projekte der kommenden Jahre.
+### 49
+Block (Cash App) zahlt fast 1 Milliarde $ in Geldwäschefall
+### 50
+Block, das Unternehmen hinter der Bezahl-App Cash App, einigt sich mit dem US-Justizministerium, weil es kein ausreichendes Programm gegen Geldwäsche hatte. The Block berichtet von 964 Millionen $, CoinDesk von rund 1 Milliarde $.
+### 51
+Aufsichtsbehörden gehen gegen schwache Kontrollen vor. Als Nutzer sollten Sie mit strengeren Identitätsprüfungen (KYC) auf Plattformen rechnen.
+### 52
+23. Dez. 2026
+### 53
+Die neuen EZB-Zinsen treten in Kraft (Einlagenzins 2,75 %).
+### 54
+25. Dez. 2026
+### 55
+Großer Verfall von Bitcoin-Optionen auf Deribit (rund 9,5 bis 10 Milliarden $). Das kann zusätzliche Schwankungen bringen.
+### 56
+7. Jan. 2027
+### 57
+Letzter Tag für EU-Kunden, um Guthaben von KuCoin Global abzuheben.
+### 58
+8. Jan. 2027
+### 59
+Bybit EU entfernt sieben USDT-Handelspaare.
+### 60
+31. Jan. 2027
+### 61
+MetaMask stellt seinen Staking-Dienst ein.
+### 62
+Frühjahr 2027
+### 63
+Erste belgische Steuererklärung mit der neuen Kapitalertragsteuer auf Krypto (Einkommen 2026).
+### 64
+31. Juli 2027
+### 65
+Das Bundeszentralamt für Steuern erhält die ersten DAC8-Kryptomeldungen für 2026.

@@ -1,0 +1,64 @@
+### 0
+Suivi
+### 1
+Mon portefeuille crypto
+### 2
+Gardez une vue sur ce que vous possédez, ce que cela vaut aujourd'hui et votre niveau de diversification. Tout reste privé dans votre navigateur : nous ne voyons et ne conservons rien.
+### 3
+[1]Valeur actuelle[/1][2]—[/2]
+### 4
+[1]Investi[/1][2]—[/2]
+### 5
+[1]Gain ou perte[/1][2]—[/2]
+### 6
+[1]Si la crypto chute de 60 %[/1][2]—[/2]
+### 7
+Ajouter une crypto
+### 8
+[1]Crypto[/1]
+### 9
+0,05
+### 10
+[1]Nombre d'unités[/1][2/]
+### 11
+[1]Prix d'achat par unité (€)[/1][2/]
+### 12
+[1]Ajouter[/1][2]Annuler[/2]
+### 13
+[1]Exemple[/1][2]Ce sont des avoirs fictifs pour montrer le fonctionnement.[/2][3]Effacer l'exemple[/3]
+### 14
+Crypto
+### 15
+Quantité
+### 16
+Prix d'achat
+### 17
+Cours actuel
+### 18
+Valeur
+### 19
+Gain / perte
+### 20
+[1]Actions[/1]
+### 21
+[1]Copier les données en sauvegarde[/1] [2]Tout effacer[/2]
+### 22
+Répartition
+### 23
+Ajoutez des cryptos pour voir votre répartition.
+### 24
+Contrôle de diversification
+### 25
+Par exemple 40000
+### 26
+[1]Votre épargne et vos placements au total en euros (facultatif)[/1][2/]
+### 27
+Ce contrôle décrit les risques de votre répartition. Ce n'est pas un conseil d'acheter ou de vendre quoi que ce soit.
+### 28
+Pourquoi la diversification compte autant
+### 29
+Une seule crypto peut perdre presque toute sa valeur en peu de temps. En mai 2022, TerraUSD et LUNA se sont effondrés en quelques jours et des dizaines de milliards de dollars se sont évaporés. En novembre 2022, la plateforme FTX a fait faillite et ses clients n'ont pas pu accéder à leur argent pendant des mois. Ceux qui avaient tout sur une seule crypto ou une seule plateforme ont tout perdu d'un coup.
+### 30
+Diversifier limite les dégâts d'un seul revers, mais ne protège pas contre une chute de tout le marché : lors d'un krach, presque toutes les cryptos baissent ensemble. C'est pourquoi ce contrôle regarde aussi la part de la crypto dans votre patrimoine total. Pour en savoir plus, voir [1]stratégies[/1] et [2]risques[/2].
+### 31
+[1][/1][2]Annuler[/2]

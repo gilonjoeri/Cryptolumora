@@ -1,0 +1,57 @@
+<section class="khead">
+<div class="wrap">
+<div class="kicker">Mercados</div>
+<h1>Precios de las criptomonedas en euros</h1>
+<p class="lead">Las 50 mayores criptomonedas, actualizadas en directo. Marca monedas con una estrella para seguirlas en tu lista. Tus elecciones se quedan en tu navegador.</p>
+<div class="stats">
+<div class="stat"><small>Capitalización total</small><b id="s-cap">—</b><span id="s-cap2">todas las criptomonedas juntas</span></div>
+<div class="stat"><small>Cuota de bitcoin</small><b id="s-dom">—</b><span>de la capitalización total</span></div>
+<div class="stat"><small>Sentimiento del mercado</small><b id="s-fng">—</b><div class="gauge" aria-hidden="true"><i id="s-fng-i" style="left:50%"></i></div><span>Índice Fear &amp; Greed (0 = miedo extremo, 100 = codicia extrema)</span></div>
+</div>
+<p class="small muted" id="k-src">Cargando precios…</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:10px">
+<div class="wrap">
+<div class="bar">
+<div class="grow"><label for="k-zoek">Buscar una moneda</label><input id="k-zoek" type="search" placeholder="Por ejemplo bitcoin o SOL" autocomplete="off"></div>
+<div><label for="k-sort">Ordenar por</label><select id="k-sort"><option value="cap">Capitalización</option><option value="ch24">Mayor subida 24 h</option><option value="ch24a">Mayor caída 24 h</option><option value="ch7">Mayor subida 7 días</option><option value="price">Precio</option><option value="name">Nombre</option></select></div>
+<div class="tabs" role="group" aria-label="Ver"><button type="button" id="t-all" aria-pressed="true">Todas las monedas</button><button type="button" id="t-fav" aria-pressed="false">Lista de seguimiento</button></div>
+</div>
+<div class="scroll">
+<table class="mt stack">
+<thead><tr><th scope="col"><span class="sr">Seguir</span></th><th scope="col">#</th><th scope="col">Moneda</th><th scope="col" class="num">Precio</th><th scope="col" class="num">24 horas</th><th scope="col" class="num">7 días</th><th scope="col" class="num">Capitalización</th><th scope="col">Últimos 7 días</th></tr></thead>
+<tbody id="k-body"><tr><td colspan="8" class="muted">Cargando precios…</td></tr></tbody>
+</table>
+</div>
+<p class="small muted" style="margin-top:14px">Los precios son orientativos y pueden variar según la plataforma. Una estrella no es una recomendación: la lista de seguimiento es solo un recordatorio.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<div class="card" style="margin-top:28px">
+<h2 style="font-size:24px">Convertir: cripto y euro</h2>
+<div class="conv">
+<div><label for="c-bedrag">Importe</label><input id="c-bedrag" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+<div><label for="c-richting">Sentido</label><select id="c-richting"><option value="e2c">De euro a moneda</option><option value="c2e">De moneda a euro</option></select></div>
+<div><label for="c-munt">Moneda</label><select id="c-munt"></select></div>
+<div><span class="small muted">Resultado</span><output id="c-uit" for="c-bedrag c-munt c-richting">—</output></div>
+</div>
+<p class="small muted" style="margin:8px 0 0">Las plataformas suelen cobrar comisiones y un diferencial (spread), así que recibirás algo menos que este importe.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Cómo leer estas cifras</h2>
+<h3>Capitalización</h3>
+<p>El precio de una moneda multiplicado por el número de monedas en circulación. Indica el tamaño de un proyecto, no si es una buena inversión. Un precio bajo por moneda no la hace «barata»: una moneda de un céntimo con cientos de miles de millones de unidades puede valer más que bitcoin.</p>
+<h3>Cuota de bitcoin (dominancia)</h3>
+<p>Qué parte de todo el mercado cripto es bitcoin. Cuando la cuota sube, los inversores suelen refugiarse en la moneda más grande. Cuando baja, va más dinero a otras monedas (altcoins), pero eso no garantiza ganancias.</p>
+<h3>Sentimiento: miedo y codicia</h3>
+<p>El índice Fear &amp; Greed combina, entre otras cosas, los movimientos de precio, la volatilidad y las redes sociales en un número del 0 al 100. Describe el ambiente; no predice nada. El miedo extremo puede durar semanas, como en diciembre de 2026.</p>
+<h3>24 horas y 7 días</h3>
+<p>La variación del precio en ese periodo. En cripto, oscilaciones del 5 al 10 % en un solo día no son una excepción, así que no mires solo el corto plazo.</p>
+</div>
+</section>

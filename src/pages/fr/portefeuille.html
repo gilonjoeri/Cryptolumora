@@ -1,0 +1,65 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Suivi</div>
+<h1>Mon portefeuille crypto</h1>
+<p class="lead">Gardez une vue sur ce que vous possédez, ce que cela vaut aujourd'hui et votre niveau de diversification. Tout reste privé dans votre navigateur : nous ne voyons et ne conservons rien.</p>
+<div class="pf-top">
+<div><small>Valeur actuelle</small><b id="p-waarde">—</b></div>
+<div><small>Investi</small><b id="p-inleg">—</b></div>
+<div><small>Gain ou perte</small><b id="p-wv">—</b></div>
+<div><small>Si la crypto chute de 60 %</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Ajouter une crypto</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Crypto</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Nombre d'unités</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Prix d'achat par unité (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Ajouter</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Annuler</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Exemple</span><span class="small muted">Ce sont des avoirs fictifs pour montrer le fonctionnement.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Effacer l'exemple</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Crypto</th><th scope="col" class="num">Quantité</th><th scope="col" class="num">Prix d'achat</th><th scope="col" class="num">Cours actuel</th><th scope="col" class="num">Valeur</th><th scope="col" class="num">Gain / perte</th><th scope="col"><span class="sr">Actions</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Copier les données en sauvegarde</button> <button class="btn ghost" type="button" id="p-wis">Tout effacer</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Répartition</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Ajoutez des cryptos pour voir votre répartition.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Contrôle de diversification</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">Votre épargne et vos placements au total en euros (facultatif)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="Par exemple 40000"></div>
+<p class="small muted" style="margin:10px 0 0">Ce contrôle décrit les risques de votre répartition. Ce n'est pas un conseil d'acheter ou de vendre quoi que ce soit.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Pourquoi la diversification compte autant</h2>
+<p>Une seule crypto peut perdre presque toute sa valeur en peu de temps. En mai 2022, TerraUSD et LUNA se sont effondrés en quelques jours et des dizaines de milliards de dollars se sont évaporés. En novembre 2022, la plateforme FTX a fait faillite et ses clients n'ont pas pu accéder à leur argent pendant des mois. Ceux qui avaient tout sur une seule crypto ou une seule plateforme ont tout perdu d'un coup.</p>
+<p>Diversifier limite les dégâts d'un seul revers, mais ne protège pas contre une chute de tout le marché : lors d'un krach, presque toutes les cryptos baissent ensemble. C'est pourquoi ce contrôle regarde aussi la part de la crypto dans votre patrimoine total. Pour en savoir plus, voir <a href="strategies.html">stratégies</a> et <a href="risques.html">risques</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Annuler</button></div>

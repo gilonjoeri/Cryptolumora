@@ -1,0 +1,64 @@
+### 0
+Übersicht
+### 1
+Mein Krypto-Portfolio
+### 2
+Behalten Sie im Blick, was Sie besitzen, was es heute wert ist und wie gut Sie gestreut sind. Alles bleibt privat in Ihrem eigenen Browser: Wir sehen und speichern nichts.
+### 3
+[1]Wert jetzt[/1][2]—[/2]
+### 4
+[1]Investiert[/1][2]—[/2]
+### 5
+[1]Gewinn oder Verlust[/1][2]—[/2]
+### 6
+[1]Wenn Krypto um 60 % fällt[/1][2]—[/2]
+### 7
+Coin hinzufügen
+### 8
+[1]Coin[/1]
+### 9
+0,05
+### 10
+[1]Anzahl Coins[/1][2/]
+### 11
+[1]Kaufpreis pro Coin (€)[/1][2/]
+### 12
+[1]Hinzufügen[/1][2]Abbrechen[/2]
+### 13
+[1]Beispieldaten[/1][2]Das sind erfundene Bestände, um zu zeigen, wie es funktioniert.[/2][3]Beispiel löschen[/3]
+### 14
+Coin
+### 15
+Menge
+### 16
+Kaufpreis
+### 17
+Kurs jetzt
+### 18
+Wert
+### 19
+Gewinn / Verlust
+### 20
+[1]Aktionen[/1]
+### 21
+[1]Daten als Sicherung kopieren[/1] [2]Alles löschen[/2]
+### 22
+Verteilung
+### 23
+Fügen Sie Coins hinzu, um Ihre Verteilung zu sehen.
+### 24
+Streuungs-Check
+### 25
+Zum Beispiel 40000
+### 26
+[1]Ihre gesamten Ersparnisse und Anlagen in Euro (optional)[/1][2/]
+### 27
+Dieser Check beschreibt Risiken in Ihrer Verteilung. Er ist keine Empfehlung, etwas zu kaufen oder zu verkaufen.
+### 28
+Warum Streuung so wichtig ist
+### 29
+Eine einzelne Coin kann in kurzer Zeit fast ihren ganzen Wert verlieren. Im Mai 2022 brachen TerraUSD und LUNA innerhalb weniger Tage zusammen, und Dutzende Milliarden Dollar lösten sich in Luft auf. Im November 2022 ging die Börse FTX pleite, und Kunden kamen monatelang nicht an ihr Geld. Wer alles in einer Coin oder auf einer Plattform hatte, verlor alles auf einmal.
+### 30
+Streuung begrenzt den Schaden eines einzelnen Rückschlags, schützt aber nicht vor einem Einbruch des ganzen Markts: Bei einem Crash fallen fast alle Coins gemeinsam. Deshalb schaut dieser Check auch auf den Anteil von Krypto an Ihrem Gesamtvermögen. Mehr dazu unter [1]Strategien[/1] und [2]Risiken[/2].
+### 31
+[1][/1][2]Rückgängig[/2]

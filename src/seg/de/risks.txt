@@ -1,0 +1,138 @@
+### 0
+Lesen Sie das, bevor Sie anfangen
+### 1
+Die Risiken von Krypto, ohne Beschönigung
+### 2
+Krypto kann schnell steigen, aber noch schneller fallen. Dazu haben es Betrüger auf Einsteiger abgesehen. {{stat}}
+### 3
+[1]Selbsttest machen[/1][2]Betrogen? So melden Sie es[/2]
+### 4
+Wie tief die Kurse gefallen sind (vom Hoch zum Tief, grob)
+### 5
+[1]Bitcoin 2017–2018[/1][2]−84 %[/2]
+### 6
+[1]Bitcoin 2021–2022[/1][2]−77 %[/2]
+### 7
+[1]Bitcoin Okt. 2025 – Dez. 2026 (in Euro)[/1][2]−60 %[/2]
+### 8
+[1]LUNA, Mai 2022[/1][2]−99,9 %[/2]
+### 9
+Gerundete Zahlen. Und Bitcoin ist noch die größte und stabilste Coin.
+### 10
+Kapitel
+### 11
+[1]Die großen Risiken[/1][2]Betrug[/2][3]Warnsignale[/3][4]Betrug melden[/4][5]Selbsttest[/5]
+### 12
+Die großen Risiken
+### 13
+Starke Kursstürze
+### 14
+Einbrüche von 50 bis 80 % gab es bei Bitcoin mehrmals, bei kleineren Coins fast 100 %. Die Erholung kann Jahre dauern oder nie kommen.
+### 15
+Alles in einer Coin
+### 16
+Wenn Sie alles in eine Kryptowährung stecken, hängt Ihr ganzer Einsatz an einem Projekt, einem Team und einer Community. Geht es schief, wie bei LUNA 2022, verlieren Sie alles. Stecken Sie nie große Summen in eine einzige Kryptoanlage.
+### 17
+Hebel und Kredite
+### 18
+Mit Hebelprodukten handeln Sie mit geliehenem Geld. Eine kleine Bewegung in die falsche Richtung und Ihre Position wird automatisch geschlossen. Am 4. Dezember 2026 wurden an einem einzigen Tag Positionen über 3,6 Milliarden Dollar liquidiert.
+### 19
+Die Plattform bricht zusammen
+### 20
+Börsen können pleitegehen (FTX 2022), gehackt oder verboten werden (KuCoin Global in der EU, Dezember 2026). Für Krypto gibt es keine Einlagensicherung.
+### 21
+Verlorene Schlüssel
+### 22
+Verlieren Sie Ihre Wiederherstellungsphrase oder kennt jemand anderes sie, sind Ihre Coins für immer weg. Keine Bank und kein Kundendienst kann Ihnen helfen.
+### 23
+Gefühle: FOMO und Panik
+### 24
+Die Angst, etwas zu verpassen (FOMO), lässt Menschen nach großen Anstiegen kaufen, und Panik lässt sie am Tiefpunkt verkaufen. Ein vorab gemachter Plan hilft; siehe [1]Strategien[/1].
+### 25
+So gehen Betrüger vor
+### 26
+Betrüger sind gut organisiert, sprechen Ihre Sprache fließend und nutzen zunehmend KI. Diese Tricks sind am häufigsten.
+### 27
+Falsche Plattform mit erfundenen Gewinnen
+### 28
+Über eine Anzeige, eine WhatsApp-Gruppe oder einen „Coach“ landen Sie auf einer professionell wirkenden Plattform. Sie sehen Ihren Einsatz schnell wachsen. Wollen Sie auszahlen, müssen Sie erst „Steuern“ oder „Gebühren“ zahlen. Dieses Geld sehen Sie nie wieder.
+### 29
+Signal: Auszahlung nur nach einer zusätzlichen Zahlung.
+### 30
+Deepfake eines Prominenten
+### 31
+Ein falscher Artikel oder ein Video mit einer bekannten Person, die angeblich mit einer Kryptoplattform reich wurde. Bild und Stimme sind mit KI gemacht.
+### 32
+Signal: Ein Prominenter wirbt plötzlich für ein Anlageprodukt.
+### 33
+Liebesbetrug
+### 34
+Jemand nimmt über eine Dating-App oder soziale Medien Kontakt auf und baut wochenlang Vertrauen auf. Dann kommt der Vorschlag, gemeinsam in Krypto zu investieren, auf „seiner“ Plattform.
+### 35
+Signal: Online-Liebe, bei der es um Geld geht.
+### 36
+Phishing mit Ihren echten Daten
+### 37
+Eine SMS oder E-Mail, die Ihren Namen, Ihre Adresse und sogar Ihre Hardware-Wallet kennt, mit der dringenden Bitte, Ihre Wallet zu „verifizieren“. Durch Datenlecks, etwa beim Versandpartner von Trezor im Dezember 2026, wissen Betrüger immer mehr über Sie.
+### 38
+Signal: jede Frage nach Ihrer Wiederherstellungsphrase.
+### 39
+Falscher Kundendienst
+### 40
+Sie stellen eine Frage in sozialen Medien und bekommen sofort eine Nachricht vom „Support“. Man bittet Sie, Ihre Wallet mit einer Website zu verbinden oder Ihren Bildschirm zu teilen.
+### 41
+Signal: Ein Support, der Sie zuerst kontaktiert.
+### 42
+Pump and Dump und Rug Pull
+### 43
+Eine neue Coin wird stark beworben, bis der Kurs steigt. Dann verkaufen die Macher alles auf einmal oder verschwinden mit dem Geld.
+### 44
+Signal: „Diese Coin macht 100x, steig jetzt ein“.
+### 45
+Recovery-Betrug
+### 46
+Nach einem Betrug meldet sich ein „Anwalt“ oder eine „Agentur“, die Ihr Geld gegen Vorauszahlung zurückholen kann. Das ist ein zweiter Betrug. Manchmal geben sich Betrüger sogar als Aufsichtsbehörde oder Polizei aus.
+### 47
+Signal: Geld zurück gegen Vorschuss.
+### 48
+Vergiftete Adresse
+### 49
+Schadsoftware tauscht eine kopierte Wallet-Adresse gegen die des Betrügers aus, oder Sie erhalten kleine Transaktionen von einer Adresse, die einer bekannten fast gleicht.
+### 50
+Signal: Prüfen Sie immer die ganze Adresse.
+### 51
+Warnsignale: Hören Sie sofort auf, wenn Sie das sehen
+### 52
+Garantierte Renditen oder „risikofrei“.
+### 53
+Renditen von mehr als ein paar Prozent pro Monat.
+### 54
+Zeitdruck: „nur heute“, „letzte Plätze“.
+### 55
+Jemand spricht Sie aus heiterem Himmel auf Geldanlagen an.
+### 56
+Fragen nach Ihrer Wiederherstellungsphrase, Ihrem privaten Schlüssel oder Passwort.
+### 57
+Software installieren oder den Bildschirm teilen.
+### 58
+Geld an eine Person statt an eine Plattform schicken.
+### 59
+Auszahlung nur nach einer zusätzlichen Zahlung.
+### 60
+Die Plattform steht nicht im MiCA-Register der ESMA.
+### 61
+Die Plattform steht auf der Warnliste von {{reg}}.
+### 62
+Prominente werben in einer Anzeige für eine Plattform.
+### 63
+Ein „Coach“ in einer WhatsApp- oder Telegram-Gruppe.
+### 64
+Betrogen oder unsicher? Das sollten Sie tun
+### 65
+Je schneller Sie handeln, desto mehr Schaden können Sie begrenzen. Schämen Sie sich nicht: Betrüger sind Profis.
+### 66
+Selbsttest: Sind Sie bereit, Krypto zu kaufen?
+### 67
+Acht Fragen. Ihre Antworten werden nirgends gespeichert.
+### 68
+[1]Mein Ergebnis anzeigen[/1][2]Neu beginnen[/2]

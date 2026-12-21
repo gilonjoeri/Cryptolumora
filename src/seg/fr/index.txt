@@ -1,0 +1,94 @@
+### 0
+[1][2][/2][3]Nouveau : le résumé de la semaine[/3][/1]
+### 1
+La crypto, expliquée clairement
+### 2
+L'actualité crypto la plus importante de la semaine, les cours en euros et des guides honnêtes sur le bitcoin, les portefeuilles et les règles fiscales de votre pays. Conçu en Belgique pour des lecteurs de toute l'Europe, avec les risques en évidence, pas en petits caractères.
+### 3
+[1]Lire le résumé de la semaine[/1][2]Commencer par les bases[/2]
+### 4
+Indépendant
+### 5
+Aucun conseil d'achat ou de vente
+### 6
+Les règles de votre pays
+### 7
+[1]Le marché en euros[/1][2][3][/3]Chargement…[/2]
+### 8
+[1]Chargement des cours…[/1]
+### 9
+[1]&nbsp;[/1][2]Tous les cours &rarr;[/2]
+### 10
+Cette semaine
+### 11
+Cette semaine dans la crypto
+### 12
+[1]Résumé complet[/1]
+### 13
+Archives
+### 14
+L'année crypto 2026, mois par mois
+### 15
+Le bitcoin valait environ 90 000 $ début janvier et est tombé sous les 45 000 $ en décembre. Cliquez sur un mois pour lire ce qui s'est passé.
+### 16
+[1]Voir les archives[/1]
+### 17
+Résultat mensuel du bitcoin en 2026
+### 18
+Résultat mensuel du bitcoin en dollars, arrondi. *Décembre : jusqu'au 19 décembre.
+### 19
+Débutant en crypto ?
+### 20
+Commencez ici
+### 21
+La crypto pour débutants
+### 22
+Qu'est-ce qu'une blockchain, pourquoi le bitcoin a-t-il de la valeur et en quoi diffère-t-il de l'ether et des stablecoins ? Expliqué calmement, sans jargon.
+### 23
+[1]Lire le guide &rarr;[/1][2/] {{homecards}} [3]
+### 24
+Risques et arnaques
+### 25
+Des chutes de 60 %, de faux influenceurs, du phishing et des piratages. Apprenez les signaux d'alerte et faites l'autotest avant de vous lancer.
+### 26
+[1]Connaître les risques &rarr;[/1][2/]
+### 27
+Avant de mettre le moindre euro
+### 28
+Cinq règles qui protègent votre portefeuille
+### 29
+La crypto peut perdre la moitié de sa valeur en quelques mois. Le bitcoin a chuté d'environ 60 % depuis son sommet d'octobre 2025. Avec ces règles, vous pouvez survivre à une telle chute.
+### 30
+[1]Faire l'autotest[/1]
+### 31
+Uniquement de l'argent que vous pouvez perdre
+### 32
+Pas l'épargne pour le loyer, les études ou les imprévus. Partez du principe que vous pouvez tout perdre.
+### 33
+Jamais tout sur une seule crypto
+### 34
+Ne placez pas une grosse somme sur une seule cryptomonnaie, et gardez la crypto comme une petite part de votre patrimoine total.
+### 35
+Pas d'effet de levier, pas d'emprunt
+### 36
+Avec de l'argent emprunté ou des produits à effet de levier, vous pouvez tout perdre en quelques minutes.
+### 37
+Ne partagez jamais votre phrase de récupération
+### 38
+Aucun vrai service d'assistance, portefeuille ou plateforme ne vous demandera jamais vos 12 ou 24 mots de récupération.
+### 39
+Vérifiez la plateforme
+### 40
+Choisissez une plateforme avec un agrément européen MiCA et consultez la liste noire de {{reg}}.
+### 41
+Gratuits et privés
+### 42
+Outils pratiques
+### 43
+[1][2]Suivi de portefeuille[/2][3]Suivez la valeur, les gains et les pertes. Vos données restent dans votre navigateur.[/3][/1] [4][5]Cours et liste de suivi[/5][6]Les 50 plus grandes cryptos en euros. Ajoutez vos favorites.[/6][/4] [7][8]Calculateur DCA[/8][9]Voyez ce que donne un investissement mensuel avec des prix en hausse, en baisse ou en dents de scie.[/9][/7] {{toolcards}}
+### 44
+Vous connaissez quelqu'un qui débute en crypto ?
+### 45
+Envoyez-lui CryptoLumora. Des explications honnêtes peuvent faire économiser beaucoup d'argent.
+### 46
+CryptoLumora : la crypto, expliquée clairement

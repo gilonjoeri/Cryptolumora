@@ -1,0 +1,148 @@
+### 0
+Guide belge · mis à jour en décembre 2026
+### 1
+La crypto en Belgique : acheter, règles et impôts
+### 2
+Depuis le 1er janvier 2026, la Belgique taxe les plus-values sur la crypto à 10 %, au-delà d'une exonération annuelle. Voici comment cela fonctionne, comment acheter en sécurité et quelles règles vous protègent.
+### 3
+La crypto en Belgique : acheter, règles et impôts
+### 4
+Chiffres clés de la taxe sur les plus-values
+### 5
+Taxe sur les plus-values crypto
+### 6
+[1]Exonération par an[/1][2]10 000 €[/2]
+### 7
+[1]Maximum avec report[/1][2]15 000 €[/2]
+### 8
+[1]En vigueur depuis[/1][2]1er janv. 2026[/2]
+### 9
+[1]En cas de spéculation[/1][2]33 %[/2]
+### 10
+[1]Retenue par la plateforme[/1][2]Non, à déclarer vous-même[/2]
+### 11
+Chapitres
+### 12
+[1]Acheter en sécurité[/1][2]Règles et supervision[/2][3]Impôts[/3][4]Calculateur[/4][5]Déclaration[/5][6]Sources[/6]
+### 13
+Acheter de la crypto en Belgique, étape par étape
+### 14
+[1]Choisissez une plateforme avec un agrément MiCA.[/1] Depuis le 1er juillet 2026, toute plateforme crypto active dans l'UE a besoin d'un agrément européen MiCA. Vérifiez-le dans le registre de l'autorité européenne ESMA, et consultez aussi la liste des fournisseurs frauduleux de la FSMA.
+### 15
+[1]Ouvrez un compte et vérifiez votre identité.[/1] C'est ce qu'on appelle le KYC (connaissance du client), et c'est obligatoire. Vous avez généralement besoin de votre carte d'identité. Une plateforme qui ne vérifie pas votre identité ne respecte pas les règles européennes.
+### 16
+[1]Déposez un petit montant.[/1] Généralement par virement ou Bancontact. Commencez petit pour apprendre sans prendre beaucoup de risques.
+### 17
+[1]Regardez tous les frais.[/1] Faites attention aux frais de transaction, au spread (l'écart entre prix d'achat et de vente) et aux frais de retrait de cryptos ou d'euros. Sur de petits montants, cela peut atteindre plusieurs pour cent.
+### 18
+[1]Décidez où garder vos cryptos.[/1] Sur la plateforme, c'est simple. Dans votre propre portefeuille, vous avez plus de contrôle, mais aussi plus de responsabilités. Lisez l'explication sur [2]les portefeuilles et la conservation[/2].
+### 19
+[1]Notez chaque transaction.[/1] Date, montant, prix et frais. Vous en aurez besoin pour votre déclaration d'impôts.
+### 20
+[1]Il n'y a pas de garantie des dépôts.[/1] La protection belge des dépôts ne couvre pas la crypto. Si une plateforme fait faillite, vous ne récupérez vos cryptos que si elle les a correctement séparées. MiCA l'exige des plateformes agréées.
+### 21
+Règles et supervision
+### 22
+MiCA : la loi crypto de l'UE
+### 23
+Le règlement européen MiCA (Markets in Crypto-Assets) s'applique pleinement depuis le 30 décembre 2024. Les plateformes ont besoin d'un agrément, doivent séparer l'argent des clients, donner des informations claires et protéger leurs clients contre les abus de marché. Les émetteurs de stablecoins ont aussi besoin d'un agrément. La période de transition pour les plateformes existantes a pris fin le 1er juillet 2026.
+### 24
+La FSMA
+### 25
+La FSMA est l'autorité belge des services et marchés financiers. Elle publie des mises en garde contre des plateformes et sites frauduleux, et contrôle que la publicité crypto est correcte. Toute publicité crypto destinée aux consommateurs belges doit porter l'avertissement : [1]« Monnaie virtuelle, risques réels. En crypto seul le risque est garanti. »[/1] C'est pourquoi vous voyez cette phrase en haut de ce site.
+### 26
+Sanctions et plateformes interdites
+### 27
+L'UE peut aussi interdire des plateformes. En décembre 2026, elle a imposé une interdiction de transactions à KuCoin Global dans le cadre de ses sanctions contre la Russie. Choisissez donc une plateforme agréée dans l'UE, et suivez l'[1]actualité[/1].
+### 28
+Les impôts sur la crypto depuis 2026
+### 29
+Le 2 avril 2026, le parlement belge a adopté la loi sur la taxe sur les plus-values. Elle s'applique avec effet rétroactif au 1er janvier 2026 et vise explicitement la crypto. Trois régimes sont possibles :
+### 30
+[1]Gestion normale (la plupart des investisseurs)[/1][2]10 %[/2][3]sur les plus-values réalisées au-delà de l'exonération[/3]
+### 31
+[1]Gestion spéculative ou anormale[/1][2]33 %[/2][3]plus la taxe communale, comme revenus divers[/3]
+### 32
+[1]Trading professionnel[/1][2]jusqu'à 50 %[/2][3]taux progressif plus cotisations sociales[/3]
+### 33
+Quand payez-vous l'impôt ?
+### 34
+Seulement quand vous [1]réalisez[/1] une plus-value. Détenir de la crypto ne coûte pas d'impôt, même si le cours monte. Vous réalisez une plus-value quand vous :
+### 35
+vendez de la crypto contre des euros ou une autre devise ;
+### 36
+échangez de la crypto contre une autre crypto (par exemple du bitcoin contre de l'ether) : fiscalement, c'est une vente suivie d'un achat ;
+### 37
+payez un produit ou un service en crypto.
+### 38
+Quelle est votre plus-value ?
+### 39
+La différence entre ce que vous avez reçu à la vente et ce que vous avez payé. Pour la crypto que vous possédiez déjà avant 2026, la valeur au 31 décembre 2025 sert en principe de point de départ : les plus-values accumulées avant 2026 restent donc non taxées. Les pertes réalisées la même année peuvent être déduites de vos plus-values.
+### 40
+L'exonération
+### 41
+Chaque année, les premiers 10 000 € de plus-values réalisées sont exonérés (montant indexé). Attention : cette exonération vaut pour tous vos actifs financiers ensemble, donc aussi les actions, les fonds et les ETF. Si vous n'utilisez pas entièrement une première tranche de 1 000 €, vous pouvez reporter la partie inutilisée à l'année suivante, pendant cinq ans au maximum. Votre exonération peut ainsi atteindre 15 000 €.
+### 42
+Spéculation : quand 33 % ?
+### 43
+La plupart des investisseurs crypto particuliers relèvent du régime normal de 10 %. Celui qui trade très souvent et à court terme, avec effet de levier ou de l'argent emprunté, risque que le fisc y voie de la spéculation. Dans ce cas, c'est 33 % plus la taxe communale. Si vous tradez si intensément que cela devient une activité professionnelle, vous payez l'impôt progressif sur le revenu.
+### 44
+Calculateur : combien de taxe sur les plus-values ?
+### 45
+Une estimation simplifiée pour le régime normal. Saisissez les montants en euros.
+### 46
+[1]Plus-value réalisée sur la crypto cette année[/1][2/]
+### 47
+[1]Plus-value sur d'autres actifs financiers[/1][2/]
+### 48
+[1]Pertes réalisées cette année[/1][2/]
+### 49
+[1]Exonération reportée (0 à 5 000)[/1][2/]
+### 50
+[1]Plus-value nette[/1][2]—[/2]
+### 51
+[1]Exonéré[/1][2]—[/2]
+### 52
+[1]Imposable[/1][2]—[/2]
+### 53
+[1]Impôt estimé (10 %)[/1][2]—[/2]
+### 54
+Vert : partie exonérée. Rouge : partie imposée. Montants d'exemple pré-remplis. C'est une estimation, pas un conseil fiscal.
+### 55
+Déclaration et signalement
+### 56
+[1]Déclarez vous-même.[/1] Pour les actions, une banque belge peut retenir l'impôt automatiquement. Ce n'est pas le cas pour la crypto : vous déclarez vous-même vos plus-values dans votre déclaration à l'impôt des personnes physiques. La première déclaration selon les nouvelles règles porte sur les revenus 2026, remplie en 2027.
+### 57
+[1]Signalez les plateformes étrangères.[/1] Si vous détenez de la crypto sur une plateforme étrangère, vous devez le mentionner dans votre déclaration et le signaler au Point de contact central (PCC) de la Banque nationale de Belgique.
+### 58
+[1]Le fisc le voit.[/1] Avec les règles européennes DAC8, les plateformes crypto transmettent automatiquement des informations sur leurs clients au fisc à partir de 2026. Le trading anonyme appartient pratiquement au passé.
+### 59
+[1]Le staking, les prêts et les airdrops[/1] peuvent être imposés autrement que les plus-values ordinaires. En cas de doute, demandez à un comptable ou un conseiller fiscal.
+### 60
+Cette explication est une information générale fondée sur la loi telle que connue en décembre 2026. Les règles et les détails peuvent encore changer. Pour votre situation, consultez un conseiller fiscal, ou les informations du SPF Finances et de Wikifin.
+### 61
+Sources
+### 62
+[1]Wikifin (FSMA) – La taxe sur les plus-values (en néerlandais)[/1]
+### 63
+[1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
+### 64
+[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
+### 65
+[1]ESMA – MiCA et le registre des plateformes agréées[/1]
+### 66
+[1]FSMA – Attention à la fraude (en néerlandais)[/1]
+### 67
+[1]Wikifin – Publicité et supervision de la crypto (en néerlandais)[/1]
+### 68
+En bref
+### 69
+Détenir n'est pas taxé ; vendre et échanger, si.
+### 70
+10 % au-delà d'une exonération annuelle de 10 000 €.
+### 71
+À déclarer soi-même, rien n'est retenu.
+### 72
+Choisissez une plateforme avec un agrément MiCA.
+### 73
+Notez toutes vos transactions.

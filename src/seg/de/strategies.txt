@@ -1,0 +1,198 @@
+### 0
+Strategien
+### 1
+Machen Sie einen Plan, damit nicht die Gefühle entscheiden
+### 2
+Niemand kann den Kurs von morgen vorhersagen. Eine Strategie hilft Ihnen aber, nicht in Panik zu verkaufen oder aus Gier zu viel zu kaufen. Hier sind die bekanntesten Ansätze mit ihren Vor- und Nachteilen.
+### 3
+[1]Keine Kauf- oder Verkaufsempfehlung.[/1] CryptoLumora sagt Ihnen nie, welche Coin Sie kaufen oder wann Sie verkaufen sollen. Persönliche Beratung zu Krypto ist in der EU eine erlaubnispflichtige Dienstleistung, und ehrlich gesagt weiß niemand, wohin der Kurs geht. Wir erklären, wie Strategien funktionieren, damit Sie selbst besser entscheiden können.
+### 4
+Kapitel
+### 5
+[1]Strategien[/1][2]DCA-Rechner[/2][3]Signale verstehen[/3][4]Checkliste Kauf und Verkauf[/4]
+### 6
+Die bekanntesten Strategien
+### 7
+Die roten Balken zeigen, wie viel Risiko und Zeit ein Ansatz meist erfordert.
+### 8
+Über die Zeit verteilen (DCA)
+### 9
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 10
+Sie kaufen zu festen Zeitpunkten für einen festen Betrag, zum Beispiel jeden Monat für 50 €. Ist der Kurs niedrig, bekommen Sie mehr Coins, ist er hoch, weniger. So müssen Sie nicht den „richtigen Moment“ erraten.
+### 11
+[1]Vorteile[/1]
+### 12
+Ruhig und einfach
+### 13
+Weniger Reue wegen schlechten Timings
+### 14
+[1]Nachteile[/1]
+### 15
+Schützt nicht vor einem dauerhaften Rückgang
+### 16
+Feste Kosten pro Kauf
+### 17
+Kaufen und halten
+### 18
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 19
+Sie kaufen und lassen es jahrelang liegen, egal was der Kurs macht. In der Kryptowelt heißt das „HODL“. Sie müssen Einbrüche von 60 bis 80 % aussitzen können, ohne zu verkaufen.
+### 20
+[1]Vorteile[/1]
+### 21
+Wenig Arbeit und geringe Kosten
+### 22
+Keine emotionalen Entscheidungen
+### 23
+[1]Nachteile[/1]
+### 24
+Lange Verlustphasen
+### 25
+Funktioniert nur, wenn die Coin überlebt
+### 26
+Kern und Satelliten
+### 27
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 28
+Ein großer Teil (der Kern) liegt in den größten und ältesten Coins. Ein kleiner Teil (die Satelliten) in kleineren Projekten. So bleibt das Scheitern eines kleinen Projekts begrenzt.
+### 29
+[1]Vorteile[/1]
+### 30
+Klare Grenzen je Risiko
+### 31
+Raum zum Lernen
+### 32
+[1]Nachteile[/1]
+### 33
+Bei einem Crash fallen Kern und Satelliten gemeinsam
+### 34
+Rebalancing
+### 35
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 36
+Sie legen vorab eine Aufteilung fest, etwa zwischen Krypto und Erspartem. Weicht sie zu stark ab, stellen Sie sie wieder her. So nehmen Sie automatisch Gewinne mit, wenn Krypto stark steigt, und Ihr Risiko bleibt unter Kontrolle.
+### 37
+[1]Vorteile[/1]
+### 38
+Hält Ihr Risiko auf dem gewählten Niveau
+### 39
+[1]Nachteile[/1]
+### 40
+Jeder Verkauf kann steuerpflichtig sein
+### 41
+Erfordert Disziplin
+### 42
+Gewinne mit Plan mitnehmen
+### 43
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 44
+Sie legen vorab fest, bei welchen Kursen Sie jeweils einen Teil verkaufen und bei welchem Verlust Sie aussteigen. Ein Stop-Loss hilft, verkauft bei plötzlichen Crashs aber manchmal zu einem viel niedrigeren Kurs.
+### 45
+[1]Vorteile[/1]
+### 46
+Entscheidungen stehen fest, bevor die Emotion zuschlägt
+### 47
+[1]Nachteile[/1]
+### 48
+Sie verkaufen vielleicht zu früh
+### 49
+Verkaufen kann eine Steuer auslösen
+### 50
+Aktives Trading und Daytrading
+### 51
+Risiko [1][/1][2][/2][3][/3][4][/4][5][/5]
+### 52
+Schnell hintereinander kaufen und verkaufen, um von kleinen Bewegungen zu profitieren. Die meisten privaten Trader verlieren Geld durch Gebühren, Spreads und Emotionen. {{trade}}
+### 53
+[1]Vorteile[/1]
+### 54
+Kann theoretisch schnelle Gewinne bringen
+### 55
+[1]Nachteile[/1]
+### 56
+Hohe Kosten und Stress
+### 57
+Mit Hebel können Sie alles verlieren
+### 58
+Staking, bei dem Sie Coins gegen eine Belohnung festlegen, ist an sich keine Strategie. Die Rendite kann verschwinden, der Ausstieg kann eine Wartezeit haben und die Plattform kann aufhören, wie MetaMask es für Januar 2027 angekündigt hat.
+### 59
+Rechner
+### 60
+DCA-Rechner: monatlich investieren oder alles auf einmal?
+### 61
+Wählen Sie einen erfundenen Kursverlauf und sehen Sie, was mit einem festen Monatsbetrag passiert, verglichen mit einer Einmalanlage. Die Kurse sind erfundene Szenarien, um das Prinzip zu zeigen, keine Prognose.
+### 62
+[1]Betrag pro Monat (€)[/1][2/]
+### 63
+[1]Anzahl Monate[/1][2/]
+### 64
+[1]Kursverlauf[/1]
+### 65
+Erst runter, dann Erholung
+### 66
+Stetiger Anstieg
+### 67
+Seitwärts mit Schwankungen
+### 68
+Rückgang ohne Erholung
+### 69
+Schneller Anstieg, dann Crash
+### 70
+[1]Gebühr pro Kauf (%)[/1][2/]
+### 71
+[1]Insgesamt investiert[/1][2]—[/2]
+### 72
+[1]Wert mit DCA[/1][2]—[/2]
+### 73
+[1]Wert bei Einmalanlage[/1][2]—[/2]
+### 74
+[1]Durchschnittlicher Kaufpreis (DCA)[/1][2]—[/2]
+### 75
+[1]Kurs (rechts, Startkurs = 100)[/1][2]Wert mit DCA[/2][3]Investierter Betrag[/3]
+### 76
+Signale verstehen (und ihre Grenzen)
+### 77
+In sozialen Medien lesen Sie jeden Tag „Kaufsignale“. Es hilft zu wissen, was sie bedeuten, aber kein Signal ist eine Garantie. Hinterher ergeben sie oft eine schöne Geschichte, vorher lassen sie Zweifel.
+### 78
+Gleitender Durchschnitt
+### 79
+Der Durchschnittskurs der letzten 50 oder 200 Tage oder 200 Wochen. Ein Kurs weit unter dem Durchschnitt deutet auf einen tiefen Rückgang hin. Im Dezember 2026 sahen Analysten Bitcoin rund 34 % unter seinem 200-Wochen-Durchschnitt, was historisch selten ist. Ob er weiter fällt, sagt das nicht.
+### 80
+RSI (Relative-Stärke-Index)
+### 81
+Eine Zahl von 0 bis 100, die misst, wie schnell sich der Kurs zuletzt bewegt hat. Unter 30 gilt als „überverkauft“, über 70 als „überkauft“. In starken Trends bleibt der RSI manchmal wochenlang in diesen Zonen.
+### 82
+Angst und Gier
+### 83
+Der Fear-&amp;-Greed-Index misst die Stimmung. Manche Anleger sehen extreme Angst als Chance, doch sie kann lange anhalten: Anfang Dezember 2026 stand der Index bei 3 von 100 und blieb wochenlang so niedrig.
+### 84
+Der Halving-Zyklus
+### 85
+Etwa alle vier Jahre halbiert sich die Belohnung für Bitcoin-Miner. Früher folgten oft Anstiege und später tiefe Einbrüche. Bei so wenigen Zyklen ist das kein Gesetz, und große Anleger wie ETFs verändern den Markt.
+### 86
+Geldflüsse in ETFs
+### 87
+Fonds, die Bitcoin halten, veröffentlichen täglich, wie viel Geld zu- oder abfließt. Große Abflüsse belasten oft den Kurs, wie im Dezember 2026. Auch das kann schnell drehen.
+### 88
+Ihre Checkliste vor dem Kauf oder Verkauf
+### 89
+Haken Sie ehrlich ab. Wenn Sie nicht alles abhaken können, warten Sie noch etwas. Diese Liste speichert nichts: Sie verschwindet, wenn Sie die Seite schließen.
+### 90
+0 von 8 abgehakt
+### 91
+[1][2/]Das ist Geld, das ich nicht für Fixkosten, Notfälle oder Schulden brauche.[/1]
+### 92
+[1][2/]Wenn der Betrag morgen 70 % weniger wert ist, verkrafte ich das finanziell und emotional.[/1]
+### 93
+[1][2/]Ich verstehe, was diese Coin oder dieses Projekt tut, in meinen eigenen Worten.[/1]
+### 94
+[1][2/]Niemand setzt mich unter Druck: kein „jetzt oder nie“, kein Influencer, kein Fremder, der mich kontaktiert hat.[/1]
+### 95
+[1][2/]Die Plattform hat eine MiCA-Lizenz und steht nicht auf der Warnliste von {{reg}}.[/1]
+### 96
+[1][2/]Nach diesem Kauf liegt der Großteil meines Geldes nicht in einer einzigen Coin.[/1]
+### 97
+[1][2/]Ich weiß vorab, wann ich (einen Teil) verkaufe, auch mit Verlust.[/1]
+### 98
+[1][2/]Ich kenne die Steuerregeln und notiere diese Transaktion für meine Steuererklärung.[/1]

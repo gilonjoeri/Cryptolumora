@@ -1,0 +1,65 @@
+<section class="phead">
+<div class="wrap">
+<div class="kicker">Übersicht</div>
+<h1>Mein Krypto-Portfolio</h1>
+<p class="lead">Behalten Sie im Blick, was Sie besitzen, was es heute wert ist und wie gut Sie gestreut sind. Alles bleibt privat in Ihrem eigenen Browser: Wir sehen und speichern nichts.</p>
+<div class="pf-top">
+<div><small>Wert jetzt</small><b id="p-waarde">—</b></div>
+<div><small>Investiert</small><b id="p-inleg">—</b></div>
+<div><small>Gewinn oder Verlust</small><b id="p-wv">—</b></div>
+<div><small>Wenn Krypto um 60 % fällt</small><b id="p-stress">—</b></div>
+</div>
+<p class="small muted" id="p-src"></p>
+</div>
+</section>
+
+<section class="band" style="padding-top:12px">
+<div class="wrap pf-grid">
+<div>
+<div class="card">
+<h2 style="font-size:22px" id="f-titel">Coin hinzufügen</h2>
+<form id="p-form" class="fields" autocomplete="off">
+<div><label for="f-munt">Coin</label><select id="f-munt" required></select></div>
+<div><label for="f-aantal">Anzahl Coins</label><input id="f-aantal" type="number" inputmode="decimal" min="0" step="any" required placeholder="0,05"></div>
+<div><label for="f-prijs">Kaufpreis pro Coin (€)</label><input id="f-prijs" type="number" inputmode="decimal" min="0" step="any" required placeholder="60000"></div>
+<div style="display:flex;gap:8px"><button class="btn pri" type="submit" id="f-knop">Hinzufügen</button><button class="btn ghost" type="button" id="f-annuleer" hidden>Abbrechen</button></div>
+</form>
+</div>
+
+<div class="sample" id="p-sample"><span class="tag">Beispieldaten</span><span class="small muted">Das sind erfundene Bestände, um zu zeigen, wie es funktioniert.</span><button class="btn ghost" type="button" id="p-wis-vb" style="min-height:44px">Beispiel löschen</button></div>
+
+<div class="scroll" style="margin-top:18px">
+<table class="pt stack">
+<thead><tr><th scope="col">Coin</th><th scope="col" class="num">Menge</th><th scope="col" class="num">Kaufpreis</th><th scope="col" class="num">Kurs jetzt</th><th scope="col" class="num">Wert</th><th scope="col" class="num">Gewinn / Verlust</th><th scope="col"><span class="sr">Aktionen</span></th></tr></thead>
+<tbody id="p-body"></tbody>
+</table>
+</div>
+<div class="btns" style="margin-top:16px">
+<button class="btn ghost" type="button" id="p-kopie">Daten als Sicherung kopieren</button> <button class="btn ghost" type="button" id="p-wis">Alles löschen</button>
+</div>
+</div>
+
+<div style="display:grid;gap:24px">
+<div class="card">
+<h2 style="font-size:22px">Verteilung</h2>
+<div class="alloc" id="p-alloc"><p class="muted small">Fügen Sie Coins hinzu, um Ihre Verteilung zu sehen.</p></div>
+</div>
+<div class="card">
+<h2 style="font-size:22px">Streuungs-Check</h2>
+<ul class="checks" id="p-checks"></ul>
+<div style="margin-top:16px"><label for="p-totaal">Ihre gesamten Ersparnisse und Anlagen in Euro (optional)</label><input id="p-totaal" type="number" inputmode="decimal" min="0" step="any" placeholder="Zum Beispiel 40000"></div>
+<p class="small muted" style="margin:10px 0 0">Dieser Check beschreibt Risiken in Ihrer Verteilung. Er ist keine Empfehlung, etwas zu kaufen oder zu verkaufen.</p>
+</div>
+<div class="ad" data-slot="side"></div>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Warum Streuung so wichtig ist</h2>
+<p>Eine einzelne Coin kann in kurzer Zeit fast ihren ganzen Wert verlieren. Im Mai 2022 brachen TerraUSD und LUNA innerhalb weniger Tage zusammen, und Dutzende Milliarden Dollar lösten sich in Luft auf. Im November 2022 ging die Börse FTX pleite, und Kunden kamen monatelang nicht an ihr Geld. Wer alles in einer Coin oder auf einer Plattform hatte, verlor alles auf einmal.</p>
+<p>Streuung begrenzt den Schaden eines einzelnen Rückschlags, schützt aber nicht vor einem Einbruch des ganzen Markts: Bei einem Crash fallen fast alle Coins gemeinsam. Deshalb schaut dieser Check auch auf den Anteil von Krypto an Ihrem Gesamtvermögen. Mehr dazu unter <a href="strategien.html">Strategien</a> und <a href="risiken.html">Risiken</a>.</p>
+</div>
+</section>
+<div class="toast" id="p-toast" role="status"><span id="p-toast-t"></span><button type="button" id="p-undo">Rückgängig</button></div>

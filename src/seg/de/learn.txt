@@ -1,0 +1,156 @@
+### 0
+Akademie
+### 1
+Krypto lernen, von null bis sicher
+### 2
+Was ist eine Blockchain, warum hat Bitcoin einen Wert und wie bewahren Sie Krypto sicher auf? Dieser Ratgeber erklärt es ruhig und in einfacher Sprache. Rechnen Sie mit etwa zwanzig Minuten Lesezeit.
+### 3
+Krypto von Grund auf lernen: der Ratgeber von CryptoLumora
+### 4
+Kapitel
+### 5
+[1]Was ist Krypto?[/1][2]Blockchain[/2][3]Bitcoin[/3][4]Ethereum[/4][5]Altcoins und Memecoins[/5][6]Stablecoins[/6][7]Wallets und Aufbewahrung[/7][8]Senden[/8][9]Weiterlesen[/9]
+### 6
+Was ist Krypto?
+### 7
+Kryptowährungen sind digitale Vermögenswerte, die nicht von einer Bank oder einem Staat ausgegeben werden. Ein Netzwerk aus Tausenden Computern weltweit führt gemeinsam Buch darüber, wem was gehört. Das geschieht in einem öffentlichen Register: der Blockchain. Jeder kann dieses Register einsehen; niemand kann es allein ändern.
+### 8
+Das Wort „Krypto“ kommt von Kryptografie: der Mathematik, die dafür sorgt, dass nur der Eigentümer einer Coin sie ausgeben kann. Das Eigentum beweisen Sie mit einem geheimen Schlüssel, einer Art sehr langem Passwort. Wer den Schlüssel hat, hat die Coins.
+### 9
+[1]2009[/1][2]Bitcoin, die erste Kryptowährung, geht an den Start[/2]
+### 10
+[1]21 Millionen[/1][2]Höchstzahl an Bitcoins, die es je geben wird[/2]
+### 11
+[1]Tausende[/1][2]Weitere Coins und Token, die meisten ohne dauerhaften Wert[/2]
+### 12
+In der EU heißt Krypto offiziell „Kryptowerte“. Es ist kein gesetzliches Zahlungsmittel wie der Euro: Ein Geschäft muss es nicht annehmen, und es gibt keine Einlagensicherung, wenn eine Plattform pleitegeht.
+### 13
+Wie funktioniert eine Blockchain?
+### 14
+Stellen Sie sich ein Kassenbuch vor, das nicht eine einzige Bank führt, sondern von dem Tausende Computer eine identische Kopie haben. Neue Transaktionen werden in einem [1]Block[/1] gebündelt. Jeder Block enthält einen digitalen Fingerabdruck (einen „Hash“) des vorherigen Blocks. So entsteht eine Kette von Blöcken: eine Block-Chain.
+### 15
+Versucht jemand, eine alte Transaktion zu fälschen, ändert sich der Fingerabdruck dieses Blocks, und alle folgenden Blöcke passen nicht mehr. Die anderen Computer im Netzwerk lehnen die gefälschte Version ab. Deshalb ist eine Blockchain sehr schwer zu manipulieren.
+### 16
+Wer entscheidet, welcher Block hinzukommt?
+### 17
+Es gibt zwei Hauptsysteme:
+### 18
+[1]Proof of Work[/1] (Bitcoin): „Miner“ lassen leistungsstarke Computer Rätsel lösen. Wer zuerst fertig ist, darf den nächsten Block anhängen und erhält neue Bitcoins als Belohnung. Das verbraucht viel Strom, macht Angriffe aber sehr teuer.
+### 19
+[1]Proof of Stake[/1] (Ethereum und viele andere): „Validatoren“ hinterlegen eigene Coins als Sicherheit. Wer betrügt, verliert einen Teil dieses Einsatzes. Das verbraucht viel weniger Energie.
+### 20
+Bitcoin: digitales Gold?
+### 21
+Bitcoin wurde 2008 von jemandem erdacht, der sich Satoshi Nakamoto nannte und dessen wahre Identität bis heute unbekannt ist. Das Netzwerk startete im Januar 2009. Bitcoin ist die größte und bekannteste Kryptowährung.
+### 22
+Das Besondere an Bitcoin ist die feste Menge: Es wird nie mehr als 21 Millionen geben. Etwa alle vier Jahre halbiert sich die Belohnung für Miner (das „Halving“), sodass neue Bitcoins immer langsamer entstehen. Das letzte Halving war im April 2024. Befürworter vergleichen Bitcoin deshalb mit digitalem Gold.
+### 23
+[1]Achtung:[/1] Knappheit allein macht nichts wertvoll. Bitcoin zahlt keine Zinsen, keine Miete und keinen Gewinn. Sein Preis hängt ganz davon ab, was andere dafür zu zahlen bereit sind. Das erklärt die großen Schwankungen: von einem Rekord von rund 110.000 € im Oktober 2025 auf etwa 44.000 € im Dezember 2026.
+### 24
+Sie müssen keinen ganzen Bitcoin kaufen. Ein Bitcoin ist in hundert Millionen „Satoshis“ (Sats) teilbar, Sie können also schon für ein paar Euro ein kleines Stück kaufen.
+### 25
+Ethereum und Smart Contracts
+### 26
+Ethereum ist die zweitgrößte Blockchain. Während Bitcoin vor allem Geld sein will, ist Ethereum eine Art Weltcomputer. Entwickler können darauf [1]Smart Contracts[/1] einsetzen: Programme, die Vereinbartes automatisch ausführen, ohne Vermittler.
+### 27
+Darauf laufen unter anderem:
+### 28
+[1]DeFi[/1] (dezentrale Finanzen): leihen, verleihen und tauschen ohne Bank. Hohe Renditen gehen oft mit hohen Risiken und Hacks einher.
+### 29
+[1]Token[/1]: eigene Coins von Projekten, aufgebaut auf Ethereum.
+### 30
+[1]NFTs[/1]: einzigartige digitale Eigentumsnachweise, etwa für Kunst oder Tickets.
+### 31
+[1]Layer-2-Netzwerke[/1]: schnellere und günstigere Netzwerke, die auf Ethereum aufsetzen.
+### 32
+Seit September 2022 nutzt Ethereum Proof of Stake. Die Coin des Netzwerks heißt Ether (ETH). Jede Aktion kostet eine Gebühr, das sogenannte „Gas“.
+### 33
+Altcoins, Token und Memecoins
+### 34
+Alle Coins außer Bitcoin heißen [1]Altcoins[/1]. Manche haben eine eigene Blockchain (etwa Solana, Cardano oder XRP); andere sind Token auf einer bestehenden Blockchain. Es gibt Zehntausende. Die große Mehrheit verschwindet nach einigen Jahren oder ist kaum noch etwas wert.
+### 35
+[1]Memecoins[/1] wie Dogecoin oder Shiba Inu begannen als Witz und haben meist keinen anderen Zweck als Spekulation. Ihr Kurs wird vom Hype in sozialen Medien getrieben. Sie können sich in kurzer Zeit vervielfachen, aber ebenso schnell 80 bis 99 % verlieren.
+### 36
+Worauf Sie bei einer Coin achten sollten
+### 37
+Was macht das Projekt eigentlich?
+### 38
+Wer steckt dahinter, und sind diese Leute bekannt?
+### 39
+Wie viele Coins halten die Gründer?
+### 40
+Wird die Coin auf großen, regulierten Plattformen gehandelt?
+### 41
+Warnsignale
+### 42
+Garantierter Gewinn oder „jetzt oder nie“
+### 43
+Werbung durch bezahlte Influencer
+### 44
+Keine oder anonyme Macher
+### 45
+Sie können kaufen, aber nicht verkaufen
+### 46
+Stablecoins
+### 47
+Ein Stablecoin ist eine Kryptowährung, die einen festen Wert halten soll, meist einen Dollar oder einen Euro. Der Herausgeber sagt, er halte dafür Reserven, etwa Bargeld und Staatsanleihen. Bekannte Beispiele sind USDC und EURC (von Circle) und USDT (von Tether).
+### 48
+In der EU setzt das Kryptogesetz [1]MiCA[/1] strenge Regeln für Stablecoins. Herausgeber brauchen eine Lizenz. Stablecoins ohne Lizenz, wie USDT, verschwinden deshalb nach und nach von europäischen Plattformen.
+### 49
+[1]Stabil heißt nicht sicher.[/1] Im Mai 2022 brach der Stablecoin TerraUSD zusammen, der nicht durch echte Reserven gedeckt war. Tausende Anleger verloren fast alles. Ein Stablecoin ist nur so verlässlich wie sein Herausgeber und seine Reserven.
+### 50
+Wallets: Wie bewahrt man Krypto auf?
+### 51
+Eine Wallet speichert nicht die Coins selbst, denn die liegen auf der Blockchain. Eine Wallet speichert Ihre [1]Schlüssel[/1]: den Nachweis, dass die Coins Ihnen gehören. Es gibt grob zwei Wege:
+### 52
+Bei einer Plattform (verwahrt)
+### 53
+Die Plattform verwaltet die Schlüssel für Sie
+### 54
+Einfach; ein vergessenes Passwort lässt sich zurücksetzen
+### 55
+Geht die Plattform pleite oder wird gehackt, können Sie alles verlieren (wie bei FTX 2022)
+### 56
+Selbstverwahrung
+### 57
+Sie verwalten die Schlüssel in Ihrer eigenen Wallet
+### 58
+Niemand kann Ihre Coins einfrieren
+### 59
+Verlieren Sie Ihre Wiederherstellungsphrase, sind Ihre Coins für immer weg. Niemand kann Ihnen helfen.
+### 60
+Die Wiederherstellungsphrase (Seed-Phrase)
+### 61
+Wenn Sie eine eigene Wallet anlegen, erhalten Sie 12 oder 24 Wörter. Mit diesen Wörtern kann jeder, überall auf der Welt, Ihre Wallet wiederherstellen und leeren. Deshalb:
+### 62
+Schreiben Sie sie auf Papier oder gravieren Sie sie in Metall. Bewahren Sie sie sicher auf, eventuell an zwei Orten.
+### 63
+Machen Sie nie ein Foto oder einen Screenshot davon, und legen Sie sie nicht in der Cloud, in E-Mails oder Notizen ab.
+### 64
+[1]Geben Sie sie nie[/1] an jemanden weiter. Kein Kundendienst, keine Wallet und keine Börse wird danach fragen. Wer danach fragt, ist ein Betrüger.
+### 65
+Hot und Cold Wallets
+### 66
+Eine [1]Hot Wallet[/1] ist eine App auf Ihrem Handy oder Computer, verbunden mit dem Internet: praktisch für kleine Beträge. Eine [2]Cold Wallet[/2] oder Hardware-Wallet ist ein separates Gerät, das Ihre Schlüssel offline aufbewahrt: sicherer für größere Beträge. Kaufen Sie eine Hardware-Wallet immer direkt beim Hersteller, nie gebraucht.
+### 67
+Krypto senden: drei Dinge, die Sie wissen sollten
+### 68
+[1]Eine Transaktion ist unumkehrbar.[/1] Es gibt keine Bank, die eine Zahlung zurückholt. Gesendet ist gesendet.
+### 69
+[1]Wählen Sie das richtige Netzwerk.[/1] Dieselbe Coin kann es in mehreren Netzwerken geben. Senden Sie an eine Adresse in einem anderen Netzwerk, ist das Geld oft verloren. Testen Sie mit einem kleinen Betrag.
+### 70
+[1]Prüfen Sie die ganze Adresse.[/1] Es gibt Schadsoftware, die eine kopierte Adresse gegen die eines Betrügers austauscht. Prüfen Sie auch die ersten und letzten Zeichen.
+### 71
+Weiterlesen
+### 72
+Jetzt kennen Sie die Grundlagen. Lesen Sie weiter über {{guide:Krypto kaufen und Steuern %s}}, [1]Strategien, um das Risiko zu begrenzen[/1], und [2]die Gefahren und Betrugstricks[/2]. Einen Begriff nicht verstanden? Schlagen Sie ihn im [3]Glossar[/3] nach.
+### 73
+Direkt zu
+### 74
+{{guide:Steuern %s}}
+### 75
+[1]Betrug erkennen[/1]
+### 76
+[1]Glossar[/1]
+### 77
+[1]Die News dieser Woche[/1]

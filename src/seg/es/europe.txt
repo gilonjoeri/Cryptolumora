@@ -1,0 +1,134 @@
+### 0
+Guía europea · actualizada en diciembre de 2026
+### 1
+Cripto en Europa: las normas que valen en todas partes
+### 2
+Vivas donde vivas en la UE, te protege la misma ley cripto: MiCA. Las haciendas también intercambian datos cripto con las mismas normas. Esto es lo que significa para ti y cómo cambian los impuestos según el país.
+### 3
+Cripto en Europa: las normas que valen en todas partes
+### 4
+Fechas clave de las normas cripto de la UE
+### 5
+La ley cripto de la UE
+### 6
+MiCA
+### 7
+[1]Plenamente aplicable desde[/1][2]30 dic. 2024[/2]
+### 8
+[1]Fin de los periodos transitorios[/1][2]1 jul. 2026 como tarde[/2]
+### 9
+[1]Regla de viaje[/1][2]Desde el 30 dic. 2024[/2]
+### 10
+[1]Información a Hacienda (DAC8)[/1][2]Desde 2026[/2]
+### 11
+[1]Garantía de depósitos para la cripto[/1][2]Ninguna[/2]
+### 12
+Capítulos
+### 13
+[1]MiCA[/1][2]Comprobar una plataforma[/2][3]Regla de viaje[/3][4]DAC8[/4][5]Impuestos por país[/5][6]Fuentes[/6]
+### 14
+MiCA: una ley cripto para toda la UE
+### 15
+El reglamento de mercados de criptoactivos (MiCA) se aplica plenamente desde el 30 de diciembre de 2024. Es igual en los 27 países de la UE, y Noruega, Islandia y Liechtenstein también lo aplican.
+### 16
+[1]Una licencia para cada plataforma.[/1] Las plataformas de intercambio, los brókeres y los custodios necesitan una licencia de un supervisor nacional. Con ella pueden atender a clientes en toda la UE.
+### 17
+[1]Tus monedas, separadas.[/1] Las plataformas autorizadas deben separar los activos de los clientes de los suyos, para que no desaparezcan en una quiebra.
+### 18
+[1]Información clara.[/1] Cada moneda nueva necesita un libro blanco con los principales riesgos, y la publicidad debe ser leal y no engañosa.
+### 19
+[1]Normas para las stablecoins.[/1] Los emisores de stablecoins necesitan licencia y reservas suficientes.
+### 20
+[1]El abuso de mercado está prohibido.[/1] El uso de información privilegiada y la manipulación de precios se castigan.
+### 21
+Los periodos transitorios para las plataformas existentes terminaron como tarde el 1 de julio de 2026. Desde entonces, una plataforma sin licencia MiCA ya no puede atender a clientes de la UE.
+### 22
+[1]MiCA no hace segura la cripto.[/1] Te protege de las malas plataformas, no de las caídas de precio. No hay garantía de depósitos para la cripto en ningún país de la UE.
+### 23
+Cómo comprobar una plataforma
+### 24
+[1]Búscala en el registro de ESMA.[/1] El supervisor europeo ESMA tiene un registro público de todos los proveedores cripto autorizados.
+### 25
+[1]Comprueba el nombre exacto y la web.[/1] Los estafadores copian los nombres de plataformas reales. Compara la dirección web con la del registro.
+### 26
+[1]Consulta la lista de advertencias del supervisor de tu país.[/1] La mayoría de los supervisores publican listas de proveedores no autorizados.
+### 27
+[1]Cuidado con las sanciones.[/1] La UE puede prohibir plataformas; en diciembre de 2026 impuso una prohibición de operaciones a KuCoin Global.
+### 28
+La regla de viaje
+### 29
+Desde el 30 de diciembre de 2024, cada transferencia cripto entre plataformas lleva el nombre del ordenante y del beneficiario, como una transferencia bancaria. Si envías más de 1.000 € a tu propio monedero o desde él, la plataforma puede pedirte que demuestres que es tuyo.
+### 30
+DAC8: Hacienda ve tu cripto
+### 31
+Con la directiva europea DAC8, las plataformas cripto recogen datos de sus clientes desde el 1 de enero de 2026 y los transmiten a Hacienda. Las administraciones se los intercambian, así que una plataforma de otro país de la UE también informa a tu país. Los primeros informes, sobre 2026, se envían en 2027. Operar de forma anónima en una plataforma europea prácticamente se ha acabado.
+### 32
+Impuestos por país
+### 33
+Los impuestos sobre la cripto no son europeos: cada país tiene sus propias normas. Un resumen para 2026:
+### 34
+País
+### 35
+Cómo tributa la cripto
+### 36
+Guía
+### 37
+Bélgica
+### 38
+10 % sobre las ganancias por encima de una exención anual de 10.000 €
+### 39
+[1]Más información (en inglés)[/1]
+### 40
+Países Bajos
+### 41
+Box 3: 36 % sobre un rendimiento ficticio del 6,00 % de tu patrimonio
+### 42
+[1]Más información (en inglés)[/1]
+### 43
+Francia
+### 44
+Flat tax del 31,4 % cuando vendes por euros
+### 45
+[1]Más información (en inglés)[/1]
+### 46
+España
+### 47
+Del 19 al 30 % sobre las ganancias, permutas incluidas
+### 48
+[1]Más información[/1]
+### 49
+Alemania
+### 50
+Exenta tras un año; antes, tu tipo personal
+### 51
+[1]Más información (en inglés)[/1]
+### 52
+Italia
+### 53
+33 % sobre las ganancias, sin exención
+### 54
+[1]Más información (en inglés)[/1]
+### 55
+¿Vives en otro país? Consulta las normas con tu administración tributaria o pregunta a un asesor fiscal. Puedes elegir tu país en la parte superior de cada página.
+### 56
+Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Las normas y las fechas aún pueden cambiar.
+### 57
+Fuentes
+### 58
+[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
+### 59
+[1]EUR-Lex – Reglamento (UE) 2023/1114 (MiCA)[/1]
+### 60
+[1]Comisión Europea – DAC8 y transparencia fiscal[/1]
+### 61
+En resumen
+### 62
+MiCA se aplica en toda la UE.
+### 63
+Usa solo plataformas con licencia.
+### 64
+Consulta el registro de ESMA.
+### 65
+Hacienda recibe tus datos.
+### 66
+Los impuestos varían según el país.

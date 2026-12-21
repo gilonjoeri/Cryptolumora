@@ -1,0 +1,94 @@
+### 0
+[1][2][/2][3]Neu: der Überblick dieser Woche[/3][/1]
+### 1
+Krypto, klar erklärt
+### 2
+Die wichtigsten Krypto-News der Woche, Kurse in Euro und ehrliche Ratgeber zu Bitcoin, Wallets und den Steuerregeln Ihres Landes. In Belgien gemacht für Leserinnen und Leser in ganz Europa, mit den Risiken gut sichtbar statt im Kleingedruckten.
+### 3
+[1]Zum Wochenüberblick[/1][2]Mit den Grundlagen starten[/2]
+### 4
+Unabhängig
+### 5
+Keine Kauf- oder Verkaufsempfehlungen
+### 6
+Regeln für Ihr Land
+### 7
+[1]Der Markt in Euro[/1][2][3][/3]Lädt…[/2]
+### 8
+[1]Kurse werden geladen…[/1]
+### 9
+[1]&nbsp;[/1][2]Alle Kurse &rarr;[/2]
+### 10
+Diese Woche
+### 11
+Diese Woche in Krypto
+### 12
+[1]Ganzer Überblick[/1]
+### 13
+Archiv
+### 14
+Das Kryptojahr 2026, Monat für Monat
+### 15
+Bitcoin stand Anfang Januar bei rund 90.000 $ und fiel im Dezember unter 45.000 $. Klicken Sie auf einen Monat, um zu lesen, was passiert ist.
+### 16
+[1]Zum Archiv[/1]
+### 17
+Monatsergebnis von Bitcoin 2026
+### 18
+Monatsergebnis von Bitcoin in Dollar, gerundet. *Dezember: bis 19. Dezember.
+### 19
+Neu bei Krypto?
+### 20
+Hier anfangen
+### 21
+Krypto für Einsteiger
+### 22
+Was ist eine Blockchain, warum hat Bitcoin einen Wert und was unterscheidet ihn von Ethereum und Stablecoins? Ruhig erklärt, ohne Fachchinesisch.
+### 23
+[1]Zum Ratgeber &rarr;[/1][2/] {{homecards}} [3]
+### 24
+Risiken und Betrug
+### 25
+Kursstürze von 60 %, falsche Influencer, Phishing und Hacks. Lernen Sie die Warnsignale kennen und machen Sie den Selbsttest, bevor Sie anfangen.
+### 26
+[1]Die Risiken kennen &rarr;[/1][2/]
+### 27
+Bevor Sie auch nur einen Euro einsetzen
+### 28
+Fünf Regeln, die Ihr Geld schützen
+### 29
+Krypto kann in wenigen Monaten die Hälfte an Wert verlieren. Bitcoin ist seit seinem Hoch im Oktober 2025 um rund 60 % gefallen. Mit diesen Regeln überstehen Sie einen solchen Einbruch.
+### 30
+[1]Selbsttest machen[/1]
+### 31
+Nur Geld, dessen Verlust Sie verkraften
+### 32
+Keine Ersparnisse für Miete, Ausbildung oder Notfälle. Rechnen Sie damit, dass Sie alles verlieren können.
+### 33
+Nie alles in eine Coin
+### 34
+Stecken Sie keine große Summe in eine einzige Kryptowährung, und halten Sie Krypto als kleinen Teil Ihres Gesamtvermögens.
+### 35
+Kein Hebel, keine Kredite
+### 36
+Mit geliehenem Geld oder Hebelprodukten können Sie in Minuten alles verlieren.
+### 37
+Geben Sie nie Ihre Wiederherstellungsphrase weiter
+### 38
+Kein echter Kundendienst, keine Wallet und keine Börse wird Sie je nach Ihren 12 oder 24 Wiederherstellungswörtern fragen.
+### 39
+Prüfen Sie die Plattform
+### 40
+Wählen Sie eine Plattform mit europäischer MiCA-Lizenz und prüfen Sie die Warnliste von {{reg}}.
+### 41
+Kostenlos und privat
+### 42
+Praktische Tools
+### 43
+[1][2]Portfolio-Tracker[/2][3]Verfolgen Sie Wert, Gewinn und Verlust. Ihre Daten bleiben in Ihrem eigenen Browser.[/3][/1] [4][5]Kurse und Watchlist[/5][6]Die 50 größten Coins in Euro. Markieren Sie Ihre Favoriten.[/6][/4] [7][8]DCA-Rechner[/8][9]Sehen Sie, wie sich monatliches Investieren bei steigenden, fallenden und schwankenden Kursen auswirkt.[/9][/7] {{toolcards}}
+### 44
+Kennen Sie jemanden, der mit Krypto anfängt?
+### 45
+Schicken Sie ihm CryptoLumora. Ehrliche Erklärungen können viel Geld sparen.
+### 46
+CryptoLumora: Krypto, klar erklärt

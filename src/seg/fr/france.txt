@@ -1,0 +1,134 @@
+### 0
+Guide français · mis à jour en décembre 2026
+### 1
+La crypto en France : acheter, règles et impôts
+### 2
+En France, vous payez une flat tax de 31,4 % sur vos plus-values crypto, mais seulement quand vous vendez contre des euros ou payez en crypto. Voici comment cela fonctionne, comment acheter en sécurité et quels formulaires remplir.
+### 3
+La crypto en France : acheter, règles et impôts
+### 4
+Chiffres clés de la flat tax
+### 5
+Flat tax sur les plus-values crypto en 2026
+### 6
+31,4 %
+### 7
+[1]Part impôt sur le revenu[/1][2]12,8 %[/2]
+### 8
+[1]Prélèvements sociaux[/1][2]18,6 %[/2]
+### 9
+[1]Exonéré si les cessions annuelles ne dépassent pas[/1][2]305 €[/2]
+### 10
+[1]Échanges entre cryptos[/1][2]Non imposés[/2]
+### 11
+[1]Formulaires[/1][2]2086 et 2042-C[/2]
+### 12
+Chapitres
+### 13
+[1]Acheter en sécurité[/1][2]Règles et supervision[/2][3]Impôts[/3][4]Calculateur[/4][5]Déclaration[/5][6]Sources[/6]
+### 14
+Acheter de la crypto en France, étape par étape
+### 15
+[1]Choisissez une plateforme avec un agrément MiCA.[/1] Depuis le 1er juillet 2026, l'ancien enregistrement PSAN ne suffit plus : les plateformes ont besoin d'un agrément européen MiCA. Consultez le registre de l'ESMA et la liste noire de l'AMF.
+### 16
+[1]Ouvrez un compte et vérifiez votre identité.[/1] C'est obligatoire. Une plateforme qui ne vérifie pas votre identité ne respecte pas les règles européennes.
+### 17
+[1]Déposez un petit montant.[/1] Généralement par virement ou carte bancaire. Commencez petit pour apprendre sans prendre beaucoup de risques.
+### 18
+[1]Regardez tous les frais.[/1] Frais de transaction, spread et frais de retrait peuvent atteindre plusieurs pour cent sur de petits montants.
+### 19
+[1]Décidez où garder vos cryptos.[/1] Sur la plateforme, c'est simple ; dans votre propre portefeuille, vous avez plus de contrôle et plus de responsabilités. Lisez l'explication sur [2]les portefeuilles et la conservation[/2].
+### 20
+[1]Notez chaque transaction.[/1] Date, montant, prix et valeur totale de vos cryptos au moment de chaque cession. Vous en aurez besoin pour le formulaire 2086.
+### 21
+[1]Il n'y a pas de garantie des dépôts.[/1] La garantie française des dépôts ne couvre pas la crypto. Si une plateforme fait faillite, vous ne récupérez vos cryptos que si elles étaient séparées de l'argent de la plateforme, comme l'exige MiCA.
+### 22
+Règles et supervision
+### 23
+MiCA : la loi crypto de l'UE
+### 24
+Le règlement européen MiCA s'applique pleinement depuis le 30 décembre 2024. Les plateformes ont besoin d'un agrément, doivent séparer les actifs des clients, donner des informations claires et protéger leurs clients contre les abus de marché. En France, la période de transition des plateformes enregistrées comme PSAN a pris fin le 1er juillet 2026.
+### 25
+L'AMF
+### 26
+L'Autorité des marchés financiers (AMF) délivre les agréments MiCA en France, avec l'ACPR, et publie une liste noire des sites et prestataires non autorisés. L'AMF ne vous contacte jamais pour récupérer de l'argent perdu : celui qui le fait en son nom est un escroc.
+### 27
+Saisie des cryptos
+### 28
+Une loi du 25 juin 2026 facilite la saisie par les autorités des cryptos détenues sur des plateformes, par exemple pour des dettes impayées ou dans des affaires pénales.
+### 29
+Les impôts sur la crypto
+### 30
+Les particuliers qui vendent occasionnellement de la crypto paient la flat tax (prélèvement forfaitaire unique). Depuis le 1er janvier 2026, elle est de 31,4 % : 12,8 % d'impôt sur le revenu et 18,6 % de prélèvements sociaux.
+### 31
+Quand payez-vous l'impôt ?
+### 32
+quand vous vendez de la crypto contre des euros ou une autre monnaie officielle ;
+### 33
+quand vous payez un produit ou un service en crypto.
+### 34
+Échanger une crypto contre une autre (par exemple du bitcoin contre de l'ether) n'est pas imposé : l'impôt est reporté jusqu'à la conversion en euros. Détenir de la crypto ne coûte pas d'impôt non plus.
+### 35
+Quelle est votre plus-value ?
+### 36
+La France utilise une méthode de portefeuille. La plus-value d'une cession est le prix de cession moins une part de votre prix d'achat total, proportionnelle à la part de votre portefeuille crypto que vous avez vendue. Les plateformes et les outils fiscaux peuvent la calculer pour vous.
+### 37
+Petites cessions et pertes
+### 38
+Si le total de vos cessions de l'année ne dépasse pas 305 €, vous ne payez pas d'impôt dessus. Les moins-values ne peuvent être imputées que sur les plus-values de la même année ; elles ne sont pas reportables. Au lieu de la flat tax, vous pouvez opter pour le barème progressif de l'impôt sur le revenu, intéressant seulement avec un revenu faible.
+### 39
+Trading professionnel
+### 40
+Celui qui négocie des cryptos de façon habituelle, dans des conditions comparables à un professionnel, est imposé dans la catégorie des bénéfices non commerciaux (BNC) au lieu de la flat tax.
+### 41
+Calculateur : combien de flat tax ?
+### 42
+Une estimation simplifiée pour 2026. Saisissez les montants en euros.
+### 43
+[1]Total des cessions contre des euros cette année[/1][2/]
+### 44
+[1]Plus-value nette sur ces cessions[/1][2/]
+### 45
+[1]Exonéré (cessions jusqu'à 305 €)[/1][2]—[/2]
+### 46
+[1]Impôt sur le revenu (12,8 %)[/1][2]—[/2]
+### 47
+[1]Prélèvements sociaux (18,6 %)[/1][2]—[/2]
+### 48
+[1]Flat tax totale (31,4 %)[/1][2]—[/2]
+### 49
+Vert : ce que vous gardez de votre plus-value. Rouge : l'impôt. Montants d'exemple pré-remplis. C'est une estimation, pas un conseil fiscal.
+### 50
+Déclaration et signalement
+### 51
+[1]Formulaire 2086.[/1] Calculez votre plus-value imposable pour chaque cession et reportez le total sur votre déclaration de revenus (formulaire 2042-C).
+### 52
+[1]Comptes à l'étranger : formulaire 3916-bis.[/1] Chaque compte ouvert auprès d'une plateforme crypto établie à l'étranger doit être déclaré chaque année, même sans cession. Une amende s'applique pour chaque compte non déclaré.
+### 53
+[1]Le fisc le voit.[/1] Avec les règles européennes DAC8, les plateformes crypto transmettent des informations sur leurs clients au fisc à partir de 2026.
+### 54
+[1]Le staking, les prêts et le minage[/1] peuvent être imposés autrement. En cas de doute, demandez à un conseiller fiscal.
+### 55
+Cette explication est une information générale fondée sur les règles connues en décembre 2026. Pour votre situation, consultez impots.gouv.fr ou un conseiller fiscal.
+### 56
+Sources
+### 57
+[1]impots.gouv.fr – actifs numériques et formulaire 2086[/1]
+### 58
+[1]AMF – crypto, MiCA et liste noire[/1]
+### 59
+[1]Service-public.fr – imposition des plus-values crypto[/1]
+### 60
+[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
+### 61
+En bref
+### 62
+Flat tax de 31,4 % sur les plus-values.
+### 63
+Seulement quand vous vendez contre des euros ou payez en crypto.
+### 64
+Les échanges entre cryptos ne sont pas imposés.
+### 65
+Déclarez les comptes étrangers sur le formulaire 3916-bis.
+### 66
+Choisissez une plateforme avec un agrément MiCA.

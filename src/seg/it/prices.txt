@@ -1,0 +1,90 @@
+### 0
+Mercati
+### 1
+Quotazioni delle cripto in euro
+### 2
+Le 50 criptovalute più grandi, aggiornate in tempo reale. Metti una stella alle monete per seguirle nella tua lista. Le tue scelte restano nel tuo browser.
+### 3
+[1]Capitalizzazione totale[/1][2]—[/2][3]tutte le criptovalute insieme[/3]
+### 4
+[1]Quota di bitcoin[/1][2]—[/2][3]della capitalizzazione totale[/3]
+### 5
+[1]Sentiment di mercato[/1][2]—[/2]
+### 6
+[1]Indice Fear &amp; Greed (0 = paura estrema, 100 = avidità estrema)[/1]
+### 7
+Caricamento delle quotazioni…
+### 8
+Per esempio bitcoin o SOL
+### 9
+[1]Cerca una moneta[/1][2/]
+### 10
+[1]Ordina per[/1]
+### 11
+Capitalizzazione
+### 12
+Maggior rialzo 24 h
+### 13
+Maggior ribasso 24 h
+### 14
+Maggior rialzo 7 giorni
+### 15
+Prezzo
+### 16
+Nome
+### 17
+Mostra
+### 18
+[1]Tutte le monete[/1][2]Preferiti[/2]
+### 19
+[1]Segui[/1]
+### 20
+Moneta
+### 21
+Prezzo
+### 22
+24 ore
+### 23
+7 giorni
+### 24
+Capitalizzazione
+### 25
+Ultimi 7 giorni
+### 26
+Caricamento delle quotazioni…
+### 27
+Le quotazioni sono indicative e possono variare da una piattaforma all'altra. Una stella non è una raccomandazione: la lista dei preferiti è solo un promemoria.
+### 28
+Converti: cripto ed euro
+### 29
+[1]Importo[/1][2/]
+### 30
+[1]Direzione[/1]
+### 31
+Da euro a moneta
+### 32
+Da moneta a euro
+### 33
+[1]Moneta[/1]
+### 34
+[1]Risultato[/1]
+### 35
+Di solito le piattaforme applicano commissioni e uno spread, quindi riceverai un po' meno di questo importo.
+### 36
+Come leggere questi numeri
+### 37
+Capitalizzazione
+### 38
+Il prezzo di una moneta moltiplicato per il numero di monete in circolazione. Dice quanto è grande un progetto, non se è un buon investimento. Un prezzo basso per moneta non la rende «economica»: una moneta da un centesimo con centinaia di miliardi di unità può valere più di bitcoin.
+### 39
+Quota di bitcoin (dominanza)
+### 40
+Quanta parte dell'intero mercato cripto è bitcoin. Quando la quota sale, gli investitori spesso si rifugiano nella moneta più grande. Quando scende, più soldi vanno verso altre monete (altcoin), ma non è una garanzia di guadagni.
+### 41
+Sentiment: paura e avidità
+### 42
+L'indice Fear &amp; Greed combina, tra l'altro, movimenti di prezzo, volatilità e social media in un numero da 0 a 100. Descrive l'umore; non prevede nulla. La paura estrema può durare settimane, come a dicembre 2026.
+### 43
+24 ore e 7 giorni
+### 44
+La variazione di prezzo in quel periodo. Con le cripto, oscillazioni del 5-10% in un solo giorno non sono un'eccezione, quindi non guardare solo al breve termine.

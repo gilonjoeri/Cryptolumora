@@ -1,0 +1,57 @@
+<section class="khead">
+<div class="wrap">
+<div class="kicker">Markt</div>
+<h1>Cryptokoersen in euro</h1>
+<p class="lead">De 50 grootste cryptomunten, live bijgewerkt. Markeer munten met een ster om ze op te volgen in je volglijst. Je keuzes blijven in je eigen browser.</p>
+<div class="stats">
+<div class="stat"><small>Totale marktwaarde</small><b id="s-cap">—</b><span id="s-cap2">alle cryptomunten samen</span></div>
+<div class="stat"><small>Aandeel bitcoin</small><b id="s-dom">—</b><span>van de totale marktwaarde</span></div>
+<div class="stat"><small>Marktsentiment</small><b id="s-fng">—</b><div class="gauge" aria-hidden="true"><i id="s-fng-i" style="left:50%"></i></div><span>Fear &amp; Greed-index (0 = extreme angst, 100 = extreme hebzucht)</span></div>
+</div>
+<p class="small muted" id="k-src">Koersen laden…</p>
+</div>
+</section>
+
+<section class="band" style="padding-top:10px">
+<div class="wrap">
+<div class="bar">
+<div class="grow"><label for="k-zoek">Zoek een munt</label><input id="k-zoek" type="search" placeholder="Bijvoorbeeld bitcoin of SOL" autocomplete="off"></div>
+<div><label for="k-sort">Sorteren op</label><select id="k-sort"><option value="cap">Marktwaarde</option><option value="ch24">Stijging 24 uur</option><option value="ch24a">Daling 24 uur</option><option value="ch7">Stijging 7 dagen</option><option value="price">Prijs</option><option value="name">Naam</option></select></div>
+<div class="tabs" role="group" aria-label="Weergave"><button type="button" id="t-all" aria-pressed="true">Alle munten</button><button type="button" id="t-fav" aria-pressed="false">Volglijst</button></div>
+</div>
+<div class="scroll">
+<table class="mt stack">
+<thead><tr><th scope="col"><span class="sr">Volgen</span></th><th scope="col">#</th><th scope="col">Munt</th><th scope="col" class="num">Prijs</th><th scope="col" class="num">24 uur</th><th scope="col" class="num">7 dagen</th><th scope="col" class="num">Marktwaarde</th><th scope="col">Laatste 7 dagen</th></tr></thead>
+<tbody id="k-body"><tr><td colspan="8" class="muted">Koersen worden geladen…</td></tr></tbody>
+</table>
+</div>
+<p class="small muted" style="margin-top:14px">Koersen zijn indicatief en kunnen per platform verschillen. Een ster is geen aanbeveling: de volglijst is alleen een geheugensteun.</p>
+
+<div class="ad" data-slot="content"></div>
+
+<div class="card" style="margin-top:28px">
+<h2 style="font-size:24px">Omrekenen: crypto en euro</h2>
+<div class="conv">
+<div><label for="c-bedrag">Bedrag</label><input id="c-bedrag" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+<div><label for="c-richting">Richting</label><select id="c-richting"><option value="e2c">Euro naar munt</option><option value="c2e">Munt naar euro</option></select></div>
+<div><label for="c-munt">Munt</label><select id="c-munt"></select></div>
+<div><span class="small muted">Resultaat</span><output id="c-uit" for="c-bedrag c-munt c-richting">—</output></div>
+</div>
+<p class="small muted" style="margin:8px 0 0">Platformen rekenen meestal ook kosten en een spread aan. Je krijgt dus iets minder dan dit bedrag.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap prose">
+<h2>Zo lees je deze cijfers</h2>
+<h3>Marktwaarde (market cap)</h3>
+<p>De prijs van één munt maal het aantal munten in omloop. Het zegt hoe groot een project is, niet of het een goede belegging is. Een lage prijs per munt betekent niet dat een munt 'goedkoop' is: een munt van één cent met honderden miljarden stuks kan duurder zijn dan bitcoin.</p>
+<h3>Aandeel bitcoin (dominantie)</h3>
+<p>Welk deel van de hele cryptomarkt uit bitcoin bestaat. Stijgt het aandeel, dan vluchten beleggers vaak naar de grootste munt. Daalt het, dan gaat er meer geld naar andere munten (altcoins), maar dat is geen garantie op stijgingen.</p>
+<h3>Sentiment: angst en hebzucht</h3>
+<p>De Fear &amp; Greed-index combineert onder meer koersbewegingen, volatiliteit en sociale media tot een getal van 0 tot 100. Het beschrijft de stemming, het voorspelt niets. Extreme angst kan nog weken aanhouden, zoals in december 2026.</p>
+<h3>24 uur en 7 dagen</h3>
+<p>De koersverandering over die periode. Bij crypto zijn schommelingen van 5 tot 10% op één dag geen uitzondering. Kijk dus niet alleen naar de korte termijn.</p>
+</div>
+</section>

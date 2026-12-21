@@ -1,0 +1,138 @@
+### 0
+Leggi qui prima di iniziare
+### 1
+I rischi delle cripto, senza giri di parole
+### 2
+Le cripto possono salire in fretta, ma scendere ancora più in fretta. In più, i truffatori prendono di mira i principianti. {{stat}}
+### 3
+[1]Fai l'autotest[/1][2]Truffato? Come segnalarlo[/2]
+### 4
+Quanto sono scesi i prezzi (dal massimo al minimo, a grandi linee)
+### 5
+[1]Bitcoin 2017–2018[/1][2]−84%[/2]
+### 6
+[1]Bitcoin 2021–2022[/1][2]−77%[/2]
+### 7
+[1]Bitcoin ott. 2025 – dic. 2026 (in euro)[/1][2]−60%[/2]
+### 8
+[1]LUNA, maggio 2022[/1][2]−99,9%[/2]
+### 9
+Cifre arrotondate. E bitcoin è ancora la moneta più grande e stabile.
+### 10
+Capitoli
+### 11
+[1]I grandi rischi[/1][2]Truffe[/2][3]Segnali d'allarme[/3][4]Segnalare una frode[/4][5]Autotest[/5]
+### 12
+I grandi rischi
+### 13
+Forti cali di prezzo
+### 14
+Bitcoin ha subito più volte cali dal 50 all'80%, e le monete più piccole quasi del 100%. La ripresa può richiedere anni, o non arrivare mai.
+### 15
+Tutto su una sola moneta
+### 16
+Se metti tutto in una criptovaluta, tutto il tuo investimento dipende da un progetto, un team e una community. Se va male, come con LUNA nel 2022, perdi tutto. Non mettere mai grosse somme in un unico investimento cripto.
+### 17
+Leva e prestiti
+### 18
+Con i prodotti a leva fai trading con soldi presi in prestito. Un piccolo movimento nella direzione sbagliata e la tua posizione viene chiusa automaticamente. Il 4 dicembre 2026 sono state liquidate posizioni per 3,6 miliardi di dollari in un solo giorno.
+### 19
+La piattaforma crolla
+### 20
+Gli exchange possono fallire (FTX nel 2022), essere attaccati o vietati (KuCoin Global nell'UE, dicembre 2026). Per le cripto non c'è garanzia dei depositi.
+### 21
+Chiavi perse
+### 22
+Se perdi la frase di recupero, o qualcun altro la conosce, le tue monete sono perse per sempre. Nessuna banca o servizio clienti può aiutarti.
+### 23
+Emozioni: FOMO e panico
+### 24
+La paura di perdersi qualcosa (FOMO) spinge a comprare dopo grandi rialzi, e il panico a vendere sul fondo. Un piano fatto in anticipo aiuta; vedi le [1]strategie[/1].
+### 25
+Come agiscono i truffatori
+### 26
+I truffatori sono ben organizzati, parlano perfettamente la tua lingua e usano sempre più l'IA. Questi sono i trucchi più comuni.
+### 27
+Falsa piattaforma con guadagni inventati
+### 28
+Tramite una pubblicità, un gruppo WhatsApp o un «coach» arrivi su una piattaforma dall'aspetto professionale. Vedi il tuo investimento crescere in fretta. Quando vuoi prelevare, devi prima pagare «tasse» o «commissioni». Quei soldi non li rivedi più.
+### 29
+Segnale: prelievo possibile solo dopo un pagamento extra.
+### 30
+Deepfake di un personaggio famoso
+### 31
+Un falso articolo o video con una persona nota che si sarebbe arricchita grazie a una piattaforma cripto. Immagine e voce sono create con l'IA.
+### 32
+Segnale: un personaggio famoso che all'improvviso promuove un prodotto d'investimento.
+### 33
+Truffa sentimentale
+### 34
+Qualcuno ti contatta tramite un'app di incontri o i social e conquista la tua fiducia per settimane. Poi arriva la proposta di investire insieme in cripto, sulla «sua» piattaforma.
+### 35
+Segnale: un amore online che finisce a parlare di soldi.
+### 36
+Phishing con i tuoi dati reali
+### 37
+Un SMS o una e-mail che conosce il tuo nome, il tuo indirizzo e perfino il tuo hardware wallet, con una richiesta urgente di «verificare» il wallet. Grazie a fughe di dati, come quella presso il partner di spedizione di Trezor a dicembre 2026, i truffatori sanno sempre di più su di te.
+### 38
+Segnale: qualsiasi richiesta della tua frase di recupero.
+### 39
+Falso servizio clienti
+### 40
+Fai una domanda sui social e ricevi subito un messaggio dal «supporto». Ti chiedono di collegare il wallet a un sito o di condividere lo schermo.
+### 41
+Segnale: un supporto che ti contatta per primo.
+### 42
+Pump and dump e rug pull
+### 43
+Una nuova moneta viene promossa in modo martellante finché il prezzo sale. Poi i creatori vendono tutto in una volta, o spariscono con i soldi.
+### 44
+Segnale: «questa moneta farà x100, entra subito».
+### 45
+Truffa del recupero
+### 46
+Dopo una truffa ti contatta un «avvocato» o un'«agenzia» che può recuperare i tuoi soldi, in cambio di un pagamento anticipato. È una seconda truffa. A volte i truffatori si spacciano perfino per un'autorità di vigilanza o per la polizia.
+### 47
+Segnale: promettere di recuperare soldi in cambio di un anticipo.
+### 48
+Indirizzo avvelenato
+### 49
+Un malware sostituisce un indirizzo di wallet copiato con quello del truffatore, oppure ricevi piccole transazioni da un indirizzo quasi identico a uno che conosci.
+### 50
+Segnale: controlla sempre l'indirizzo intero.
+### 51
+Segnali d'allarme: fermati subito se vedi questo
+### 52
+Rendimenti garantiti o «senza rischi».
+### 53
+Rendimenti di più di qualche percento al mese.
+### 54
+Fretta: «solo oggi», «ultimi posti».
+### 55
+Qualcuno che ti contatta dal nulla per parlare di investimenti.
+### 56
+Richieste della frase di recupero, della chiave privata o della password.
+### 57
+Installare software o condividere lo schermo.
+### 58
+Mandare soldi a una persona invece che a una piattaforma.
+### 59
+Prelievo solo dopo un pagamento extra.
+### 60
+La piattaforma non è nel registro MiCA dell'ESMA.
+### 61
+La piattaforma è nella lista degli avvisi dell'autorità di vigilanza ({{reg}}).
+### 62
+Personaggi famosi che promuovono una piattaforma in una pubblicità.
+### 63
+Un «coach» in un gruppo WhatsApp o Telegram.
+### 64
+Truffato o in dubbio? Ecco cosa fare
+### 65
+Più agisci in fretta, più danni puoi limitare. Non vergognarti: i truffatori sono professionisti.
+### 66
+Autotest: sei pronto a comprare cripto?
+### 67
+Otto domande. Le tue risposte non vengono salvate da nessuna parte.
+### 68
+[1]Vedi il mio risultato[/1][2]Ricomincia[/2]

@@ -1,0 +1,38 @@
+### 0
+Chi siamo
+### 1
+Spiegazioni oneste sulle cripto, per l'Europa
+### 2
+CryptoLumora è un sito indipendente sulle cripto, fatto in Belgio per lettori di tutta Europa. Lumen in latino significa luce, ed è quello che vogliamo portare in un mercato pieno di clamore: spiegazioni pacate, le notizie della settimana e i rischi che altri preferiscono tacere.
+### 3
+In cosa crediamo
+### 4
+[1]Nessun consiglio di acquisto o vendita.[/1] Non ti diciamo mai quale moneta comprare né quando vendere. Spieghiamo, così puoi decidere da solo.
+### 5
+[1]Prima i rischi.[/1] A ogni rialzo corrisponde la storia dei crolli. Per questo in cima a ogni pagina c'è un avviso sui rischi.
+### 6
+[1]Con le fonti.[/1] Ogni notizia rimanda alle fonti su cui si basa, così puoi verificare da solo.
+### 7
+[1]Il tuo paese, le tue regole.[/1] Tasse e vigilanza cambiano da paese a paese. Mostriamo le regole di Belgio, Paesi Bassi, Francia, Spagna, Germania e Italia, e le regole europee per tutti gli altri. Scegli il tuo paese in cima a ogni pagina.
+### 8
+Come nasce il riepilogo settimanale
+### 9
+Ogni lunedì esce un nuovo riepilogo settimanale in sei lingue. Seguiamo fonti di notizie internazionali e nazionali, scegliamo ciò che conta di più per i lettori in Europa e lo riassumiamo con parole nostre, spiegando ogni volta cosa significa per te. Le notizie che riguardano un solo paese vengono mostrate ai lettori di quel paese. Usiamo strumenti di IA per raccogliere, riassumere e tradurre; le fonti sono sempre indicate con la notizia. Trovi comunque un errore? Faccelo sapere e lo correggeremo.
+### 10
+Come guadagniamo
+### 11
+CryptoLumora è gratuito ed è finanziato dagli annunci di Google AdSense. Gli annunci sono scelti automaticamente da Google e sono chiaramente indicati come «Pubblicità». Un annuncio su questo sito non è una nostra raccomandazione. Non scriviamo articoli a pagamento. Se un giorno dovesse cambiare, lo indicheremo chiaramente come pubblicità, con l'avviso obbligatorio sui rischi.
+### 12
+Contatti
+### 13
+Domande, osservazioni o hai trovato un errore? Scrivici a [1]{{email}}[/1]. Non rispondiamo a domande su cosa dovresti comprare o vendere tu personalmente.
+### 14
+Pensi di essere stato truffato? Leggi prima [1]cosa fare in caso di frode[/1].
+### 15
+Note legali
+### 16
+CryptoLumora &middot; Belgio &middot; {{email}}[1/]Leggi anche la nostra [2]informativa su privacy e cookie[/2] e le [3]note legali[/3].
+### 17
+Condividi CryptoLumora
+### 18
+CryptoLumora: spiegazioni oneste sulle cripto

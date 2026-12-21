@@ -1,0 +1,90 @@
+### 0
+Marchés
+### 1
+Cours des cryptos en euros
+### 2
+Les 50 plus grandes cryptomonnaies, mises à jour en direct. Ajoutez une étoile pour suivre une crypto dans votre liste de suivi. Vos choix restent dans votre navigateur.
+### 3
+[1]Capitalisation totale[/1][2]—[/2][3]toutes les cryptomonnaies réunies[/3]
+### 4
+[1]Part du bitcoin[/1][2]—[/2][3]de la capitalisation totale[/3]
+### 5
+[1]Sentiment du marché[/1][2]—[/2]
+### 6
+[1]Indice Fear &amp; Greed (0 = peur extrême, 100 = avidité extrême)[/1]
+### 7
+Chargement des cours…
+### 8
+Par exemple bitcoin ou SOL
+### 9
+[1]Chercher une crypto[/1][2/]
+### 10
+[1]Trier par[/1]
+### 11
+Capitalisation
+### 12
+Plus forte hausse 24 h
+### 13
+Plus forte baisse 24 h
+### 14
+Plus forte hausse 7 jours
+### 15
+Cours
+### 16
+Nom
+### 17
+Afficher
+### 18
+[1]Toutes les cryptos[/1][2]Liste de suivi[/2]
+### 19
+[1]Suivre[/1]
+### 20
+Crypto
+### 21
+Cours
+### 22
+24 heures
+### 23
+7 jours
+### 24
+Capitalisation
+### 25
+7 derniers jours
+### 26
+Chargement des cours…
+### 27
+Les cours sont indicatifs et peuvent varier selon la plateforme. Une étoile n'est pas une recommandation : la liste de suivi n'est qu'un aide-mémoire.
+### 28
+Convertir : crypto et euro
+### 29
+[1]Montant[/1][2/]
+### 30
+[1]Sens[/1]
+### 31
+Euro vers crypto
+### 32
+Crypto vers euro
+### 33
+[1]Crypto[/1]
+### 34
+[1]Résultat[/1]
+### 35
+Les plateformes facturent généralement des frais et un spread, vous recevrez donc un peu moins que ce montant.
+### 36
+Comment lire ces chiffres
+### 37
+Capitalisation
+### 38
+Le cours d'une unité multiplié par le nombre d'unités en circulation. Elle indique la taille d'un projet, pas s'il s'agit d'un bon placement. Un prix bas par unité ne rend pas une crypto « bon marché » : une crypto à un centime avec des centaines de milliards d'unités peut valoir plus que le bitcoin.
+### 39
+Part du bitcoin (dominance)
+### 40
+La part du marché crypto total que représente le bitcoin. Quand elle monte, les investisseurs se réfugient souvent dans la plus grande crypto. Quand elle baisse, davantage d'argent va vers les autres cryptos (altcoins), mais ce n'est pas une garantie de gains.
+### 41
+Sentiment : peur et avidité
+### 42
+L'indice Fear &amp; Greed combine notamment les variations de prix, la volatilité et les réseaux sociaux en un chiffre de 0 à 100. Il décrit l'ambiance ; il ne prédit rien. La peur extrême peut durer des semaines, comme en décembre 2026.
+### 43
+24 heures et 7 jours
+### 44
+La variation du cours sur cette période. En crypto, des écarts de 5 à 10 % en une journée ne sont pas rares : ne regardez donc pas seulement le court terme.

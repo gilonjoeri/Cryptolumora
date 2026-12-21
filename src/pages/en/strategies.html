@@ -1,0 +1,103 @@
+<section class="shead">
+<div class="wrap">
+<div class="kicker">Strategies</div>
+<h1>Make a plan, so emotions don't decide</h1>
+<p class="lead">Nobody can predict tomorrow's price. A strategy does help you avoid selling in panic or buying too much out of greed. Below are the best-known approaches, with their pros and cons.</p>
+<div class="note warn" style="max-width:80ch"><strong>No buy or sell advice.</strong> CryptoLumora never tells you which coin to buy or when to sell. Personal advice on crypto is a licensed service in the EU, and honestly, nobody knows where the price is going. We explain how strategies work, so you can decide better yourself.</div>
+</div>
+</section>
+
+<div class="wrap"><nav class="toc scroll sticky" aria-label="Chapters">
+<a href="#overview">Strategies</a><a href="#dca">DCA calculator</a><a href="#signals">Understanding signals</a><a href="#checklist">Buy and sell checklist</a>
+</nav></div>
+
+<section class="band" style="padding-top:20px" id="overview">
+<div class="wrap">
+<h2>The best-known strategies</h2>
+<p class="muted">The red bars show how much risk and time an approach usually takes.</p>
+<div class="strats">
+<div class="strat"><h3>Spreading over time (DCA)</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+<p>You buy for a fixed amount at fixed moments, for example €50 every month. When the price is low you get more coins, when it is high fewer. That way you don't have to guess the 'right moment'.</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Calm and simple</li><li>Less regret about bad timing</li></ul></div><div><b class="down">Cons</b><ul><li>Does not protect against a lasting decline</li><li>Fixed costs per purchase</li></ul></div></div></div>
+<div class="strat"><h3>Buy and hold</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+<p>You buy and leave it for years, whatever the price does. In crypto this is called 'HODL'. You must be able to sit through drops of 60 to 80% without selling.</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Little work and low costs</li><li>No emotional decisions</li></ul></div><div><b class="down">Cons</b><ul><li>Long periods of losses</li><li>Only works if the coin survives</li></ul></div></div></div>
+<div class="strat"><h3>Core and satellite</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+<p>A large part (the core) sits in the largest and oldest coins. A small part (the satellites) in smaller projects. That way the failure of a small project stays limited.</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Clear limits per risk</li><li>Room to learn</li></ul></div><div><b class="down">Cons</b><ul><li>In a crash, core and satellites fall together</li></ul></div></div></div>
+<div class="strat"><h3>Rebalancing</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+<p>You choose an allocation in advance, for example between crypto and savings. If it drifts too far, you set it straight again. That way you automatically take profit when crypto rises sharply, and your risk stays under control.</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Keeps your risk at the level you chose</li></ul></div><div><b class="down">Cons</b><ul><li>Every sale can be taxable</li><li>Takes discipline</li></ul></div></div></div>
+<div class="strat"><h3>Taking profit with a plan</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+<p>You decide in advance at which prices you sell a part each time, and at which loss you stop. A stop-loss helps, but in sudden crashes it sometimes sells at a much lower price.</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Decisions are fixed before emotion strikes</li></ul></div><div><b class="down">Cons</b><ul><li>You may sell too early</li><li>Selling is a taxable moment</li></ul></div></div></div>
+<div class="strat"><h3>Active trading and day trading</h3><div class="lvl">Risk <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+<p>Buying and selling in quick succession to profit from small moves. Most private traders lose money through fees, spreads and emotions. {{trade}}</p>
+<div class="pc"><div><b class="up">Pros</b><ul><li>Can in theory make quick profits</li></ul></div><div><b class="down">Cons</b><ul><li>High costs and stress</li><li>With leverage you can lose everything</li></ul></div></div></div>
+</div>
+<p class="small muted">Staking, where you lock up coins in exchange for a reward, is not a strategy in itself. The return can disappear, leaving can take a waiting period and the platform can stop, as MetaMask announced for January 2027.</p>
+</div>
+</section>
+
+<div class="wrap"><div class="ad" data-slot="content"></div></div>
+
+<section class="band alt" id="dca">
+<div class="wrap">
+<div class="dca">
+<div class="kicker">Calculator</div>
+<h2>DCA calculator: invest monthly or all at once?</h2>
+<p class="muted" style="max-width:70ch">Pick an imaginary price path and see what happens with a fixed monthly amount, compared with investing everything at once. The prices are made-up scenarios to show the principle, not a forecast.</p>
+<div class="fields">
+<div><label for="d-bedrag">Amount per month (€)</label><input id="d-bedrag" type="number" inputmode="decimal" min="1" step="any" value="100"></div>
+<div><label for="d-maanden">Number of months</label><input id="d-maanden" type="number" inputmode="numeric" min="2" max="120" step="1" value="24"></div>
+<div><label for="d-scenario">Price path</label><select id="d-scenario"><option value="dip">First down, then recovery</option><option value="up">Steady rise</option><option value="side">Sideways with swings</option><option value="crash">Decline without recovery</option><option value="bubble">Fast rise, then crash</option></select></div>
+<div><label for="d-kost">Fee per purchase (%)</label><input id="d-kost" type="number" inputmode="decimal" min="0" max="5" step="0.1" value="1"></div>
+</div>
+<div class="dca-out">
+<div><small>Total invested</small><b id="d-in">—</b></div>
+<div><small>Value with DCA</small><b id="d-dca">—</b></div>
+<div><small>Value if all at once</small><b id="d-lump">—</b></div>
+<div><small>Average purchase price (DCA)</small><b id="d-avg">—</b></div>
+</div>
+<svg id="dca-chart" role="img" aria-label="Chart of the price path, the value with DCA and the amount invested"></svg>
+<div class="legend"><span style="color:var(--muted)">Price (right, starting price = 100)</span><span style="color:var(--brand2)">Value with DCA</span><span style="color:var(--up)">Amount invested</span></div>
+<p id="d-uitleg" style="margin:14px 0 0"></p>
+</div>
+</div>
+</section>
+
+<section class="band" id="signals">
+<div class="wrap prose">
+<h2>Understanding signals (and their limits)</h2>
+<p>On social media you read 'buy signals' every day. It helps to know what they mean, but no signal is a guarantee. They often make a nice story afterwards, and doubt beforehand.</p>
+<h3>Moving average</h3>
+<p>The average price over the last 50 or 200 days, or 200 weeks. A price far below the average points to a deep decline. In December 2026 analysts put bitcoin about 34% below its 200-week average, which is historically rare. It does not say whether it will fall further.</p>
+<h3>RSI (relative strength index)</h3>
+<p>A number from 0 to 100 that measures how fast the price has moved recently. Below 30 is called 'oversold', above 70 'overbought'. In strong trends the RSI sometimes stays in those zones for weeks.</p>
+<h3>Fear and greed</h3>
+<p>The Fear &amp; Greed index measures the mood. Some investors see extreme fear as an opportunity, but extreme fear can last a long time: in early December 2026 the index stood at 3 out of 100, and it stayed that low for weeks.</p>
+<h3>The halving cycle</h3>
+<p>About every four years the reward for bitcoin miners halves. In the past, rises often followed, and later deep falls. With so few cycles this is no law, and large investors such as ETFs change the market.</p>
+<h3>Money flowing into ETFs</h3>
+<p>Funds that hold bitcoin publish daily how much money flows in or out. Large outflows often weigh on the price, as in December 2026. That too can turn quickly.</p>
+</div>
+</section>
+
+<section class="band alt" id="checklist">
+<div class="wrap" style="max-width:900px">
+<h2>Your checklist before you buy or sell</h2>
+<p class="muted">Tick honestly. If you can't tick everything, wait a little longer. This list stores nothing: it disappears when you close the page.</p>
+<div class="prog" aria-hidden="true"><i id="ck-bar"></i></div>
+<p class="small" id="ck-tekst" style="font-weight:700">0 of 8 ticked</p>
+<ul class="check" id="ck">
+<li><label><input type="checkbox" id="ck1">This is money I don't need for fixed costs, emergencies or debts.</label></li>
+<li><label><input type="checkbox" id="ck2">If the amount is worth 70% less tomorrow, I can handle that financially and emotionally.</label></li>
+<li><label><input type="checkbox" id="ck3">I understand what this coin or project does, in my own words.</label></li>
+<li><label><input type="checkbox" id="ck4">Nobody is pressuring me: no 'now or never', no influencer, no stranger who contacted me.</label></li>
+<li><label><input type="checkbox" id="ck5">The platform has a MiCA licence and is not on the warning list of {{reg}}.</label></li>
+<li><label><input type="checkbox" id="ck6">After this purchase, most of my money is not in a single coin.</label></li>
+<li><label><input type="checkbox" id="ck7">I know in advance when I will sell (part of it), even at a loss.</label></li>
+<li><label><input type="checkbox" id="ck8">I know the tax rules and record this transaction for my tax return.</label></li>
+</ul>
+</div>
+</section>
