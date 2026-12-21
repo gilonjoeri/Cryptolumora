@@ -1,0 +1,71 @@
+CRYPTOLUMORA - WEBSITE IN ZES TALEN
+===================================
+
+Wat zit er in dit pakket?
+- docs/        De volledige website (91 pagina's). Dit is wat bezoekers zien.
+               Engels in de hoofdmap, Nederlands in nl/, Frans in fr/, Spaans in es/,
+               Duits in de/ en Italiaans in it/.
+- docs/assets/ Opmaak, logo's, rekentools en het nieuws (news-xx.js) en archief (archive-xx.js).
+- src/, tools/, build.py   De bronbestanden om de pagina's opnieuw te bouwen (niet nodig om de site te tonen).
+
+Dezelfde bestanden staan ook in je GitHub-repository gilonjoeri/Cryptolumora.
+
+
+STAP 1 - Het domein cryptolumora.com registreren
+1. Ga naar de website van Telenet (of een andere domeinregistrar).
+2. Registreer cryptolumora.com.
+3. Bewaar je login: je hebt die nodig in stap 3.
+
+
+STAP 2 - De site online zetten met GitHub Pages
+Let op: je repository is nu PRIVÉ. Met een gratis GitHub-account werkt GitHub Pages alleen
+voor openbare repositories. Kies dus een van deze twee:
+  a) de repository openbaar maken (Settings > General > helemaal onderaan "Change visibility"),
+     of
+  b) een betaald GitHub-abonnement (GitHub Pro) nemen, dan mag de repository privé blijven.
+
+Daarna:
+1. Open github.com/gilonjoeri/Cryptolumora.
+2. Klik op "Settings" en dan links op "Pages".
+3. Bij "Source" kies je "Deploy from a branch".
+4. Kies branch "main" en map "/docs". Klik "Save".
+5. Bij "Custom domain" vul je in: www.cryptolumora.com  en klik "Save".
+6. Zodra het domein werkt (stap 3), zet je "Enforce HTTPS" aan.
+
+
+STAP 3 - De DNS-instellingen bij je domein
+Log in bij Telenet (of je registrar), open de DNS-instellingen van cryptolumora.com en voeg toe:
+  Type A     naam @    waarde 185.199.108.153
+  Type A     naam @    waarde 185.199.109.153
+  Type A     naam @    waarde 185.199.110.153
+  Type A     naam @    waarde 185.199.111.153
+  Type CNAME naam www  waarde gilonjoeri.github.io
+Het kan tot 24 uur duren voor dit overal werkt.
+
+
+STAP 4 - Google AdSense
+1. Ga naar adsense.google.com > Sites > "Nieuwe site" en voeg cryptolumora.com toe.
+2. De code en het bestand ads.txt staan al op de site (publisher-ID pub-3975623197483325).
+3. Ga in AdSense naar "Privacy en berichten" en maak een toestemmingsbericht (GDPR) aan voor
+   Europa. Kies de talen Nederlands, Engels, Frans, Spaans, Duits en Italiaans.
+4. Wacht op de goedkeuring van Google (meestal enkele dagen tot een paar weken).
+
+
+STAP 5 - E-mailadres en colofon
+- Zorg dat info@cryptolumora.com werkt (bijvoorbeeld als doorstuuradres bij je registrar).
+- De colofon (pagina "Over ons") vermeldt nu alleen "CryptoLumora - Belgie - info@cryptolumora.com".
+  Wil of moet je er je naam, adres of KBO-nummer bij? Laat het me weten, dan pas ik het aan in
+  alle zes talen.
+
+
+WEKELIJKS NIEUWS
+Elke maandag om 06:35 maakt een geplande taak het nieuwe weekoverzicht in zes talen,
+zet het in je GitHub-repository en werkt de voorbeeldversie op claude.ai bij.
+Je krijgt telkens een bericht in het Nederlands.
+
+
+GOED OM TE WETEN
+- Het land van de bezoeker wordt bepaald met de tijdzone en de taal van de browser, niet met
+  het IP-adres. De bezoeker kan taal en land altijd zelf kiezen bovenaan de pagina.
+- De site geeft geen koop- of verkoopadvies. Daarvoor is in de EU een vergunning nodig.
+- Het nieuwsarchief van 2026 is achteraf samengesteld en dat staat er ook eerlijk bij.
