@@ -2,50 +2,92 @@
    Our own summary plus sources. No buy or sell advice.
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
-  datum: "Monday 21 December 2026",
-  titel: "Bitcoin slips further, Bitget wins an EU licence and the FSMA warns over WhatsApp scams",
-  kort: "Bitcoin and ether each fell about 4% on Monday and sentiment sits in extreme fear. In Europe, Bitget received a MiCA licence while Binance customers in several countries face account closures on 31 December. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
+  datum: "Tuesday 22 December 2026",
+  titel: "Bitcoin and ether slip again, Casa warns of phishing and France drops a stablecoin tax",
+  kort: "Bitcoin fell 2.4% and ether 4.5% by early Tuesday, with sentiment still in extreme fear. Bitcoin firm Casa warned customers about targeted phishing after a data breach, while France left a proposed stablecoin tax out of its 2027 budget. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
   cijfers: [
-    { label: "Bitcoin", waarde: "≈ $44,784", sub: "21 Dec evening · -4.1% today" },
-    { label: "Ether", waarde: "≈ $1,479", sub: "21 Dec evening · -4.1% today" },
-    { label: "Total crypto market", waarde: "≈ $1.70 trillion", sub: "-3.3% today" },
-    { label: "Sentiment", waarde: "14 · extreme fear", sub: "Fear & Greed index, 21 Dec" }
+    {
+      label: "Bitcoin",
+      waarde: "≈ $44,740",
+      sub: "22 Dec 08:04 CET · -2.4% in 24h"
+    },
+    {
+      label: "Ether",
+      waarde: "≈ $1,450",
+      sub: "22 Dec 08:04 CET · -4.5% in 24h"
+    },
+    {
+      label: "Total crypto market",
+      waarde: "≈ $1.69 trillion",
+      sub: "-2.4% in 24h"
+    },
+    {
+      label: "Sentiment",
+      waarde: "12 · extreme fear",
+      sub: "Fear & Greed index, 22 Dec"
+    }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin and ether each drop about 4%",
-      tekst: "Bitcoin traded around $44,784 on Monday evening, down 4.1% on the day. Ether fell by the same percentage, to about $1,479. The total value of the crypto market shrank 3.3% to roughly $1.70 trillion, and the Fear & Greed index stood at 14, deep in extreme fear.",
-      waarom: "Daily falls of 4% or more remain normal in crypto, and they can continue. Only invest money you can truly afford to lose.",
+      titel: "Bitcoin and ether fall again in extreme fear",
+      tekst: "Bitcoin traded around $44,740 early on Tuesday, down 2.4% in 24 hours. Ether fell 4.5% to about $1,450, and the total crypto market shrank 2.4% to roughly $1.69 trillion. The Fear & Greed index stood at 12, down from 14 the day before.",
+      waarom: "Falls like this remain normal in crypto and can continue. Only use money you can truly afford to lose.",
       bronnen: [
-        { naam: "The Mempool Times – 21 December 2026 brief", url: "https://themempooltimes.com/brief/2026-12-21/" }
+        {
+          naam: "The Mempool Times – 22 December 2026 brief",
+          url: "https://themempooltimes.com/brief/2026-12-22/"
+        }
       ]
     },
     {
-      cat: "Regelgeving",
-      titel: "Bitget gets a MiCA licence; Binance accounts in several EU countries close on 31 December",
-      tekst: "On 21 December Bitget received a MiCA licence from Austria's Financial Market Authority (FMA). Seven of the ten largest exchanges now hold a European licence. Binance still has none: customers in countries including France, Spain and Italy can only withdraw there, and their accounts are scheduled to close on 31 December.",
-      waarom: "Check whether your platform holds a MiCA licence. Without one, you do not have the protection of the European rules, and access can end at short notice.",
+      cat: "Bedrijven",
+      titel: "Strategy adds bitcoin as Bitmine reaches 5% of all ether",
+      tekst: "On 21 December Strategy reported buying 1,500 bitcoin for $68.3 million in the week to 20 December, taking its holdings to 855,000 bitcoin. The same day, Bitmine said it had added 6,548 ether, reaching 6,115,953 ether, about 5% of all ether in circulation.",
+      waarom: "A few companies now hold a large share of the two biggest coins. Their buying is no guarantee that prices will rise.",
       bronnen: [
-        { naam: "Finobird – Bitget MiCA licence, Binance closures", url: "https://finobird.com/news/article/19108489-8037-4643-8126-90bb16f0bb06/" }
+        {
+          naam: "CoinDesk – Strategy and Bitmine, 21 December 2026",
+          url: "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+        }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Bridge hack drains an estimated $4.97 million",
-      tekst: "The TAC Bridge was drained for an estimated $4.97 million after a single-voter consensus approved malicious messages, according to security firms cited in reports. The project had not yet publicly confirmed the incident when the reports appeared.",
-      waarom: "Bridges between blockchains remain a weak spot. Do not leave large amounts on services you do not need, and be extra careful with unfamiliar bridge sites.",
+      titel: "Casa warns of targeted phishing after customer data breach",
+      tekst: "On 21 December bitcoin firm Casa warned that an unauthorised party accessed its subscription system on 13 December. Email addresses, subscription tiers, account dates and some voluntarily given names were exposed. Casa says balances, private keys and transaction history were not exposed.",
+      waarom: "Expect convincing fake messages. Never share your recovery phrase, and open the app or website yourself instead of clicking links.",
       bronnen: [
-        { naam: "Crypto Watch Desk – hack news", url: "https://cryptowatchdesk.com/tag/crypto-hack" }
+        {
+          naam: "TradingView / Cointelegraph – Casa data breach",
+          url: "https://www.tradingview.com/news/bloomingbit:fd7f6cfac094b:0-bitcoin-self-custody-firm-casa-warns-of-targeted-phishing-after-customer-data-breach/"
+        }
       ]
     },
     {
-      cat: "Veiligheid", land: "BE",
-      titel: "FSMA warns over WhatsApp groups with fake trading apps",
-      tekst: "On 17 December Belgium's FSMA warned about WhatsApp groups sharing so-called exclusive investment tips and promoting fake crypto trading apps such as DPRM and HFI PRO. The operators misuse the identity of well-known financial institutions; the apps and the investments shown in them are fake, and downloads can install malware.",
-      waarom: "If you are invited to such a group, leave it and download nothing. Anyone promising quick profits via WhatsApp is almost certainly a scammer.",
+      cat: "Regelgeving",
+      land: "FR",
+      titel: "France leaves stablecoin tax out of the 2027 budget",
+      tekst: "France's final 2027 budget does not include the proposed tax on converting crypto into stablecoins, so the current tax deferral for such swaps stays in place. A duty to declare self-custody wallets and an extended exit tax were also left out. A separate bill filed on 8 December could still revive a stablecoin tax and a declaration duty above €50,000.",
+      waarom: "For French taxpayers there is no new stablecoin tax from this budget, but the debate is not over. Keep records of your swaps.",
       bronnen: [
-        { naam: "FSMA warning, summarised by Scammers.com", url: "https://scammers.com/scams/belgian-fsma-warns-of-fake-trading-apps-dprm-and-hfi-pro-pus-712575" }
+        {
+          naam: "Boursorama – stablecoin tax dropped from 2027 budget",
+          url: "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "NL",
+      titel: "Dutch box 3 laws published; wallet crypto taxed yearly from 2029",
+      tekst: "The Dutch Actual Return in Box 3 Act, its amending bill and the 2027 Tax Plan were published in the Staatsblad on 21 December, after the Senate passed them on 15 December. From 2029, crypto in your own wallet will temporarily stay taxed each year on its change in value, even if you sell nothing, while units in a crypto fund will be taxed on sale. A royal decree will set the start date.",
+      waarom: "For Dutch holders, how you hold crypto will matter for tax from 2029. The change is still years away, so keep good records meanwhile.",
+      bronnen: [
+        {
+          naam: "CryptoCodes – Dutch box 3 crypto tax update, 21 December 2026",
+          url: "https://www.cryptocodes.eu/news/crypto-box-3-2029-dutch-crypto-tax-wallet-tax-netherlands-2-december-2026"
+        }
       ]
     }
   ]

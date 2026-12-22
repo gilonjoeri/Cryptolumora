@@ -1,50 +1,92 @@
 /* CryptoLumora — dagupdate (Nederlands). Eén dagobject, wordt dagelijks vervangen.
    Eigen samenvatting + bronnen. Geen koop- of verkoopadvies. */
 window.CB_DAG = {
-  datum: "maandag 21 december 2026",
-  titel: "Bitcoin zakt verder weg, Bitget krijgt een Europese vergunning en de FSMA waarschuwt voor WhatsApp-oplichting",
-  kort: "Bitcoin en ether daalden maandag elk zo'n 4% en het sentiment zit in extreme angst. In Europa kreeg Bitget een MiCA-vergunning, terwijl Binance-klanten in meerdere landen hun account op 31 december zien sluiten. Crypto blijft risicovol: koersen kunnen sterk dalen en je kunt je inleg verliezen. Dit is informatie, geen beleggingsadvies.",
+  datum: "dinsdag 22 december 2026",
+  titel: "Bitcoin en ether zakken opnieuw, Casa waarschuwt voor phishing en Frankrijk schrapt stablecoinbelasting",
+  kort: "Bitcoin daalde dinsdagochtend 2,4% en ether 4,5%, terwijl het sentiment in extreme angst blijft. Bitcoinbedrijf Casa waarschuwde klanten voor gerichte phishing na een datalek, en Frankrijk liet een voorgestelde stablecoinbelasting uit de begroting voor 2027. Crypto blijft risicovol: koersen kunnen sterk dalen en je kunt je inleg verliezen. Dit is informatie, geen beleggingsadvies.",
   cijfers: [
-    { label: "Bitcoin", waarde: "≈ $44.784", sub: "21 dec. avond · -4,1% vandaag" },
-    { label: "Ether", waarde: "≈ $1.479", sub: "21 dec. avond · -4,1% vandaag" },
-    { label: "Totale cryptomarkt", waarde: "≈ $1,70 biljoen", sub: "-3,3% vandaag" },
-    { label: "Sentiment", waarde: "14 · extreme angst", sub: "Fear & Greed-index, 21 dec." }
+    {
+      label: "Bitcoin",
+      waarde: "≈ $44.740",
+      sub: "22 dec. 08:04 · -2,4% in 24 uur"
+    },
+    {
+      label: "Ether",
+      waarde: "≈ $1.450",
+      sub: "22 dec. 08:04 · -4,5% in 24 uur"
+    },
+    {
+      label: "Totale cryptomarkt",
+      waarde: "≈ $1,69 biljoen",
+      sub: "-2,4% in 24 uur"
+    },
+    {
+      label: "Sentiment",
+      waarde: "12 · extreme angst",
+      sub: "Fear & Greed-index, 22 dec."
+    }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin en ether dalen elk zo'n 4%",
-      tekst: "Bitcoin noteerde maandagavond rond $44.784, een daling van 4,1% op de dag. Ether zakte evenveel, naar ongeveer $1.479. De totale waarde van de cryptomarkt kromp met 3,3% tot zo'n $1,70 biljoen en de Fear & Greed-index stond op 14, diep in extreme angst.",
-      waarom: "Dagdalingen van 4% of meer blijven normaal in crypto, en ze kunnen doorgaan. Beleg alleen geld dat je echt kunt missen.",
+      titel: "Bitcoin en ether dalen opnieuw in extreme angst",
+      tekst: "Bitcoin noteerde dinsdagochtend rond $44.740, 2,4% lager in 24 uur. Ether daalde 4,5% tot ongeveer $1.450 en de totale cryptomarkt kromp 2,4% tot ruwweg $1,69 biljoen. De Fear & Greed-index stond op 12, tegen 14 een dag eerder.",
+      waarom: "Dalingen als deze blijven normaal in crypto en kunnen doorgaan. Gebruik alleen geld dat je echt kunt missen.",
       bronnen: [
-        { naam: "The Mempool Times – overzicht 21 december 2026", url: "https://themempooltimes.com/brief/2026-12-21/" }
+        {
+          naam: "The Mempool Times – overzicht 22 december 2026",
+          url: "https://themempooltimes.com/brief/2026-12-22/"
+        }
       ]
     },
     {
-      cat: "Regelgeving",
-      titel: "Bitget krijgt MiCA-vergunning; Binance-accounts in meerdere EU-landen sluiten op 31 december",
-      tekst: "Bitget kreeg op 21 december een MiCA-vergunning van de Oostenrijkse toezichthouder FMA. Daarmee hebben zeven van de tien grootste cryptobeurzen een Europese vergunning. Binance heeft er nog geen: klanten in onder meer Frankrijk, Spanje en Italië kunnen daar alleen nog opnemen en hun accounts sluiten op 31 december.",
-      waarom: "Controleer of jouw platform een MiCA-vergunning heeft. Zonder vergunning heb je niet de bescherming van de Europese regels en kan de toegang plots eindigen.",
+      cat: "Bedrijven",
+      titel: "Strategy koopt bitcoin bij, Bitmine haalt 5% van alle ether",
+      tekst: "Strategy meldde op 21 december dat het in de week tot 20 december 1.500 bitcoin kocht voor $68,3 miljoen, waarmee het totaal op 855.000 bitcoin komt. Diezelfde dag zei Bitmine 6.548 ether te hebben toegevoegd, tot 6.115.953 ether, ongeveer 5% van alle ether in omloop.",
+      waarom: "Enkele bedrijven bezitten nu een groot deel van de twee grootste munten. Hun aankopen zijn geen garantie dat koersen stijgen.",
       bronnen: [
-        { naam: "Finobird – MiCA-vergunning Bitget, sluitingen Binance", url: "https://finobird.com/news/article/19108489-8037-4643-8126-90bb16f0bb06/" }
+        {
+          naam: "CoinDesk – Strategy en Bitmine, 21 december 2026",
+          url: "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+        }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Brug-hack kost naar schatting $4,97 miljoen",
-      tekst: "De TAC Bridge werd leeggehaald voor naar schatting $4,97 miljoen, nadat één enkele goedkeuring volstond om valse transacties door te laten, melden beveiligingsbedrijven. Het project had het incident nog niet zelf bevestigd toen de berichten verschenen.",
-      waarom: "Bruggen tussen blockchains blijven een zwakke plek. Laat geen grote bedragen staan op diensten die je niet nodig hebt en wees extra voorzichtig met onbekende brug-websites.",
+      titel: "Casa waarschuwt voor gerichte phishing na datalek",
+      tekst: "Bitcoinbedrijf Casa waarschuwde op 21 december dat een onbevoegde op 13 december in zijn abonnementensysteem kwam. E-mailadressen, abonnementsvormen, accountdata en sommige vrijwillig opgegeven namen lagen open. Volgens Casa zijn saldo's, privésleutels en transactiegeschiedenis niet blootgesteld.",
+      waarom: "Verwacht overtuigende nepmails. Deel nooit je herstelzin en open de app of website zelf in plaats van op links te klikken.",
       bronnen: [
-        { naam: "Crypto Watch Desk – hacknieuws", url: "https://cryptowatchdesk.com/tag/crypto-hack" }
+        {
+          naam: "TradingView / Cointelegraph – datalek bij Casa",
+          url: "https://www.tradingview.com/news/bloomingbit:fd7f6cfac094b:0-bitcoin-self-custody-firm-casa-warns-of-targeted-phishing-after-customer-data-breach/"
+        }
       ]
     },
     {
-      cat: "Veiligheid", land: "BE",
-      titel: "FSMA waarschuwt voor WhatsApp-groepen met valse trading-apps",
-      tekst: "De FSMA waarschuwde op 17 december voor WhatsApp-groepen met zogenaamde exclusieve beleggingstips die valse crypto-apps zoals DPRM en HFI PRO promoten. De oplichters misbruiken de identiteit van bekende financiële instellingen; de apps en de beleggingen erin zijn nep en downloads kunnen malware installeren.",
-      waarom: "Krijg je zo'n uitnodiging, verlaat de groep en download niets. Wie je via WhatsApp snelle winst belooft, is bijna zeker een oplichter.",
+      cat: "Regelgeving",
+      land: "FR",
+      titel: "Frankrijk laat stablecoinbelasting uit begroting 2027",
+      tekst: "De definitieve Franse begroting voor 2027 bevat de voorgestelde belasting op het omwisselen van crypto naar stablecoins niet, dus het huidige belastinguitstel voor zulke swaps blijft. Ook een meldplicht voor eigen wallets en een uitgebreide vertrekbelasting bleven eruit. Een apart wetsvoorstel van 8 december kan een stablecoinbelasting en meldplicht boven €50.000 alsnog terugbrengen.",
+      waarom: "Voor Franse belastingplichtigen komt er uit deze begroting geen nieuwe stablecoinbelasting, maar het debat is niet voorbij. Bewaar gegevens van je swaps.",
       bronnen: [
-        { naam: "FSMA-waarschuwing, samengevat door Scammers.com", url: "https://scammers.com/scams/belgian-fsma-warns-of-fake-trading-apps-dprm-and-hfi-pro-pus-712575" }
+        {
+          naam: "Boursorama – stablecoinbelasting uit begroting 2027",
+          url: "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "NL",
+      titel: "Box 3-wetten gepubliceerd; walletcrypto vanaf 2029 jaarlijks belast",
+      tekst: "De Wet werkelijk rendement box 3, de novelle en het Belastingplan 2027 verschenen op 21 december in het Staatsblad, nadat de Eerste Kamer ze op 15 december aannam. Vanaf 2029 blijft crypto in je eigen wallet tijdelijk elk jaar belast op de waardeverandering, ook als je niets verkoopt, terwijl deelname in een cryptofonds bij verkoop wordt belast. Een koninklijk besluit bepaalt de startdatum.",
+      waarom: "Voor Nederlandse bezitters gaat vanaf 2029 meetellen hoe je crypto aanhoudt. De wijziging is nog jaren weg, dus bewaar intussen goede gegevens.",
+      bronnen: [
+        {
+          naam: "CryptoCodes – update box 3-cryptobelasting, 21 december 2026",
+          url: "https://www.cryptocodes.eu/news/crypto-box-3-2029-dutch-crypto-tax-wallet-tax-netherlands-2-december-2026"
+        }
       ]
     }
   ]

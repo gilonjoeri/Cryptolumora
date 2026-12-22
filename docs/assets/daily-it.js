@@ -2,50 +2,92 @@
    Riassunto con parole nostre più fonti. Nessun consiglio di acquisto o vendita.
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
- "datum": "lunedì 21 dicembre 2026",
- "titel": "Il bitcoin scende ancora, Bitget ottiene la licenza UE e la FSMA avverte sulle truffe WhatsApp",
- "kort": "Bitcoin ed ether sono scesi lunedì di circa il 4% ciascuno e il sentiment è in paura estrema. In Europa Bitget ha ricevuto la licenza MiCA, mentre i conti Binance in diversi paesi chiuderanno il 31 dicembre. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
+ "datum": "martedì 22 dicembre 2026",
+ "titel": "Bitcoin ed ether scendono ancora, Casa avverte sul phishing e la Francia elimina una tassa sulle stablecoin",
+ "kort": "Il bitcoin è sceso del 2,4% e l'ether del 4,5% martedì mattina, con il sentiment ancora in paura estrema. La società bitcoin Casa ha avvertito i clienti di un phishing mirato dopo una fuga di dati, mentre la Francia ha lasciato fuori dal bilancio 2027 una tassa proposta sulle stablecoin. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
  "cijfers": [
-  { "label": "Bitcoin", "waarde": "≈ 44.784 $", "sub": "21 dic. sera · -4,1% oggi" },
-  { "label": "Ether", "waarde": "≈ 1.479 $", "sub": "21 dic. sera · -4,1% oggi" },
-  { "label": "Mercato cripto totale", "waarde": "≈ 1,70 bilioni $", "sub": "-3,3% oggi" },
-  { "label": "Sentiment", "waarde": "14 · paura estrema", "sub": "Indice Fear & Greed, 21 dic." }
+  {
+   "label": "Bitcoin",
+   "waarde": "≈ 44.740 $",
+   "sub": "22 dic. 08:04 · -2,4% in 24 ore"
+  },
+  {
+   "label": "Ether",
+   "waarde": "≈ 1.450 $",
+   "sub": "22 dic. 08:04 · -4,5% in 24 ore"
+  },
+  {
+   "label": "Mercato cripto totale",
+   "waarde": "≈ 1,69 bilioni $",
+   "sub": "-2,4% in 24 ore"
+  },
+  {
+   "label": "Sentiment",
+   "waarde": "12 · paura estrema",
+   "sub": "Indice Fear & Greed, 22 dic."
+  }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin ed ether perdono circa il 4% ciascuno",
-   "tekst": "Lunedì sera il bitcoin valeva circa 44.784 $, in calo del 4,1% nella giornata. L'ether è sceso della stessa percentuale, a circa 1.479 $. Il valore totale del mercato cripto si è ridotto del 3,3%, a circa 1,70 bilioni di dollari, e l'indice Fear & Greed era a 14, in piena paura estrema.",
-   "waarom": "Cali giornalieri del 4% o più restano normali nelle cripto e possono continuare. Investi solo denaro che puoi davvero permetterti di perdere.",
+   "titel": "Bitcoin ed ether cadono ancora in paura estrema",
+   "tekst": "Il bitcoin era intorno a 44.740 $ martedì mattina, in calo del 2,4% in 24 ore. L'ether è sceso del 4,5%, a circa 1.450 $, e il mercato cripto totale si è ridotto del 2,4%, a circa 1,69 bilioni $. L'indice Fear & Greed era a 12, contro 14 il giorno prima.",
+   "waarom": "Cali così restano normali nelle cripto e possono continuare. Usa solo soldi che puoi davvero permetterti di perdere.",
    "bronnen": [
-    { "naam": "The Mempool Times – riepilogo del 21 dicembre 2026", "url": "https://themempooltimes.com/brief/2026-12-21/" }
+    {
+     "naam": "The Mempool Times – sintesi del 22 dicembre 2026",
+     "url": "https://themempooltimes.com/brief/2026-12-22/"
+    }
    ]
   },
   {
-   "cat": "Regelgeving",
-   "titel": "Bitget ottiene la licenza MiCA; i conti Binance in diversi paesi UE chiudono il 31 dicembre",
-   "tekst": "Il 21 dicembre Bitget ha ricevuto la licenza MiCA dall'autorità austriaca FMA. Sette delle dieci maggiori piattaforme hanno ora una licenza europea. Binance non ce l'ha ancora: i clienti in Francia, Spagna e Italia, tra gli altri, possono solo prelevare e i loro conti chiuderanno il 31 dicembre.",
-   "waarom": "Controlla se la tua piattaforma ha la licenza MiCA. Senza, non hai la protezione delle regole europee e l'accesso può finire all'improvviso.",
+   "cat": "Bedrijven",
+   "titel": "Strategy aggiunge bitcoin, Bitmine raggiunge il 5% di tutti gli ether",
+   "tekst": "Il 21 dicembre Strategy ha riferito di aver comprato 1.500 bitcoin per 68,3 milioni $ nella settimana fino al 20 dicembre, arrivando a 855.000 bitcoin. Lo stesso giorno Bitmine ha detto di aver aggiunto 6.548 ether, fino a 6.115.953 ether, circa il 5% di tutti gli ether in circolazione.",
+   "waarom": "Poche società detengono ormai una grande parte delle due monete principali. I loro acquisti non garantiscono che i prezzi salgano.",
    "bronnen": [
-    { "naam": "Finobird – licenza MiCA di Bitget, chiusure Binance", "url": "https://finobird.com/news/article/19108489-8037-4643-8126-90bb16f0bb06/" }
+    {
+     "naam": "CoinDesk – Strategy e Bitmine, 21 dicembre 2026",
+     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+    }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Un hack a un ponte costa circa 4,97 milioni di dollari",
-   "tekst": "Il ponte TAC Bridge è stato svuotato di circa 4,97 milioni di dollari dopo che una sola approvazione è bastata a far passare transazioni false, riferiscono società di sicurezza. Il progetto non aveva ancora confermato l'incidente quando sono usciti i rapporti.",
-   "waarom": "I ponti tra blockchain restano un punto debole. Non lasciare grandi somme su servizi che non ti servono e diffida dei siti ponte sconosciuti.",
+   "titel": "Casa avverte su un phishing mirato dopo una fuga di dati",
+   "tekst": "Il 21 dicembre la società bitcoin Casa ha avvertito che una persona non autorizzata è entrata il 13 dicembre nel suo sistema di abbonamenti. Sono stati esposti indirizzi e-mail, tipi di abbonamento, date dell'account e alcuni nomi dati volontariamente. Casa afferma che saldi, chiavi private e cronologia delle transazioni non sono stati esposti.",
+   "waarom": "Aspettati messaggi falsi convincenti. Non condividere mai la frase di recupero e apri tu l'app o il sito invece di cliccare sui link.",
    "bronnen": [
-    { "naam": "Crypto Watch Desk – notizie sugli hack", "url": "https://cryptowatchdesk.com/tag/crypto-hack" }
+    {
+     "naam": "TradingView / Cointelegraph – fuga di dati Casa",
+     "url": "https://www.tradingview.com/news/bloomingbit:fd7f6cfac094b:0-bitcoin-self-custody-firm-casa-warns-of-targeted-phishing-after-customer-data-breach/"
+    }
    ]
   },
   {
-   "cat": "Veiligheid", "land": "BE",
-   "titel": "La FSMA avverte sui gruppi WhatsApp con false app di trading",
-   "tekst": "Il 17 dicembre la FSMA belga ha avvertito sui gruppi WhatsApp con presunti consigli di investimento esclusivi che promuovono false app cripto come DPRM e HFI PRO. I truffatori abusano dell'identità di note istituzioni finanziarie; le app e gli investimenti mostrati sono falsi e i download possono installare malware.",
-   "waarom": "Se ti invitano in un gruppo del genere, esci e non scaricare nulla. Chi ti promette guadagni rapidi via WhatsApp è quasi certamente un truffatore.",
+   "cat": "Regelgeving",
+   "land": "FR",
+   "titel": "La Francia lascia fuori dal bilancio 2027 la tassa sulle stablecoin",
+   "tekst": "Il bilancio francese definitivo per il 2027 non include la tassa proposta sulla conversione di cripto in stablecoin, quindi resta il rinvio fiscale attuale per questi scambi. Sono rimasti fuori anche l'obbligo di dichiarare i portafogli in autocustodia e un'estensione della tassa di uscita. Un disegno di legge separato, presentato l'8 dicembre, potrebbe ancora rilanciare una tassa sulle stablecoin e una dichiarazione sopra i 50.000 €.",
+   "waarom": "Per i contribuenti francesi questo bilancio non porta una nuova tassa sulle stablecoin, ma il dibattito non è finito. Conserva i dati dei tuoi scambi.",
    "bronnen": [
-    { "naam": "Avviso FSMA, riassunto da Scammers.com", "url": "https://scammers.com/scams/belgian-fsma-warns-of-fake-trading-apps-dprm-and-hfi-pro-pus-712575" }
+    {
+     "naam": "Boursorama – tassa stablecoin fuori dal bilancio 2027",
+     "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c"
+    }
+   ]
+  },
+  {
+   "cat": "Regelgeving",
+   "land": "NL",
+   "titel": "Pubblicate le leggi olandesi box 3; cripto nel portafoglio tassata ogni anno dal 2029",
+   "tekst": "La legge olandese sul rendimento effettivo in box 3, la sua modifica e il piano fiscale 2027 sono stati pubblicati nello Staatsblad il 21 dicembre, dopo l'approvazione del Senato il 15 dicembre. Dal 2029 le cripto nel tuo portafoglio resteranno temporaneamente tassate ogni anno sulla variazione di valore, anche senza vendere, mentre le quote di un fondo cripto saranno tassate alla vendita. Un decreto reale fisserà la data di inizio.",
+   "waarom": "Per i detentori olandesi, dal 2029 conterà come detieni le cripto ai fini fiscali. Il cambiamento è ancora lontano: intanto conserva buoni registri.",
+   "bronnen": [
+    {
+     "naam": "CryptoCodes – aggiornamento tassa cripto box 3, 21 dicembre 2026",
+     "url": "https://www.cryptocodes.eu/news/crypto-box-3-2029-dutch-crypto-tax-wallet-tax-netherlands-2-december-2026"
+    }
    ]
   }
  ]
