@@ -188,6 +188,11 @@ PAGES = [
       nl=M("woordenlijst.html", "Crypto-woordenlijst van A tot Z | CryptoLumora", "Meer dan zestig cryptotermen helder uitgelegd, van airdrop tot zero-knowledge proof.", "Doorzoekbare woordenlijst met cryptotermen, gesorteerd van A tot Z met korte uitleg."),
       fr=M("glossaire.html", "Glossaire crypto de A à Z | CryptoLumora", "Plus de soixante termes crypto expliqués simplement, d'airdrop à preuve à divulgation nulle.", "Glossaire consultable de termes crypto, classés de A à Z avec de courtes explications."),
       es=M("glosario.html", "Glosario cripto de la A a la Z | CryptoLumora", "Más de sesenta términos cripto explicados con claridad, de airdrop a prueba de conocimiento cero.", "Glosario de términos cripto con buscador, ordenado de la A a la Z con explicaciones breves.")),
+    P("tips",
+      en=M("tips.html", "Crypto tips & tricks: eight safety checklists | CryptoLumora", "Practical crypto tips you can tick off: keep your recovery phrase safe, spot phishing, compare costs, send a test first, keep tax records and stay calm.", "Practical tips and checklists for crypto users: wallet safety, phishing, costs, test transactions, tax records, 2FA, what to do after fraud and staying calm. No buy advice."),
+      nl=M("tips-en-trucs.html", "Crypto tips en trucs: acht veiligheidschecklists | CryptoLumora", "Praktische cryptotips om af te vinken: herstelzin veilig bewaren, phishing herkennen, kosten vergelijken, eerst een test sturen, administratie voor de belasting en rustig blijven.", "Praktische tips en checklists voor cryptogebruikers: walletveiligheid, phishing, kosten, testtransacties, belastingadministratie, 2FA, wat te doen bij fraude en rustig blijven. Geen koopadvies."),
+      fr=M("conseils.html", "Conseils crypto : huit checklists de sécurité | CryptoLumora", "Des conseils pratiques à cocher : protéger sa phrase de récupération, repérer l'hameçonnage, comparer les frais, envoyer d'abord un test, tenir ses registres fiscaux et rester calme.", "Conseils pratiques et checklists pour les utilisateurs de crypto : sécurité du portefeuille, hameçonnage, frais, transaction test, registres fiscaux, 2FA, que faire en cas de fraude et garder son calme. Aucun conseil d'achat."),
+      es=M("consejos.html", "Consejos cripto: ocho listas de seguridad | CryptoLumora", "Consejos prácticos para marcar: guarda bien tu frase de recuperación, detecta el phishing, compara costes, envía primero una prueba, lleva registros para impuestos y mantén la calma.", "Consejos prácticos y listas de comprobación para usuarios de cripto: seguridad del monedero, phishing, costes, transacción de prueba, registros fiscales, 2FA, qué hacer ante un fraude y mantener la calma. Sin consejos de compra.")),
     P("about",
       en=M("about.html", "About CryptoLumora and contact", "Who we are, how the weekly round-up is made, how we earn money and how to reach us.", "About page of a European crypto information site with its working method, independence, advertising and contact details."),
       nl=M("over.html", "Over CryptoLumora en contact", "Wie we zijn, hoe het weekoverzicht tot stand komt, hoe we geld verdienen en hoe je ons bereikt.", "Over-ons-pagina van een Europese cryptoinformatiesite met werkwijze, onafhankelijkheid, advertenties en contact."),
@@ -253,6 +258,9 @@ EXTRA = {
  "glossary": dict(
    de=M("glossar.html", "Krypto-Glossar von A bis Z | CryptoLumora", "Über sechzig Krypto-Begriffe verständlich erklärt, von Airdrop bis Zero-Knowledge-Beweis.", "Durchsuchbares Glossar mit Krypto-Begriffen von A bis Z und kurzen Erklärungen."),
    it=M("glossario.html", "Glossario cripto dalla A alla Z | CryptoLumora", "Oltre sessanta termini cripto spiegati con chiarezza, da airdrop a prova a conoscenza zero.", "Glossario consultabile di termini cripto dalla A alla Z con brevi spiegazioni.")),
+ "tips": dict(
+   de=M("tipps.html", "Krypto-Tipps: acht Sicherheits-Checklisten | CryptoLumora", "Praktische Tipps zum Abhaken: Wiederherstellungsphrase sicher aufbewahren, Phishing erkennen, Kosten vergleichen, zuerst einen Test senden, Steuerunterlagen führen und ruhig bleiben.", "Praktische Tipps und Checklisten für Krypto-Nutzer: Wallet-Sicherheit, Phishing, Kosten, Testtransaktion, Steuerunterlagen, 2FA, was bei Betrug zu tun ist und ruhig bleiben. Keine Kaufempfehlung."),
+   it=M("consigli.html", "Consigli cripto: otto checklist di sicurezza | CryptoLumora", "Consigli pratici da spuntare: custodire la frase di recupero, riconoscere il phishing, confrontare i costi, inviare prima un test, tenere i registri per le tasse e restare calmi.", "Consigli pratici e checklist per chi usa le cripto: sicurezza del wallet, phishing, costi, transazione di prova, registri fiscali, 2FA, cosa fare in caso di frode e restare calmi. Nessun consiglio di acquisto.")),
  "about": dict(
    de=M("ueber-uns.html", "Über CryptoLumora und Kontakt", "Wer wir sind, wie der Wochenüberblick entsteht, wie wir Geld verdienen und wie Sie uns erreichen.", "Über-uns-Seite einer europäischen Krypto-Informationsseite mit Arbeitsweise, Unabhängigkeit, Werbung und Kontakt."),
    it=M("chi-siamo.html", "Chi siamo e contatti | CryptoLumora", "Chi siamo, come nasce il riepilogo settimanale, come guadagniamo e come contattarci.", "Pagina chi siamo di un sito europeo di informazione cripto: metodo, indipendenza, pubblicità e contatti.")),
@@ -292,22 +300,22 @@ NAV = {
 }
 FOOT = {
     "en": [[("news", "This week's news"), ("archive", "2026 archive"), ("prices", "Prices and watchlist"), ("portfolio", "Portfolio tracker"), ("glossary", "Glossary")],
-           [("learn", "Crypto for beginners"), ("GUIDE", "Rules and taxes %s"), ("strategies", "Strategies and DCA"), ("risks", "Risks and scams")],
+           [("learn", "Crypto for beginners"), ("GUIDE", "Rules and taxes %s"), ("strategies", "Strategies and DCA"), ("risks", "Risks and scams"), ("tips", "Tips & tricks")],
            [("about", "About and contact"), ("privacy", "Privacy and cookies"), ("disclaimer", "Disclaimer")]],
     "nl": [[("news", "Nieuws van de week"), ("archive", "Archief 2026"), ("prices", "Koersen en volglijst"), ("portfolio", "Portefeuille opvolgen"), ("glossary", "Woordenlijst")],
-           [("learn", "Crypto voor beginners"), ("GUIDE", "Regels en belastingen %s"), ("strategies", "Strategieën en DCA"), ("risks", "Gevaren en oplichting")],
+           [("learn", "Crypto voor beginners"), ("GUIDE", "Regels en belastingen %s"), ("strategies", "Strategieën en DCA"), ("risks", "Gevaren en oplichting"), ("tips", "Tips en trucs")],
            [("about", "Over ons en contact"), ("privacy", "Privacy en cookies"), ("disclaimer", "Disclaimer")]],
     "fr": [[("news", "L'actualité de la semaine"), ("archive", "Archives 2026"), ("prices", "Cours et liste de suivi"), ("portfolio", "Suivi de portefeuille"), ("glossary", "Glossaire")],
-           [("learn", "La crypto pour débutants"), ("GUIDE", "Règles et fiscalité %s"), ("strategies", "Stratégies et DCA"), ("risks", "Risques et arnaques")],
+           [("learn", "La crypto pour débutants"), ("GUIDE", "Règles et fiscalité %s"), ("strategies", "Stratégies et DCA"), ("risks", "Risques et arnaques"), ("tips", "Conseils pratiques")],
            [("about", "À propos et contact"), ("privacy", "Confidentialité et cookies"), ("disclaimer", "Avertissement")]],
     "es": [[("news", "Noticias de la semana"), ("archive", "Archivo 2026"), ("prices", "Precios y lista"), ("portfolio", "Seguimiento de cartera"), ("glossary", "Glosario")],
-           [("learn", "Cripto para principiantes"), ("GUIDE", "Normas e impuestos %s"), ("strategies", "Estrategias y DCA"), ("risks", "Riesgos y estafas")],
+           [("learn", "Cripto para principiantes"), ("GUIDE", "Normas e impuestos %s"), ("strategies", "Estrategias y DCA"), ("risks", "Riesgos y estafas"), ("tips", "Consejos prácticos")],
            [("about", "Sobre nosotros y contacto"), ("privacy", "Privacidad y cookies"), ("disclaimer", "Aviso legal")]],
     "de": [[("news", "News der Woche"), ("archive", "Archiv 2026"), ("prices", "Kurse und Merkliste"), ("portfolio", "Portfolio-Tracker"), ("glossary", "Glossar")],
-           [("learn", "Krypto für Einsteiger"), ("GUIDE", "Regeln und Steuern %s"), ("strategies", "Strategien und Sparplan"), ("risks", "Risiken und Betrug")],
+           [("learn", "Krypto für Einsteiger"), ("GUIDE", "Regeln und Steuern %s"), ("strategies", "Strategien und Sparplan"), ("risks", "Risiken und Betrug"), ("tips", "Tipps und Tricks")],
            [("about", "Über uns und Kontakt"), ("privacy", "Datenschutz und Cookies"), ("disclaimer", "Haftungsausschluss")]],
     "it": [[("news", "Notizie della settimana"), ("archive", "Archivio 2026"), ("prices", "Quotazioni e lista"), ("portfolio", "Monitora il portafoglio"), ("glossary", "Glossario")],
-           [("learn", "Cripto per principianti"), ("GUIDE", "Regole e tasse %s"), ("strategies", "Strategie e PAC"), ("risks", "Rischi e truffe")],
+           [("learn", "Cripto per principianti"), ("GUIDE", "Regole e tasse %s"), ("strategies", "Strategie e PAC"), ("risks", "Rischi e truffe"), ("tips", "Consigli pratici")],
            [("about", "Chi siamo e contatti"), ("privacy", "Privacy e cookie"), ("disclaimer", "Note legali")]],
 }
 DATA = lambda lang: [f"news-{lang}.js", f"archive-{lang}.js", "markt-data.js"]
@@ -528,7 +536,7 @@ def build():
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for p, lang in urls:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url_of(p, l)}"/>' for l in langs_of(p))
-        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>2026-12-21</lastmod>{alts}</url>")
+        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>2026-12-22</lastmod>{alts}</url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")

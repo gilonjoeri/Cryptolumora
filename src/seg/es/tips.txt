@@ -1,0 +1,142 @@
+### 0
+Consejos y trucos
+### 1
+Consejos cripto prácticos para ir marcando
+### 2
+La mayoría de las pérdidas en cripto no vienen del precio, sino de pequeños errores: una frase de recuperación perdida, una app falsa, una dirección equivocada. Estas ocho listas te ayudan a evitar los más comunes. Marca lo que ya tengas organizado.
+### 3
+[1]No es asesoramiento financiero.[/1] Estos consejos tratan de seguridad y buenos hábitos, no de qué comprar o vender. La cripto sigue siendo de alto riesgo: puedes perder todo el dinero invertido. Lee primero [2]los riesgos[/2] si estás empezando.
+### 4
+Capítulos
+### 5
+[1]Monedero[/1][2]Phishing[/2][3]Costes[/3][4]Envío[/4][5]Registros[/5][6]Cuenta[/6][7]Algo salió mal[/7][8]Mantén la calma[/8]
+### 6
+1. Guarda bien tu monedero y tu frase de recuperación
+### 7
+Tu frase de recuperación (12 o 24 palabras) es la llave maestra de tu monedero. Quien tenga esas palabras tiene tus monedas, en cualquier lugar del mundo. Ningún servicio de ayuda puede restablecerla.
+### 8
+[1][2/] Escribe las palabras en papel o grábalas en metal y guárdalas en un lugar seguro, idealmente en dos sitios.[/1]
+### 9
+[1][2/] No hagas nunca una foto ni una captura de pantalla de la frase y mantenla fuera de la nube, tu correo y tu app de notas.[/1]
+### 10
+[1][2/] No escribas nunca la frase en una web ni la compartas: ninguna plataforma, fabricante de monederos ni servicio de ayuda te la pedirá jamás.[/1]
+### 11
+[1][2/] Compra un monedero físico solo directamente al fabricante, nunca de segunda mano, y configúralo tú mismo.[/1]
+### 12
+[1][2/] Comprueba que tu copia de seguridad funciona antes de meter cantidades mayores en el monedero.[/1]
+### 13
+¿Nuevo con los monederos? La [1]guía para principiantes[/1] explica la diferencia entre guardar las monedas en una plataforma y en tu propio monedero.
+### 14
+2. Detecta el phishing y las apps falsas
+### 15
+Los estafadores copian casi a la perfección plataformas y apps de monedero conocidas, y crean urgencia para que dejes de pensar. Ir despacio es tu mejor defensa.
+### 16
+[1][2/] Comprueba siempre la dirección web letra a letra y usa tu propio marcador en lugar de enlaces en mensajes o anuncios.[/1]
+### 17
+[1][2/] Descarga las apps solo desde la web oficial del fabricante y comprueba el nombre del desarrollador y el número de reseñas.[/1]
+### 18
+[1][2/] Trata la urgencia como señal de alarma: «verifica ahora» o «tu cuenta será bloqueada» es así como funciona el phishing.[/1]
+### 19
+[1][2/] Recuerda que el soporte real nunca te contacta primero, nunca pide tu frase de recuperación y nunca te pide compartir tu pantalla.[/1]
+### 20
+[1][2/] Comprueba si una plataforma tiene licencia MiCA y si aparece en la lista de avisos de {{reg}}.[/1]
+### 21
+Encontrarás más trucos y señales de alerta en la [1]página de riesgos y estafas[/1].
+### 22
+3. Compara el coste total antes de comprar
+### 23
+El precio que ves rara vez es el precio que pagas. La diferencia puede comerse en silencio unos puntos porcentuales de cada compra, sobre todo de las pequeñas.
+### 24
+[1][2/] Fíjate en el spread: la diferencia entre el precio de compra y el de venta. Una compra «gratis» con un spread amplio no es gratis.[/1]
+### 25
+[1][2/] Comprueba la comisión de compraventa y cualquier coste por ingresar o retirar euros.[/1]
+### 26
+[1][2/] Recuerda la comisión de red cuando muevas monedas a tu propio monedero; varía según lo ocupada que esté la red.[/1]
+### 27
+[1][2/] Compara la cantidad total de monedas que recibes por el mismo importe en euros, no solo el precio anunciado.[/1]
+### 28
+[1][2/] Desconfía de las ofertas muy baratas: una plataforma desconocida sin licencia sale cara si tu dinero desaparece.[/1]
+### 29
+4. Envía primero una pequeña prueba y revisa la dirección dos veces
+### 30
+Una transacción cripto no se puede deshacer. Ningún banco revierte un pago a una dirección equivocada.
+### 31
+[1][2/] Envía primero una cantidad pequeña de prueba cuando uses una dirección nueva y espera a que llegue.[/1]
+### 32
+[1][2/] Elige la red correcta: la misma moneda puede existir en varias redes y elegir mal puede significar perder el dinero.[/1]
+### 33
+[1][2/] Compara la dirección completa después de pegarla, no solo los primeros caracteres; el malware puede sustituir una dirección copiada.[/1]
+### 34
+[1][2/] Comprueba la cantidad y la comisión en la pantalla de confirmación antes de aprobar.[/1]
+### 35
+[1][2/] Guarda las direcciones que usas a menudo en la libreta de direcciones de la plataforma, si la tiene, y usa la opción de lista blanca cuando esté disponible.[/1]
+### 36
+5. Lleva registros para tu declaración de impuestos
+### 37
+En la mayoría de países europeos debes declarar tú mismo las ganancias cripto, y las plataformas informan cada vez más a las autoridades fiscales. Unos buenos registros te ahorran mucho trabajo de reconstrucción después.
+### 38
+[1][2/] Anota cada compra, venta e intercambio: fecha, cantidad, precio en euros y comisiones.[/1]
+### 39
+[1][2/] Descarga tu historial de transacciones de la plataforma al menos una vez al año y guarda los archivos.[/1]
+### 40
+[1][2/] Conserva pruebas del origen del dinero, como los extractos bancarios de tus ingresos.[/1]
+### 41
+[1][2/] Registra también los intercambios de una moneda a otra; en varios países cuentan como una venta.[/1]
+### 42
+[1][2/] Lee las normas de tu país antes de vender, no después: {{guide:normas e impuestos %s}}.[/1]
+### 43
+6. Protege tu cuenta: 2FA y contraseña única
+### 44
+Si tus monedas se quedan en una plataforma, tu cuenta es la puerta de la caja fuerte. La mayoría de robos de cuentas empiezan con una contraseña reutilizada o una página de phishing.
+### 45
+[1][2/] Usa una contraseña larga y única para cada plataforma, guardada en un gestor de contraseñas.[/1]
+### 46
+[1][2/] Activa la autenticación en dos pasos (2FA) con una app de autenticación; es más segura que los códigos por SMS.[/1]
+### 47
+[1][2/] Guarda los códigos de respaldo del 2FA sin conexión, junto a tus otros papeles importantes.[/1]
+### 48
+[1][2/] Protege igual de bien el correo vinculado a la cuenta; los restablecimientos de contraseña pasan por él.[/1]
+### 49
+[1][2/] Cierra sesión en ordenadores compartidos y revisa de vez en cuando la lista de sesiones activas en los ajustes de tu cuenta.[/1]
+### 50
+7. ¿Algo salió mal? Actúa rápido y guarda pruebas
+### 51
+¿Enviaste dinero a un estafador o hiciste clic en un enlace de phishing? La rapidez importa más que la vergüenza: los profesionales también engañan a gente prudente.
+### 52
+[1][2/] Corta todo contacto y no pagues nada extra para «desbloquear» retiradas; eso forma parte de la estafa.[/1]
+### 53
+[1][2/] Guarda pruebas: capturas de pantalla, direcciones web, números de transacción, nombres y teléfonos.[/1]
+### 54
+[1][2/] Contacta de inmediato con la plataforma y tu banco y pregunta si aún se puede bloquear algo.[/1]
+### 55
+[1][2/] Si escribiste tu frase de recuperación en algún sitio, mueve enseguida las monedas restantes a un monedero completamente nuevo.[/1]
+### 56
+[1][2/] Denuncia el fraude a la policía y al punto de denuncia de tu país: mira [3]cómo denunciar un fraude[/3].[/1]
+### 57
+8. Mantén la calma cuando los precios se muevan
+### 58
+Caídas del 50% o más han ocurrido varias veces, incluso con bitcoin. Un plan hecho de antemano te protege de tu propio pánico y tu codicia.
+### 59
+[1][2/] Mete solo dinero que puedas perder por completo y mantén un fondo de emergencia fuera de la cripto.[/1]
+### 60
+[1][2/] Decide de antemano qué parte de tus ahorros puede ser cripto y respeta ese límite.[/1]
+### 61
+[1][2/] Escribe por qué compraste y cuándo venderías, antes de que los precios se muevan.[/1]
+### 62
+[1][2/] Mira los precios con menos frecuencia; los movimientos diarios dicen poco sobre el largo plazo.[/1]
+### 63
+[1][2/] Nunca pidas dinero prestado para comprar cripto y ten cuidado con el apalancamiento: una pequeña caída puede borrar tu inversión.[/1]
+### 64
+¿Quieres pensarlo más? Lee sobre [1]estrategias como repartir las compras en el tiempo[/1] y busca las palabras que no conozcas en el [2]glosario[/2].
+### 65
+[1]Recuerda:[/1] ningún consejo elimina el riesgo. Los precios pueden caer mucho y seguir bajos, las plataformas pueden quebrar y los errores suelen ser irreversibles. Si una oferta suena demasiado buena para ser verdad, lo es.
+### 66
+Ir a
+### 67
+[1]Cripto para principiantes[/1]
+### 68
+{{guide:Normas e impuestos %s}}
+### 69
+[1]Riesgos y estafas[/1]
+### 70
+[1]Glosario[/1]

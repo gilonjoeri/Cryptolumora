@@ -1,0 +1,142 @@
+### 0
+Conseils et astuces
+### 1
+Des conseils crypto pratiques à cocher
+### 2
+La plupart des pertes en crypto ne viennent pas du cours, mais de petites erreurs : une phrase de récupération perdue, une fausse application, une mauvaise adresse. Ces huit checklists vous aident à éviter les plus fréquentes. Cochez ce que vous avez déjà mis en place.
+### 3
+[1]Pas de conseil financier.[/1] Ces conseils portent sur la sécurité et les bonnes habitudes, pas sur ce qu'il faut acheter ou vendre. La crypto reste risquée : vous pouvez perdre la totalité de votre mise. Lisez d'abord [2]les risques[/2] si vous débutez.
+### 4
+Chapitres
+### 5
+[1]Portefeuille[/1][2]Hameçonnage[/2][3]Frais[/3][4]Envoi[/4][5]Registres[/5][6]Compte[/6][7]Un problème[/7][8]Garder son calme[/8]
+### 6
+1. Protégez votre portefeuille et votre phrase de récupération
+### 7
+Votre phrase de récupération (12 ou 24 mots) est la clé principale de votre portefeuille. Qui possède ces mots possède vos cryptos, où que ce soit dans le monde. Aucune assistance ne peut la réinitialiser.
+### 8
+[1][2/] Écrivez les mots sur papier ou gravez-les dans du métal et conservez-les en lieu sûr, idéalement à deux endroits.[/1]
+### 9
+[1][2/] Ne prenez jamais de photo ni de capture d'écran de la phrase et gardez-la hors du cloud, de vos e-mails et de votre application de notes.[/1]
+### 10
+[1][2/] Ne saisissez jamais la phrase sur un site web et ne la partagez jamais : aucune plateforme, aucun fabricant de portefeuille ni aucune assistance ne vous la demandera.[/1]
+### 11
+[1][2/] Achetez un portefeuille matériel uniquement directement auprès du fabricant, jamais d'occasion, et configurez-le vous-même.[/1]
+### 12
+[1][2/] Testez que votre sauvegarde fonctionne avant de placer des montants plus importants dans le portefeuille.[/1]
+### 13
+Nouveau avec les portefeuilles ? Le [1]guide pour débutants[/1] explique la différence entre conserver ses cryptos sur une plateforme et dans son propre portefeuille.
+### 14
+2. Repérez l'hameçonnage et les fausses applications
+### 15
+Les escrocs copient presque parfaitement les plateformes et applications de portefeuille connues, et créent un sentiment d'urgence pour que vous arrêtiez de réfléchir. Ralentir est votre meilleure défense.
+### 16
+[1][2/] Vérifiez toujours l'adresse web lettre par lettre et utilisez votre propre favori plutôt que les liens dans les messages ou les publicités.[/1]
+### 17
+[1][2/] Téléchargez les applications uniquement via le site officiel du fabricant et vérifiez le nom du développeur et le nombre d'avis.[/1]
+### 18
+[1][2/] Considérez l'urgence comme un signal d'alerte : « vérifiez maintenant » ou « votre compte sera bloqué », c'est ainsi que fonctionne l'hameçonnage.[/1]
+### 19
+[1][2/] Rappelez-vous que la vraie assistance ne vous contacte jamais en premier, ne demande jamais votre phrase de récupération et ne vous demande jamais de partager votre écran.[/1]
+### 20
+[1][2/] Vérifiez si une plateforme possède un agrément MiCA et si elle figure sur la liste d'alerte de {{reg}}.[/1]
+### 21
+Vous trouverez d'autres techniques et signaux d'alerte sur la [1]page des risques et arnaques[/1].
+### 22
+3. Comparez le coût total avant d'acheter
+### 23
+Le cours que vous voyez est rarement celui que vous payez. La différence peut discrètement absorber quelques pour cent de chaque achat, surtout les petits.
+### 24
+[1][2/] Regardez l'écart (spread) : la différence entre le prix d'achat et le prix de vente. Un achat « gratuit » avec un large écart n'est pas gratuit.[/1]
+### 25
+[1][2/] Vérifiez les frais de transaction et les éventuels frais de dépôt ou de retrait en euros.[/1]
+### 26
+[1][2/] Pensez aux frais de réseau lorsque vous transférez vos cryptos vers votre propre portefeuille ; ils varient selon l'activité du réseau.[/1]
+### 27
+[1][2/] Comparez la quantité totale de cryptos reçue pour le même montant en euros, pas seulement le cours affiché.[/1]
+### 28
+[1][2/] Méfiez-vous des offres très bon marché : une plateforme inconnue sans agrément coûte cher si votre argent disparaît.[/1]
+### 29
+4. Envoyez d'abord un petit test et vérifiez l'adresse deux fois
+### 30
+Une transaction crypto ne peut pas être annulée. Aucune banque ne défait un paiement vers une mauvaise adresse.
+### 31
+[1][2/] Envoyez d'abord un petit montant test lorsque vous utilisez une nouvelle adresse et attendez son arrivée.[/1]
+### 32
+[1][2/] Choisissez le bon réseau : la même crypto peut exister sur plusieurs réseaux et le mauvais choix peut signifier perdre l'argent.[/1]
+### 33
+[1][2/] Comparez l'adresse complète après l'avoir collée, pas seulement les premiers caractères ; un logiciel malveillant peut remplacer une adresse copiée.[/1]
+### 34
+[1][2/] Vérifiez le montant et les frais sur l'écran de confirmation avant de valider.[/1]
+### 35
+[1][2/] Enregistrez les adresses que vous utilisez souvent dans le carnet d'adresses de la plateforme, si elle en a un, et utilisez l'option de liste blanche quand elle existe.[/1]
+### 36
+5. Tenez vos registres pour la déclaration fiscale
+### 37
+Dans la plupart des pays européens, vous devez déclarer vous-même vos gains en crypto, et les plateformes transmettent de plus en plus d'informations aux administrations fiscales. De bons registres vous épargnent beaucoup de reconstitution plus tard.
+### 38
+[1][2/] Notez chaque achat, vente et échange : date, montant, cours en euros et frais.[/1]
+### 39
+[1][2/] Téléchargez votre historique de transactions depuis la plateforme au moins une fois par an et conservez les fichiers.[/1]
+### 40
+[1][2/] Gardez une preuve de l'origine de l'argent, comme les relevés bancaires de vos dépôts.[/1]
+### 41
+[1][2/] Notez aussi les échanges d'une crypto contre une autre ; dans plusieurs pays, ils comptent comme une vente.[/1]
+### 42
+[1][2/] Lisez les règles de votre pays avant de vendre, pas après : {{guide:règles et fiscalité %s}}.[/1]
+### 43
+6. Verrouillez votre compte : 2FA et mot de passe unique
+### 44
+Si vos cryptos restent sur une plateforme, votre compte est la porte du coffre. La plupart des piratages de compte commencent par un mot de passe réutilisé ou une page d'hameçonnage.
+### 45
+[1][2/] Utilisez un mot de passe long et unique pour chaque plateforme, conservé dans un gestionnaire de mots de passe.[/1]
+### 46
+[1][2/] Activez l'authentification à deux facteurs (2FA) avec une application d'authentification ; c'est plus sûr que les codes par SMS.[/1]
+### 47
+[1][2/] Conservez les codes de secours du 2FA hors ligne, avec vos autres papiers importants.[/1]
+### 48
+[1][2/] Protégez tout aussi bien l'adresse e-mail liée au compte ; les réinitialisations de mot de passe passent par elle.[/1]
+### 49
+[1][2/] Déconnectez-vous sur les ordinateurs partagés et vérifiez de temps en temps la liste des sessions actives dans les paramètres de votre compte.[/1]
+### 50
+7. Un problème ? Agissez vite et gardez les preuves
+### 51
+Vous avez envoyé de l'argent à un escroc ou cliqué sur un lien d'hameçonnage ? La rapidité compte plus que la honte : les professionnels trompent aussi les gens prudents.
+### 52
+[1][2/] Coupez tout contact et ne payez rien de plus pour « débloquer » des retraits ; cela fait partie de l'arnaque.[/1]
+### 53
+[1][2/] Conservez les preuves : captures d'écran, adresses web, numéros de transaction, noms et numéros de téléphone.[/1]
+### 54
+[1][2/] Contactez immédiatement la plateforme et votre banque et demandez si quelque chose peut encore être bloqué.[/1]
+### 55
+[1][2/] Si vous avez saisi votre phrase de récupération quelque part, déplacez aussitôt les cryptos restantes vers un portefeuille tout neuf.[/1]
+### 56
+[1][2/] Signalez la fraude à la police et au point de signalement de votre pays : voyez [3]comment signaler une fraude[/3].[/1]
+### 57
+8. Gardez votre calme quand les cours bougent
+### 58
+Des baisses de 50 % ou plus se sont produites plusieurs fois, même pour le bitcoin. Un plan établi à l'avance vous protège de votre propre panique et de votre avidité.
+### 59
+[1][2/] Ne placez que de l'argent que vous pouvez perdre entièrement et gardez un fonds d'urgence hors crypto.[/1]
+### 60
+[1][2/] Décidez à l'avance quelle part de votre épargne la crypto peut représenter et respectez cette limite.[/1]
+### 61
+[1][2/] Notez pourquoi vous avez acheté et quand vous vendriez, avant que les cours ne bougent.[/1]
+### 62
+[1][2/] Consultez les cours moins souvent ; les variations quotidiennes disent peu de chose sur le long terme.[/1]
+### 63
+[1][2/] N'empruntez jamais d'argent pour acheter de la crypto et méfiez-vous de l'effet de levier : une petite baisse peut effacer votre mise.[/1]
+### 64
+Vous voulez y réfléchir davantage ? Lisez les [1]stratégies comme étaler ses achats dans le temps[/1] et cherchez les mots inconnus dans le [2]glossaire[/2].
+### 65
+[1]Rappelez-vous :[/1] aucun conseil ne supprime le risque. Les cours peuvent chuter fortement et rester bas, les plateformes peuvent faire faillite et les erreurs sont généralement irréversibles. Si une offre semble trop belle pour être vraie, elle l'est.
+### 66
+Aller à
+### 67
+[1]La crypto pour débutants[/1]
+### 68
+{{guide:Règles et fiscalité %s}}
+### 69
+[1]Risques et arnaques[/1]
+### 70
+[1]Glossaire[/1]

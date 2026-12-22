@@ -1,0 +1,142 @@
+### 0
+Tipps und Tricks
+### 1
+Praktische Krypto-Tipps zum Abhaken
+### 2
+Die meisten Krypto-Verluste entstehen nicht durch den Kurs, sondern durch kleine Fehler: eine verlorene Wiederherstellungsphrase, eine gefälschte App, eine falsche Adresse. Diese acht Checklisten helfen Ihnen, die häufigsten zu vermeiden. Haken Sie ab, was Sie schon erledigt haben.
+### 3
+[1]Keine Finanzberatung.[/1] Diese Tipps drehen sich um Sicherheit und gute Gewohnheiten, nicht darum, was Sie kaufen oder verkaufen sollten. Krypto bleibt riskant: Sie können Ihren gesamten Einsatz verlieren. Lesen Sie zuerst [2]die Risiken[/2], wenn Sie neu dabei sind.
+### 4
+Kapitel
+### 5
+[1]Wallet[/1][2]Phishing[/2][3]Kosten[/3][4]Senden[/4][5]Unterlagen[/5][6]Konto[/6][7]Etwas ging schief[/7][8]Ruhig bleiben[/8]
+### 6
+1. Wallet und Wiederherstellungsphrase sicher aufbewahren
+### 7
+Ihre Wiederherstellungsphrase (12 oder 24 Wörter) ist der Hauptschlüssel zu Ihrer Wallet. Wer diese Wörter hat, hat Ihre Coins, überall auf der Welt. Kein Support kann sie zurücksetzen.
+### 8
+[1][2/] Schreiben Sie die Wörter auf Papier oder gravieren Sie sie in Metall und bewahren Sie sie an einem sicheren Ort auf, am besten an zwei Orten.[/1]
+### 9
+[1][2/] Machen Sie nie ein Foto oder einen Screenshot der Phrase und halten Sie sie von Cloud, E-Mail und Notizen-App fern.[/1]
+### 10
+[1][2/] Geben Sie die Phrase nie auf einer Website ein und teilen Sie sie nie: Keine Plattform, kein Wallet-Hersteller und kein Support wird je danach fragen.[/1]
+### 11
+[1][2/] Kaufen Sie eine Hardware-Wallet nur direkt beim Hersteller, nie gebraucht, und richten Sie sie selbst ein.[/1]
+### 12
+[1][2/] Testen Sie, ob Ihre Sicherung funktioniert, bevor Sie größere Beträge in die Wallet legen.[/1]
+### 13
+Neu bei Wallets? Der [1]Einsteiger-Ratgeber[/1] erklärt den Unterschied zwischen Coins auf einer Plattform und in der eigenen Wallet.
+### 14
+2. Phishing und gefälschte Apps erkennen
+### 15
+Betrüger kopieren bekannte Plattformen und Wallet-Apps fast perfekt und erzeugen Zeitdruck, damit Sie aufhören nachzudenken. Langsamer zu werden ist Ihre beste Verteidigung.
+### 16
+[1][2/] Prüfen Sie die Webadresse immer Buchstabe für Buchstabe und nutzen Sie Ihr eigenes Lesezeichen statt Links in Nachrichten oder Anzeigen.[/1]
+### 17
+[1][2/] Laden Sie Apps nur über die offizielle Website des Herstellers herunter und prüfen Sie Entwicklername und Anzahl der Bewertungen.[/1]
+### 18
+[1][2/] Sehen Sie Zeitdruck als Warnsignal: „Jetzt verifizieren“ oder „Ihr Konto wird gesperrt“ – so funktioniert Phishing.[/1]
+### 19
+[1][2/] Denken Sie daran: Echter Support meldet sich nie zuerst, fragt nie nach Ihrer Wiederherstellungsphrase und nie nach Bildschirmfreigabe.[/1]
+### 20
+[1][2/] Prüfen Sie, ob eine Plattform eine MiCA-Zulassung hat und ob sie auf der Warnliste von {{reg}} steht.[/1]
+### 21
+Mehr Tricks und Warnsignale finden Sie auf der [1]Seite zu Risiken und Betrug[/1].
+### 22
+3. Vor dem Kauf die Gesamtkosten vergleichen
+### 23
+Der Kurs, den Sie sehen, ist selten der Kurs, den Sie zahlen. Die Differenz kann still ein paar Prozent jedes Kaufs auffressen, besonders bei kleinen Beträgen.
+### 24
+[1][2/] Achten Sie auf den Spread: den Abstand zwischen Kauf- und Verkaufskurs. Ein „kostenloser“ Kauf mit weitem Spread ist nicht kostenlos.[/1]
+### 25
+[1][2/] Prüfen Sie die Handelsgebühr und mögliche Gebühren für Ein- oder Auszahlungen in Euro.[/1]
+### 26
+[1][2/] Denken Sie an die Netzwerkgebühr, wenn Sie Coins in Ihre eigene Wallet bewegen; sie schwankt mit der Auslastung des Netzwerks.[/1]
+### 27
+[1][2/] Vergleichen Sie die Gesamtmenge an Coins, die Sie für denselben Eurobetrag erhalten, nicht nur den beworbenen Kurs.[/1]
+### 28
+[1][2/] Seien Sie bei sehr günstigen Angeboten vorsichtig: Eine unbekannte Plattform ohne Zulassung wird teuer, wenn Ihr Geld verschwindet.[/1]
+### 29
+4. Zuerst einen kleinen Test senden und die Adresse zweimal prüfen
+### 30
+Eine Krypto-Transaktion lässt sich nicht rückgängig machen. Keine Bank macht eine Zahlung an eine falsche Adresse ungeschehen.
+### 31
+[1][2/] Senden Sie bei einer neuen Adresse zuerst einen kleinen Testbetrag und warten Sie, bis er ankommt.[/1]
+### 32
+[1][2/] Wählen Sie das richtige Netzwerk: Dieselbe Coin kann auf mehreren Netzwerken existieren, und die falsche Wahl kann den Verlust des Geldes bedeuten.[/1]
+### 33
+[1][2/] Vergleichen Sie nach dem Einfügen die vollständige Adresse, nicht nur die ersten Zeichen; Schadsoftware kann eine kopierte Adresse austauschen.[/1]
+### 34
+[1][2/] Prüfen Sie Betrag und Gebühr auf dem Bestätigungsbildschirm, bevor Sie freigeben.[/1]
+### 35
+[1][2/] Speichern Sie häufig genutzte Adressen im Adressbuch der Plattform, falls vorhanden, und nutzen Sie die Whitelist-Option, wo es sie gibt.[/1]
+### 36
+5. Unterlagen für die Steuererklärung führen
+### 37
+In den meisten europäischen Ländern müssen Sie Krypto-Gewinne selbst erklären, und Plattformen melden zunehmend an die Finanzbehörden. Gute Unterlagen ersparen Ihnen später viel Rekonstruktionsarbeit.
+### 38
+[1][2/] Notieren Sie jeden Kauf, Verkauf und Tausch: Datum, Betrag, Kurs in Euro und Gebühren.[/1]
+### 39
+[1][2/] Laden Sie Ihre Transaktionshistorie mindestens einmal im Jahr von der Plattform herunter und bewahren Sie die Dateien auf.[/1]
+### 40
+[1][2/] Bewahren Sie Nachweise über die Herkunft des Geldes auf, etwa Kontoauszüge Ihrer Einzahlungen.[/1]
+### 41
+[1][2/] Erfassen Sie auch Tauschgeschäfte von einer Coin in eine andere; in mehreren Ländern zählen sie als Verkauf.[/1]
+### 42
+[1][2/] Lesen Sie die Regeln für Ihr Land vor dem Verkauf, nicht danach: {{guide:Regeln und Steuern %s}}.[/1]
+### 43
+6. Konto absichern: 2FA und einzigartiges Passwort
+### 44
+Bleiben Ihre Coins auf einer Plattform, ist Ihr Konto die Tresortür. Die meisten Kontoübernahmen beginnen mit einem wiederverwendeten Passwort oder einer Phishing-Seite.
+### 45
+[1][2/] Nutzen Sie für jede Plattform ein langes, einzigartiges Passwort, gespeichert in einem Passwortmanager.[/1]
+### 46
+[1][2/] Schalten Sie die Zwei-Faktor-Authentifizierung (2FA) mit einer Authenticator-App ein; das ist stärker als Codes per SMS.[/1]
+### 47
+[1][2/] Bewahren Sie die 2FA-Ersatzcodes offline auf, bei Ihren anderen wichtigen Papieren.[/1]
+### 48
+[1][2/] Sichern Sie die mit dem Konto verknüpfte E-Mail-Adresse genauso gut; Passwort-Resets laufen darüber.[/1]
+### 49
+[1][2/] Melden Sie sich an gemeinsam genutzten Computern ab und prüfen Sie ab und zu die Liste aktiver Sitzungen in Ihren Kontoeinstellungen.[/1]
+### 50
+7. Etwas ging schief? Schnell handeln und Beweise sichern
+### 51
+Geld an einen Betrüger gesendet oder auf einen Phishing-Link geklickt? Schnelligkeit zählt mehr als Scham: Profis täuschen auch vorsichtige Menschen.
+### 52
+[1][2/] Brechen Sie jeden Kontakt ab und zahlen Sie nichts extra, um Auszahlungen zu „entsperren“; das ist Teil des Betrugs.[/1]
+### 53
+[1][2/] Sichern Sie Beweise: Screenshots, Webadressen, Transaktionsnummern, Namen und Telefonnummern.[/1]
+### 54
+[1][2/] Kontaktieren Sie sofort die Plattform und Ihre Bank und fragen Sie, ob noch etwas blockiert werden kann.[/1]
+### 55
+[1][2/] Wenn Sie Ihre Wiederherstellungsphrase irgendwo eingegeben haben, bewegen Sie verbliebene Coins sofort in eine brandneue Wallet.[/1]
+### 56
+[1][2/] Melden Sie den Betrug bei der Polizei und der Meldestelle in Ihrem Land: siehe [3]Betrug melden[/3].[/1]
+### 57
+8. Ruhig bleiben, wenn die Kurse schwanken
+### 58
+Einbrüche von 50 % oder mehr gab es schon mehrfach, auch bei Bitcoin. Ein Plan, den Sie vorher machen, schützt Sie vor Ihrer eigenen Panik und Gier.
+### 59
+[1][2/] Setzen Sie nur Geld ein, dessen vollständigen Verlust Sie verkraften, und halten Sie einen Notgroschen außerhalb von Krypto.[/1]
+### 60
+[1][2/] Entscheiden Sie vorher, wie viel Ihrer Ersparnisse Krypto sein darf, und halten Sie sich an diese Grenze.[/1]
+### 61
+[1][2/] Schreiben Sie auf, warum Sie gekauft haben und wann Sie verkaufen würden, bevor sich die Kurse bewegen.[/1]
+### 62
+[1][2/] Schauen Sie seltener auf die Kurse; tägliche Schwankungen sagen wenig über die lange Frist.[/1]
+### 63
+[1][2/] Leihen Sie sich nie Geld, um Krypto zu kaufen, und seien Sie vorsichtig mit Hebelprodukten: Ein kleiner Rückgang kann Ihren Einsatz auslöschen.[/1]
+### 64
+Möchten Sie weiter darüber nachdenken? Lesen Sie über [1]Strategien wie Käufe über die Zeit zu verteilen[/1] und schlagen Sie unbekannte Wörter im [2]Glossar[/2] nach.
+### 65
+[1]Denken Sie daran:[/1] Kein Tipp beseitigt das Risiko. Kurse können stark fallen und niedrig bleiben, Plattformen können scheitern und Fehler sind meist unumkehrbar. Klingt ein Angebot zu gut, um wahr zu sein, ist es das auch.
+### 66
+Springen zu
+### 67
+[1]Krypto für Einsteiger[/1]
+### 68
+{{guide:Regeln und Steuern %s}}
+### 69
+[1]Risiken und Betrug[/1]
+### 70
+[1]Glossar[/1]

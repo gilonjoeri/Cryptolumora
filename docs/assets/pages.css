@@ -276,6 +276,11 @@ body[data-page=risks] .quiz .fb{display:none;font-size:15px;margin-top:6px;paddi
 body[data-page=risks] .quiz .fb.ok{display:block;background:light-dark(#e6f6ee,#0f2b20)}
 body[data-page=risks] .quiz .fb.no{display:block;background:light-dark(#fde8ea,#3a1418)}
 body[data-page=risks] .score{font-size:clamp(22px,3vw,30px);font-weight:700;margin:6px 0 4px}
+/* tips */
+body[data-page=tips] .shead{padding-block:clamp(30px,4vw,56px) 10px}
+body[data-page=tips] .check{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:8px}
+body[data-page=tips] .check label{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:var(--card);margin:0}
+body[data-page=tips] .check input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:var(--brand)}
 /* strategies */
 body[data-page=strategies] .shead{padding-block:clamp(30px,4vw,56px) 10px}
 body[data-page=strategies] .strats{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:8px 0 10px}

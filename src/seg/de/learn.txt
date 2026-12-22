@@ -143,7 +143,7 @@ Krypto senden: drei Dinge, die Sie wissen sollten
 ### 71
 Weiterlesen
 ### 72
-Jetzt kennen Sie die Grundlagen. Lesen Sie weiter über {{guide:Krypto kaufen und Steuern %s}}, [1]Strategien, um das Risiko zu begrenzen[/1], und [2]die Gefahren und Betrugstricks[/2]. Einen Begriff nicht verstanden? Schlagen Sie ihn im [3]Glossar[/3] nach.
+Jetzt kennen Sie die Grundlagen. Lesen Sie weiter über {{guide:Krypto kaufen und Steuern %s}}, [1]Strategien, um das Risiko zu begrenzen[/1], und [2]die Gefahren und Betrugstricks[/2] und haken Sie die [4]praktischen Tipps[/4] ab. Einen Begriff nicht verstanden? Schlagen Sie ihn im [3]Glossar[/3] nach.
 ### 73
 Direkt zu
 ### 74
