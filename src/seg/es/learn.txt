@@ -143,7 +143,7 @@ Enviar cripto: tres cosas que debes saber
 ### 71
 Seguir leyendo
 ### 72
-Ya conoces lo básico. Sigue leyendo sobre {{guide:comprar cripto e impuestos %s}}, [1]estrategias para limitar el riesgo[/1] y [2]los peligros y los trucos de las estafas[/2]. ¿No has entendido un término? Búscalo en el [3]glosario[/3].
+Ya conoces lo básico. Sigue leyendo sobre {{guide:comprar cripto e impuestos %s}}, [1]estrategias para limitar el riesgo[/1] y [2]los peligros y los trucos de las estafas[/2] y marca los [4]consejos prácticos[/4]. ¿No has entendido un término? Búscalo en el [3]glosario[/3].
 ### 73
 Ir a
 ### 74

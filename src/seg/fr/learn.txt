@@ -143,7 +143,7 @@ Envoyer des cryptos : trois choses à savoir
 ### 71
 Pour aller plus loin
 ### 72
-Vous connaissez maintenant les bases. Lisez la suite sur {{guide:l'achat de crypto et les impôts %s}}, [1]les stratégies pour limiter le risque[/1] et [2]les dangers et les techniques d'arnaque[/2]. Un terme pas clair ? Cherchez-le dans le [3]glossaire[/3].
+Vous connaissez maintenant les bases. Lisez la suite sur {{guide:l'achat de crypto et les impôts %s}}, [1]les stratégies pour limiter le risque[/1] et [2]les dangers et les techniques d'arnaque[/2] et cochez les [4]conseils pratiques[/4]. Un terme pas clair ? Cherchez-le dans le [3]glossaire[/3].
 ### 73
 Accès rapide
 ### 74

@@ -143,7 +143,7 @@ Inviare cripto: tre cose da sapere
 ### 71
 Per saperne di più
 ### 72
-Ora conosci le basi. Continua a leggere su {{guide:comprare cripto e tasse %s}}, [1]strategie per limitare il rischio[/1] e [2]i pericoli e i trucchi dei truffatori[/2]. Un termine non ti è chiaro? Cercalo nel [3]glossario[/3].
+Ora conosci le basi. Continua a leggere su {{guide:comprare cripto e tasse %s}}, [1]strategie per limitare il rischio[/1] e [2]i pericoli e i trucchi dei truffatori[/2] e spunta i [4]consigli pratici[/4]. Un termine non ti è chiaro? Cercalo nel [3]glossario[/3].
 ### 73
 Vai a
 ### 74
