@@ -1,5 +1,5 @@
 ### 0
-Última actualización: 21 de diciembre de 2026
+Última actualización: 22 de diciembre de 2026
 ### 1
 Política de privacidad y cookies
 ### 2
@@ -17,38 +17,44 @@ Esta web muestra anuncios de Google. Google y sus socios pueden usar cookies y t
 ### 8
 Puedes cambiar tu elección en cualquier momento en [1]Configuración de cookies[/1] o en el enlace al pie de cada página. Más información: [2]cómo usa Google la información de los sitios que utilizan sus servicios[/2].
 ### 9
-Precios en directo
+Estadísticas de visitas (Google Analytics)
 ### 10
-Para mostrar los precios y el sentimiento del mercado, tu navegador pide datos a CoinGecko (api.coingecko.com) y Alternative.me (api.alternative.me). Como en cualquier visita a una web, esos servicios ven tu dirección IP. Nosotros no recibimos esos datos.
+Usamos Google Analytics, cargado a través de Google Tag Manager, para ver cuántos visitantes recibe la web, de qué países, y qué páginas son populares. Analytics solo mide después de que des tu consentimiento en el mensaje de consentimiento de Google: hasta entonces no se colocan cookies de análisis ni se mide nada. Puedes cambiar tu elección en cualquier momento en el enlace «Configuración de cookies» al pie de cada página. Más información: [1]la política de privacidad de Google[/1].
 ### 11
-Datos que se quedan en tu navegador
+Precios en directo
 ### 12
-Tu elección de modo claro u oscuro, idioma y país, tu lista de seguimiento, tu cartera y una copia temporal de los precios se guardan en el almacenamiento local de tu navegador (localStorage). Esos datos nunca se nos envían. Puedes borrarlos eliminando los datos de navegación de esta web o con el botón «Borrarlo todo» de la página de la cartera.
+Para mostrar los precios y el sentimiento del mercado, tu navegador pide datos a CoinGecko (api.coingecko.com) y Alternative.me (api.alternative.me). Como en cualquier visita a una web, esos servicios ven tu dirección IP. Nosotros no recibimos esos datos.
 ### 13
-Tu país
+Datos que se quedan en tu navegador
 ### 14
-Para mostrar las normas de tu país, tu navegador consulta su propia zona horaria y su configuración de idioma. Eso ocurre solo en tu navegador: no buscamos tu ubicación ni la recibimos. Puedes cambiar el país tú mismo en la parte superior de cada página.
+Tu elección de modo claro u oscuro, idioma y país, tu lista de seguimiento, tu cartera y una copia temporal de los precios se guardan en el almacenamiento local de tu navegador (localStorage). Esos datos nunca se nos envían. Puedes borrarlos eliminando los datos de navegación de esta web o con el botón «Borrarlo todo» de la página de la cartera.
 ### 15
-Alojamiento
+Tu país
 ### 16
-Nuestro proveedor de alojamiento registra datos técnicos como tu dirección IP, la hora y la página solicitada, para mantener la web segura y disponible.
+Para mostrar las normas de tu país, tu navegador consulta su propia zona horaria y su configuración de idioma. Eso ocurre solo en tu navegador: no buscamos tu ubicación ni la recibimos. Puedes cambiar el país tú mismo en la parte superior de cada página.
 ### 17
-Contacto por correo
+Alojamiento
 ### 18
-Si nos escribes, usamos tu dirección de correo y tu mensaje solo para responderte. No los guardamos más tiempo del necesario.
+Nuestro proveedor de alojamiento registra datos técnicos como tu dirección IP, la hora y la página solicitada, para mantener la web segura y disponible.
 ### 19
-¿Con qué base?
+Contacto por correo
 ### 20
-Anuncios personalizados y cookies publicitarias: tu consentimiento.
+Si nos escribes, usamos tu dirección de correo y tu mensaje solo para responderte. No los guardamos más tiempo del necesario.
 ### 21
-Seguridad y registros técnicos: nuestro interés legítimo en mantener la web segura.
+¿Con qué base?
 ### 22
-Responder a tu correo: tu propia petición.
+Anuncios personalizados y cookies publicitarias: tu consentimiento.
 ### 23
-Transferencias fuera de la UE
+Estadísticas de visitas (cookies de Google Analytics): tu consentimiento.
 ### 24
-Google puede tratar datos fuera de la Unión Europea, también en Estados Unidos. Para ello Google utiliza las garantías que exigen las normas europeas.
+Seguridad y registros técnicos: nuestro interés legítimo en mantener la web segura.
 ### 25
-Tus derechos
+Responder a tu correo: tu propia petición.
 ### 26
+Transferencias fuera de la UE
+### 27
+Google puede tratar datos fuera de la Unión Europea, también en Estados Unidos. Para ello Google utiliza las garantías que exigen las normas europeas.
+### 28
+Tus derechos
+### 29
 Tienes derecho de acceso, rectificación, supresión, limitación y oposición, y puedes retirar tu consentimiento en cualquier momento. Envía tu solicitud a {{email}}. Si no estás satisfecho, puedes presentar una reclamación ante la autoridad de protección de datos de tu país (en España, la AEPD) o ante la Autoridad de Protección de Datos de Bélgica.
