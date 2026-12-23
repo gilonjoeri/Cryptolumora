@@ -7,6 +7,24 @@
   const WK = L('Week', 'Week', 'Semaine', 'Semana', 'Woche', 'Settimana');
   let filter = ALL;
 
+  /* Meters in de cijferkaders (puur visueel, afgeleid uit de bestaande teksten) */
+  const meter = c => {
+    const label = String(c.label || ''), waarde = String(c.waarde || ''), sub = String(c.sub || '');
+    if (/fear|greed/i.test(waarde + ' ' + sub) || /^(sentiment|stimmung|sentimiento)$/i.test(label.trim())) {
+      const m = waarde.match(/\b(\d{1,3})\b/);
+      if (!m) return '';
+      const v = Math.max(0, Math.min(100, Number(m[1])));
+      return `<div class="meter gauge" aria-hidden="true"><i style="left:${v}%"></i></div>`;
+    }
+    const m = sub.match(/([+\u2212-])\s?(\d+(?:[.,]\d+)?)\s?%/);
+    if (!m) return '';
+    const p = parseFloat(m[2].replace(',', '.')) * (m[1] === '+' ? 1 : -1);
+    const w = Math.min(Math.abs(p), 10) / 10 * 50;
+    const left = p >= 0 ? 50 : 50 - w;
+    return `<div class="meter delta" aria-hidden="true"><i class="${p >= 0 ? 'up' : 'down'}" style="left:${left}%;width:${w}%"></i></div>`;
+  };
+  const fig = c => `<div><small>${esc(c.label)}</small><b>${esc(c.waarde)}</b><span>${esc(c.sub)}</span>${meter(c)}</div>`;
+
   const pickWeek = () => {
     const h = decodeURIComponent(location.hash.slice(1));
     return weeks.find(w => wkId(w) === h) || weeks.find(w => w.items.some(it => CB.slug(it.titel) === h)) || weeks[0];
@@ -19,7 +37,7 @@
     $('d-k').textContent = `${L('Vandaag', 'Today', 'Aujourd’hui', 'Hoy', 'Heute', 'Oggi')} · ${d.datum}`;
     $('d-h').textContent = d.titel;
     $('d-kort').textContent = d.kort;
-    $('d-figs').innerHTML = (d.cijfers || []).map(c => `<div><small>${esc(c.label)}</small><b>${esc(c.waarde)}</b><span>${esc(c.sub)}</span></div>`).join('');
+    $('d-figs').innerHTML = (d.cijfers || []).map(fig).join('');
     $('d-list').innerHTML = (d.items || []).filter(CB.forMe).map(it => `<article class="art">
         <span class="tag ${esc(it.cat)}">${esc(CB.cat(it.cat))}</span>${it.land ? `<span class="tag land">${esc(CB.landName(it.land))}</span>` : ''}
         <h2>${esc(it.titel)}</h2>
@@ -36,7 +54,7 @@
     $('n-k').textContent = `${WK} ${w.week} · ${w.periode} · ${L('gepubliceerd', 'published', 'publié le', 'publicado el', 'veröffentlicht am', 'pubblicato il')} ${w.gepubliceerd}`;
     $('n-h').textContent = w.titel;
     $('n-kort').textContent = w.kort;
-    $('n-figs').innerHTML = (w.cijfers || []).map(c => `<div><small>${esc(c.label)}</small><b>${esc(c.waarde)}</b><span>${esc(c.sub)}</span></div>`).join('');
+    $('n-figs').innerHTML = (w.cijfers || []).map(fig).join('');
 
     const mine = w.items.filter(CB.forMe);
     const cats = [ALL, ...new Set(mine.map(i => i.cat))];
