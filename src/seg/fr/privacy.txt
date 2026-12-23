@@ -1,5 +1,5 @@
 ### 0
-Dernière mise à jour : 21 décembre 2026
+Dernière mise à jour : 22 décembre 2026
 ### 1
 Politique de confidentialité et de cookies
 ### 2
@@ -17,38 +17,44 @@ Ce site affiche des publicités de Google. Google et ses partenaires peuvent uti
 ### 8
 Vous pouvez modifier votre choix à tout moment via [1]Paramètres des cookies[/1] ou le lien en bas de chaque page. Plus d'informations : [2]comment Google utilise les informations des sites qui utilisent ses services[/2].
 ### 9
-Cours en direct
+Statistiques de visite (Google Analytics)
 ### 10
-Pour afficher les cours et le sentiment du marché, votre navigateur demande des données à CoinGecko (api.coingecko.com) et Alternative.me (api.alternative.me). Comme pour toute visite d'un site, ces services voient votre adresse IP. Nous ne recevons pas ces données.
+Nous utilisons Google Analytics, chargé via Google Tag Manager, pour voir combien de visiteurs le site reçoit, de quels pays, et quelles pages sont populaires. Analytics ne mesure qu'après votre consentement dans le message de consentement de Google : jusque-là, aucun cookie d'analyse n'est déposé et rien n'est mesuré. Vous pouvez modifier votre choix à tout moment via le lien « Paramètres des cookies » en bas de chaque page. Plus d'informations : [1]la politique de confidentialité de Google[/1].
 ### 11
-Données qui restent dans votre navigateur
+Cours en direct
 ### 12
-Votre choix du mode clair ou sombre, de la langue et du pays, votre liste de suivi, votre portefeuille et une copie temporaire des cours sont conservés dans le stockage local de votre navigateur (localStorage). Ces données ne nous sont jamais envoyées. Vous pouvez les supprimer en effaçant les données de navigation pour ce site, ou avec le bouton « Tout effacer » de la page portefeuille.
+Pour afficher les cours et le sentiment du marché, votre navigateur demande des données à CoinGecko (api.coingecko.com) et Alternative.me (api.alternative.me). Comme pour toute visite d'un site, ces services voient votre adresse IP. Nous ne recevons pas ces données.
 ### 13
-Votre pays
+Données qui restent dans votre navigateur
 ### 14
-Pour afficher les règles de votre pays, votre navigateur regarde son propre fuseau horaire et ses réglages de langue. Cela se passe uniquement dans votre navigateur : nous ne recherchons pas votre position et ne la recevons pas. Vous pouvez changer de pays vous-même en haut de chaque page.
+Votre choix du mode clair ou sombre, de la langue et du pays, votre liste de suivi, votre portefeuille et une copie temporaire des cours sont conservés dans le stockage local de votre navigateur (localStorage). Ces données ne nous sont jamais envoyées. Vous pouvez les supprimer en effaçant les données de navigation pour ce site, ou avec le bouton « Tout effacer » de la page portefeuille.
 ### 15
-Hébergement
+Votre pays
 ### 16
-Notre hébergeur enregistre des données techniques comme votre adresse IP, l'heure et la page demandée, pour garder le site sûr et disponible.
+Pour afficher les règles de votre pays, votre navigateur regarde son propre fuseau horaire et ses réglages de langue. Cela se passe uniquement dans votre navigateur : nous ne recherchons pas votre position et ne la recevons pas. Vous pouvez changer de pays vous-même en haut de chaque page.
 ### 17
-Contact par e-mail
+Hébergement
 ### 18
-Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre. Nous ne les conservons pas plus longtemps que nécessaire.
+Notre hébergeur enregistre des données techniques comme votre adresse IP, l'heure et la page demandée, pour garder le site sûr et disponible.
 ### 19
-Sur quelle base ?
+Contact par e-mail
 ### 20
-Publicités personnalisées et cookies publicitaires : votre consentement.
+Si vous nous écrivez, nous utilisons votre adresse e-mail et votre message uniquement pour vous répondre. Nous ne les conservons pas plus longtemps que nécessaire.
 ### 21
-Sécurité et journaux techniques : notre intérêt légitime à garder le site sûr.
+Sur quelle base ?
 ### 22
-Réponse à votre e-mail : votre propre demande.
+Publicités personnalisées et cookies publicitaires : votre consentement.
 ### 23
-Transferts hors de l'UE
+Statistiques de visite (cookies Google Analytics) : votre consentement.
 ### 24
-Google peut traiter des données hors de l'Union européenne, notamment aux États-Unis. Google utilise pour cela les garanties exigées par les règles européennes.
+Sécurité et journaux techniques : notre intérêt légitime à garder le site sûr.
 ### 25
-Vos droits
+Réponse à votre e-mail : votre propre demande.
 ### 26
+Transferts hors de l'UE
+### 27
+Google peut traiter des données hors de l'Union européenne, notamment aux États-Unis. Google utilise pour cela les garanties exigées par les règles européennes.
+### 28
+Vos droits
+### 29
 Vous avez un droit d'accès, de rectification, d'effacement, de limitation et d'opposition, et vous pouvez retirer votre consentement à tout moment. Envoyez votre demande à {{email}}. Si vous n'êtes pas satisfait, vous pouvez porter plainte auprès de l'autorité de protection des données de votre pays (en France la CNIL), ou auprès de l'Autorité de protection des données belge.

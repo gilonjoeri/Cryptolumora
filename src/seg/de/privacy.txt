@@ -1,5 +1,5 @@
 ### 0
-Zuletzt aktualisiert: 21. Dezember 2026
+Zuletzt aktualisiert: 22. Dezember 2026
 ### 1
 Datenschutz- und Cookie-Erklärung
 ### 2
@@ -17,38 +17,44 @@ Diese Website zeigt Anzeigen von Google. Google und seine Partner können Cookie
 ### 8
 Sie können Ihre Wahl jederzeit über [1]Cookie-Einstellungen[/1] oder den Link unten auf jeder Seite ändern. Mehr dazu: [2]wie Google Informationen von Websites nutzt, die seine Dienste verwenden[/2].
 ### 9
-Live-Kurse
+Besucherstatistik (Google Analytics)
 ### 10
-Um Kurse und die Marktstimmung anzuzeigen, fragt Ihr Browser Daten bei CoinGecko (api.coingecko.com) und Alternative.me (api.alternative.me) ab. Wie bei jedem Websitebesuch sehen diese Dienste Ihre IP-Adresse. Wir erhalten diese Daten nicht.
+Wir nutzen Google Analytics, geladen über den Google Tag Manager, um zu sehen, wie viele Besucher die Website hat, aus welchen Ländern, und welche Seiten beliebt sind. Analytics misst erst, nachdem Sie im Einwilligungshinweis von Google zustimmen: Bis dahin werden keine Analyse-Cookies gesetzt und nichts gemessen. Sie können Ihre Wahl jederzeit über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern. Mehr dazu: [1]die Datenschutzerklärung von Google[/1].
 ### 11
-Daten, die in Ihrem Browser bleiben
+Live-Kurse
 ### 12
-Ihre Wahl zwischen hellem und dunklem Modus, Sprache und Land, Ihre Watchlist, Ihr Portfolio und eine vorübergehende Kopie der Kurse werden im lokalen Speicher Ihres Browsers (localStorage) gespeichert. Diese Daten werden nie an uns gesendet. Sie können sie löschen, indem Sie die Browserdaten für diese Website löschen oder auf der Portfolio-Seite „Alles löschen“ wählen.
+Um Kurse und die Marktstimmung anzuzeigen, fragt Ihr Browser Daten bei CoinGecko (api.coingecko.com) und Alternative.me (api.alternative.me) ab. Wie bei jedem Websitebesuch sehen diese Dienste Ihre IP-Adresse. Wir erhalten diese Daten nicht.
 ### 13
-Ihr Land
+Daten, die in Ihrem Browser bleiben
 ### 14
-Um die Regeln Ihres Landes zu zeigen, schaut Ihr Browser auf seine eigene Zeitzone und Spracheinstellung. Das geschieht nur in Ihrem Browser: Wir ermitteln Ihren Standort nicht und erhalten ihn auch nicht. Sie können das Land oben auf jeder Seite selbst ändern.
+Ihre Wahl zwischen hellem und dunklem Modus, Sprache und Land, Ihre Watchlist, Ihr Portfolio und eine vorübergehende Kopie der Kurse werden im lokalen Speicher Ihres Browsers (localStorage) gespeichert. Diese Daten werden nie an uns gesendet. Sie können sie löschen, indem Sie die Browserdaten für diese Website löschen oder auf der Portfolio-Seite „Alles löschen“ wählen.
 ### 15
-Hosting
+Ihr Land
 ### 16
-Unser Hosting-Anbieter protokolliert technische Daten wie Ihre IP-Adresse, die Uhrzeit und die aufgerufene Seite, um die Website sicher und erreichbar zu halten.
+Um die Regeln Ihres Landes zu zeigen, schaut Ihr Browser auf seine eigene Zeitzone und Spracheinstellung. Das geschieht nur in Ihrem Browser: Wir ermitteln Ihren Standort nicht und erhalten ihn auch nicht. Sie können das Land oben auf jeder Seite selbst ändern.
 ### 17
-Kontakt per E-Mail
+Hosting
 ### 18
-Wenn Sie uns schreiben, nutzen wir Ihre E-Mail-Adresse und Nachricht nur, um zu antworten. Wir bewahren sie nicht länger als nötig auf.
+Unser Hosting-Anbieter protokolliert technische Daten wie Ihre IP-Adresse, die Uhrzeit und die aufgerufene Seite, um die Website sicher und erreichbar zu halten.
 ### 19
-Auf welcher Grundlage?
+Kontakt per E-Mail
 ### 20
-Personalisierte Anzeigen und Werbe-Cookies: Ihre Einwilligung.
+Wenn Sie uns schreiben, nutzen wir Ihre E-Mail-Adresse und Nachricht nur, um zu antworten. Wir bewahren sie nicht länger als nötig auf.
 ### 21
-Sicherheit und technische Protokolle: unser berechtigtes Interesse, die Website sicher zu halten.
+Auf welcher Grundlage?
 ### 22
-Antwort auf Ihre E-Mail: Ihre eigene Anfrage.
+Personalisierte Anzeigen und Werbe-Cookies: Ihre Einwilligung.
 ### 23
-Übermittlung außerhalb der EU
+Besucherstatistik (Google-Analytics-Cookies): Ihre Einwilligung.
 ### 24
-Google kann Daten außerhalb der Europäischen Union verarbeiten, auch in den Vereinigten Staaten. Google nutzt dafür die nach europäischem Recht vorgeschriebenen Garantien.
+Sicherheit und technische Protokolle: unser berechtigtes Interesse, die Website sicher zu halten.
 ### 25
-Ihre Rechte
+Antwort auf Ihre E-Mail: Ihre eigene Anfrage.
 ### 26
+Übermittlung außerhalb der EU
+### 27
+Google kann Daten außerhalb der Europäischen Union verarbeiten, auch in den Vereinigten Staaten. Google nutzt dafür die nach europäischem Recht vorgeschriebenen Garantien.
+### 28
+Ihre Rechte
+### 29
 Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch und können Ihre Einwilligung jederzeit widerrufen. Senden Sie Ihre Anfrage an {{email}}. Sind Sie nicht zufrieden, können Sie sich bei der Datenschutzaufsicht Ihres Landes beschweren oder bei der belgischen Datenschutzbehörde.
