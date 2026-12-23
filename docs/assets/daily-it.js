@@ -2,91 +2,99 @@
    Riassunto con parole nostre più fonti. Nessun consiglio di acquisto o vendita.
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
- "datum": "martedì 22 dicembre 2026",
- "titel": "Bitcoin ed ether scendono ancora, Casa avverte sul phishing e la Francia elimina una tassa sulle stablecoin",
- "kort": "Il bitcoin è sceso del 2,4% e l'ether del 4,5% martedì mattina, con il sentiment ancora in paura estrema. La società bitcoin Casa ha avvertito i clienti di un phishing mirato dopo una fuga di dati, mentre la Francia ha lasciato fuori dal bilancio 2027 una tassa proposta sulle stablecoin. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
+ "datum": "mercoledì 23 dicembre 2026",
+ "titel": "Bitcoin rimbalza in paura estrema, Binance chiude conti in quattro Paesi UE e la Germania mantiene la regola dell'anno",
+ "kort": "Il bitcoin è salito del 3,8% nelle prime ore di mercoledì, mentre il sentiment è sceso più a fondo nella paura estrema. Binance chiuderà il 31 dicembre i conti dei clienti in Francia, Spagna, Italia e Polonia perché non ha l'autorizzazione MiCA, e la regola fiscale tedesca dell'anno resta in vigore nel 2027. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 44.740 $",
-   "sub": "22 dic. 08:04 · -2,4% in 24 ore"
+   "waarde": "≈ 47.133 $",
+   "sub": "23 dic. 03:57 · +3,8% in 24 ore"
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.450 $",
-   "sub": "22 dic. 08:04 · -4,5% in 24 ore"
+   "waarde": "≈ 1.520 $",
+   "sub": "23 dic. 03:57 · +1,3% in 24 ore"
   },
   {
    "label": "Mercato cripto totale",
-   "waarde": "≈ 1,69 bilioni $",
-   "sub": "-2,4% in 24 ore"
+   "waarde": "≈ 1,76 bilioni $",
+   "sub": "+2,5% in 24 ore"
   },
   {
    "label": "Sentiment",
-   "waarde": "12 · paura estrema",
-   "sub": "Indice Fear & Greed, 22 dic."
+   "waarde": "10 · paura estrema",
+   "sub": "Indice Fear & Greed, 23 dic."
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin ed ether cadono ancora in paura estrema",
-   "tekst": "Il bitcoin era intorno a 44.740 $ martedì mattina, in calo del 2,4% in 24 ore. L'ether è sceso del 4,5%, a circa 1.450 $, e il mercato cripto totale si è ridotto del 2,4%, a circa 1,69 bilioni $. L'indice Fear & Greed era a 12, contro 14 il giorno prima.",
-   "waarom": "Cali così restano normali nelle cripto e possono continuare. Usa solo soldi che puoi davvero permetterti di perdere.",
+   "titel": "Bitcoin rimbalza, ma il sentiment scende a 10",
+   "tekst": "Il bitcoin valeva circa 47.133 $ nelle prime ore di mercoledì, in rialzo del 3,8% in 24 ore. L'ether è salito dell'1,3% a circa 1.520 $ e il mercato cripto totale è cresciuto del 2,5% a circa 1,76 bilioni $. Eppure l'indice Fear & Greed è sceso da 12 a 10, più a fondo nella paura estrema.",
+   "waarom": "Un rimbalzo di un giorno non elimina il rischio. Forti cali restano normali nelle cripto, quindi usa solo denaro che puoi davvero permetterti di perdere.",
    "bronnen": [
     {
-     "naam": "The Mempool Times – sintesi del 22 dicembre 2026",
-     "url": "https://themempooltimes.com/brief/2026-12-22/"
-    }
-   ]
-  },
-  {
-   "cat": "Bedrijven",
-   "titel": "Strategy aggiunge bitcoin, Bitmine raggiunge il 5% di tutti gli ether",
-   "tekst": "Il 21 dicembre Strategy ha riferito di aver comprato 1.500 bitcoin per 68,3 milioni $ nella settimana fino al 20 dicembre, arrivando a 855.000 bitcoin. Lo stesso giorno Bitmine ha detto di aver aggiunto 6.548 ether, fino a 6.115.953 ether, circa il 5% di tutti gli ether in circolazione.",
-   "waarom": "Poche società detengono ormai una grande parte delle due monete principali. I loro acquisti non garantiscono che i prezzi salgano.",
-   "bronnen": [
-    {
-     "naam": "CoinDesk – Strategy e Bitmine, 21 dicembre 2026",
-     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
-    }
-   ]
-  },
-  {
-   "cat": "Veiligheid",
-   "titel": "Casa avverte su un phishing mirato dopo una fuga di dati",
-   "tekst": "Il 21 dicembre la società bitcoin Casa ha avvertito che una persona non autorizzata è entrata il 13 dicembre nel suo sistema di abbonamenti. Sono stati esposti indirizzi e-mail, tipi di abbonamento, date dell'account e alcuni nomi dati volontariamente. Casa afferma che saldi, chiavi private e cronologia delle transazioni non sono stati esposti.",
-   "waarom": "Aspettati messaggi falsi convincenti. Non condividere mai la frase di recupero e apri tu l'app o il sito invece di cliccare sui link.",
-   "bronnen": [
-    {
-     "naam": "TradingView / Cointelegraph – fuga di dati Casa",
-     "url": "https://www.tradingview.com/news/bloomingbit:fd7f6cfac094b:0-bitcoin-self-custody-firm-casa-warns-of-targeted-phishing-after-customer-data-breach/"
+     "naam": "The Mempool Times – aggiornamento del 23 dicembre 2026",
+     "url": "https://themempooltimes.com/brief/2026-12-23/"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "land": "FR",
-   "titel": "La Francia lascia fuori dal bilancio 2027 la tassa sulle stablecoin",
-   "tekst": "Il bilancio francese definitivo per il 2027 non include la tassa proposta sulla conversione di cripto in stablecoin, quindi resta il rinvio fiscale attuale per questi scambi. Sono rimasti fuori anche l'obbligo di dichiarare i portafogli in autocustodia e un'estensione della tassa di uscita. Un disegno di legge separato, presentato l'8 dicembre, potrebbe ancora rilanciare una tassa sulle stablecoin e una dichiarazione sopra i 50.000 €.",
-   "waarom": "Per i contribuenti francesi questo bilancio non porta una nuova tassa sulle stablecoin, ma il dibattito non è finito. Conserva i dati dei tuoi scambi.",
+   "titel": "Binance chiude conti in quattro Paesi UE il 31 dicembre",
+   "tekst": "Binance chiuderà i conti dei clienti in Francia, Spagna, Italia e Polonia con effetto dal 31 dicembre 2026 perché non ha l'autorizzazione secondo le regole europee MiCA. I clienti di quei Paesi possono solo prelevare e, dal 29 novembre, si applica una commissione mensile dello 0,025% del saldo residuo, con un minimo di 10 USDC. Il concorrente Bitget ha invece ricevuto una licenza MiCA dall'autorità austriaca il 21 dicembre.",
+   "waarom": "Se hai un conto in uno di questi quattro Paesi, preleva in tempo e scarica la cronologia delle transazioni. Controlla ogni messaggio di persona nell'app o sul sito, perché queste notizie attirano phishing.",
    "bronnen": [
     {
-     "naam": "Boursorama – tassa stablecoin fuori dal bilancio 2027",
-     "url": "https://www.boursorama.com/bourse/actualites/la-taxe-sur-les-conversions-en-stablecoins-disparait-du-budget-2027-ca0ece16fe02b908b3d29e8b7ff2f25c"
+     "naam": "Bitcoin24 – chiusura conti Binance, 22 dicembre 2026",
+     "url": "https://www.bitcoin24.com/news/binance-account-closures-eu-31-december-mica"
+    },
+    {
+     "naam": "CryptoRank – licenza MiCA di Bitget, 21 dicembre 2026",
+     "url": "https://cryptorank.io/news/feed/f8f1c-bitget-mica-license-europe-austria"
+    }
+   ]
+  },
+  {
+   "cat": "Veiligheid",
+   "titel": "Gli USA sequestrano 48 siti di un presunto schema Ponzi cripto",
+   "tekst": "Il Dipartimento di Giustizia degli USA ha annunciato il 21 dicembre di aver sequestrato 48 domini web collegati a PO Wealth Sharing e Vantapeak, che descrive come uno schema Ponzi cripto. I partecipanti venivano contattati tramite un'app di chat e dovevano depositare almeno da 300 a 500 $, mentre le vittime hanno segnalato commissioni di prelievo di circa il 20%.",
+   "waarom": "Reclutamento tramite gruppi chat, segnali di trading promessi e alte commissioni di prelievo sono classici segnali d'allarme. Non inviare mai denaro a una piattaforma che non puoi verificare in modo indipendente.",
+   "bronnen": [
+    {
+     "naam": "CoinDesk – 48 domini sequestrati, 22 dicembre 2026",
+     "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak"
+    },
+    {
+     "naam": "Decrypt – domini di PO Wealth Sharing",
+     "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+    }
+   ]
+  },
+  {
+   "cat": "Regelgeving",
+   "land": "DE",
+   "titel": "Germania: la regola dell'anno resta in vigore nel 2027",
+   "tekst": "Il periodo di detenzione di un anno per i guadagni cripto privati in Germania resta in vigore al cambio d'anno, ha riferito lo studio fiscale Winheller il 22 dicembre, perché la riforma prevista non è stata adottata dal governo, nemmeno nella sua ultima riunione dell'anno il 16 dicembre. La bozza tasserebbe al 25% i guadagni sugli acquisti successivi al 31 dicembre 2026 a prescindere dalla durata della detenzione, ma non è legge. Le piattaforme devono inviare i dati dei clienti del 2026 all'amministrazione fiscale entro il 31 luglio 2027.",
+   "waarom": "Per i detentori tedeschi non cambia nulla il 1° gennaio, ma la regola per i nuovi acquisti non è garantita. Conserva documenti completi di ogni acquisto e vendita.",
+   "bronnen": [
+    {
+     "naam": "Winheller – cosa cambia il 1° gennaio 2027, 22 dicembre 2026",
+     "url": "https://winheller.com/blog/aenderungen-01-01-2027-kryptosteuer/"
     }
    ]
   },
   {
    "cat": "Regelgeving",
    "land": "NL",
-   "titel": "Pubblicate le leggi olandesi box 3; cripto nel portafoglio tassata ogni anno dal 2029",
-   "tekst": "La legge olandese sul rendimento effettivo in box 3, la sua modifica e il piano fiscale 2027 sono stati pubblicati nello Staatsblad il 21 dicembre, dopo l'approvazione del Senato il 15 dicembre. Dal 2029 le cripto nel tuo portafoglio resteranno temporaneamente tassate ogni anno sulla variazione di valore, anche senza vendere, mentre le quote di un fondo cripto saranno tassate alla vendita. Un decreto reale fisserà la data di inizio.",
-   "waarom": "Per i detentori olandesi, dal 2029 conterà come detieni le cripto ai fini fiscali. Il cambiamento è ancora lontano: intanto conserva buoni registri.",
+   "titel": "Paesi Bassi: si prepara un'azione collettiva contro la tassa box 3 sulle cripto",
+   "tekst": "Cresce l'opposizione al piano olandese di tassare ogni anno, dal 2029, le cripto detenute direttamente sulla variazione di valore, mentre i fondi cripto quotati sarebbero tassati solo alla vendita. Si prepara un'azione legale collettiva e nei primi giorni si sono iscritte diverse migliaia di persone, con un contributo atteso di circa 10 € a persona. Nessun processo è ancora iniziato.",
+   "waarom": "Per i detentori olandesi per ora non cambia nulla e un'azione legale non offre garanzie. Tieni buoni registri mentre le regole per il 2029 prendono forma.",
    "bronnen": [
     {
-     "naam": "CryptoCodes – aggiornamento tassa cripto box 3, 21 dicembre 2026",
-     "url": "https://www.cryptocodes.eu/news/crypto-box-3-2029-dutch-crypto-tax-wallet-tax-netherlands-2-december-2026"
+     "naam": "Newsfacts – opposizione alla tassa box 3 sulle cripto, 22 dicembre 2026",
+     "url": "https://newsfacts.info/v/6b2af1a999f676806e3444b1/verzet-groeit-tegen-nieuwe-box-3-belasting-op-crypto-en-goud"
     }
    ]
   }
