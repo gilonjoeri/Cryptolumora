@@ -2,99 +2,103 @@
    Eigene Zusammenfassung plus Quellen. Keine Kauf- oder Verkaufsempfehlung.
    Das Feld "cat" behält den niederländischen Kategorieschlüssel; "land" begrenzt eine Meldung auf ein Land. */
 window.CB_DAG = {
- "datum": "Mittwoch, 23. Dezember 2026",
- "titel": "Bitcoin erholt sich in extremer Angst, Binance schließt Konten in vier EU-Ländern und Deutschland behält die Jahresfrist",
- "kort": "Bitcoin stieg am frühen Mittwoch um 3,8 %, während die Stimmung tiefer in extreme Angst rutschte. Binance schließt am 31. Dezember Kundenkonten in Frankreich, Spanien, Italien und Polen, weil es keine MiCA-Zulassung hat, und die deutsche Jahresfrist bei der Steuer bleibt 2027 bestehen. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist Information, keine Anlageberatung.",
+ "datum": "Donnerstag, 24. Dezember 2026",
+ "titel": "Bitcoin stabilisiert sich nahe 47.100 $ in extremer Angst, US-Inflation erhöht Chance auf Zinserhöhung und Paribu deckt Diebstahl von 13,6 Millionen $",
+ "kort": "Bitcoin veränderte sich am frühen Donnerstag kaum und die Stimmung blieb mit 13 in extremer Angst. Die US-Inflation fiel am Mittwoch höher aus als erwartet und erhöhte die Chance auf eine weitere Zinserhöhung der Federal Reserve im Januar, während die türkische Börse Paribu sagte, sie decke einen Diebstahl von 13,6 Millionen $ aus ihren Hot Wallets. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist Information, keine Anlageberatung.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 47.133 $",
-   "sub": "23. Dez. 03:57 · +3,8 % in 24 Std."
+   "waarde": "≈ 47.100 $",
+   "sub": "24. Dez. 05:01 · +0,2 % in 24 Std."
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.520 $",
-   "sub": "23. Dez. 03:57 · +1,3 % in 24 Std."
+   "waarde": "≈ 1.527 $",
+   "sub": "24. Dez. 05:01 · +0,7 % in 24 Std."
   },
   {
    "label": "Gesamter Kryptomarkt",
    "waarde": "≈ 1,76 Billionen $",
-   "sub": "+2,5 % in 24 Std."
+   "sub": "+0,4 % in 24 Std."
   },
   {
    "label": "Stimmung",
-   "waarde": "10 · extreme Angst",
-   "sub": "Fear-&-Greed-Index, 23. Dez."
+   "waarde": "13 · extreme Angst",
+   "sub": "Fear-&-Greed-Index, 24. Dez."
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin erholt sich, doch die Stimmung sinkt auf 10",
-   "tekst": "Bitcoin notierte am frühen Mittwoch bei rund 47.133 $, 3,8 % höher in 24 Stunden. Ether stieg um 1,3 % auf etwa 1.520 $ und der gesamte Kryptomarkt wuchs um 2,5 % auf rund 1,76 Billionen $. Dennoch fiel der Fear-&-Greed-Index von 12 auf 10, tiefer in extreme Angst.",
-   "waarom": "Eine Erholung an einem Tag beseitigt das Risiko nicht. Starke Rückgänge bleiben bei Krypto normal, nutzen Sie also nur Geld, dessen Verlust Sie wirklich verkraften können.",
+   "titel": "Bitcoin stabilisiert sich, Stimmung weiter in extremer Angst",
+   "tekst": "Bitcoin notierte am frühen Donnerstag bei rund 47.100 $, 0,2 % höher in 24 Stunden. Ether stieg um 0,7 % auf etwa 1.527 $ und der gesamte Kryptomarkt gewann 0,4 % auf rund 1,76 Billionen $. Der Fear-&-Greed-Index stieg von 10 auf 13, weiter in extremer Angst.",
+   "waarom": "Ein ruhigerer Tag beseitigt das Risiko nicht. Starke Rückgänge bleiben bei Krypto normal, nutzen Sie also nur Geld, dessen Verlust Sie wirklich verkraften können.",
    "bronnen": [
     {
-     "naam": "The Mempool Times – Briefing vom 23. Dezember 2026",
-     "url": "https://themempooltimes.com/brief/2026-12-23/"
+     "naam": "Blockdeck – Tagesbriefing, 24. Dezember 2026",
+     "url": "https://blockdeck.app/daily-brief/2026-12-24"
     }
    ]
   },
   {
-   "cat": "Regelgeving",
-   "titel": "Binance schließt am 31. Dezember Konten in vier EU-Ländern",
-   "tekst": "Binance schließt Kundenkonten in Frankreich, Spanien, Italien und Polen mit Wirkung zum 31. Dezember 2026, weil es keine Zulassung nach den europäischen MiCA-Regeln hat. Kunden dort können nur noch abheben, und seit dem 29. November gilt eine monatliche Gebühr von 0,025 % des Restguthabens, mindestens 10 USDC. Konkurrent Bitget erhielt dagegen am 21. Dezember eine MiCA-Lizenz von der österreichischen Aufsicht.",
-   "waarom": "Wenn Sie ein Konto in einem dieser vier Länder haben, heben Sie rechtzeitig ab und laden Sie Ihre Transaktionshistorie herunter. Prüfen Sie jede Nachricht selbst in der App oder auf der Website, denn solche Meldungen ziehen Phishing an.",
+   "cat": "Macro",
+   "titel": "US-Inflation über den Erwartungen erhöht Chance auf Erhöhung im Januar",
+   "tekst": "Die US-PCE-Inflation, das bevorzugte Maß der Federal Reserve, lag im November bei 3,8 % gegenüber dem Vorjahr, über den 3,7 %, die Ökonomen erwartet hatten, zeigten am Mittwoch veröffentlichte Zahlen. Die Kerninflation ohne Lebensmittel und Energie stieg auf 3,4 %, nach 3,3 % im Oktober. Händler schätzen die Wahrscheinlichkeit einer weiteren Erhöhung der Fed um einen Viertelprozentpunkt im Januar auf etwa 85 %, laut CME FedWatch.",
+   "waarom": "Höhere Zinsen können sicherere Anlagen attraktiver machen und riskante Anlagen wie Krypto unter Druck setzen. Das ist Gegenwind, keine Kursprognose.",
    "bronnen": [
     {
-     "naam": "Bitcoin24 – Kontoschließungen bei Binance, 22. Dezember 2026",
-     "url": "https://www.bitcoin24.com/news/binance-account-closures-eu-31-december-mica"
+     "naam": "Cointelegraph – US-Inflation und Chance auf Zinserhöhung, 23. Dezember 2026",
+     "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
     },
     {
-     "naam": "CryptoRank – MiCA-Lizenz für Bitget, 21. Dezember 2026",
-     "url": "https://cryptorank.io/news/feed/f8f1c-bitget-mica-license-europe-austria"
+     "naam": "Bitcoin Magazine – Bitcoin nach dem PCE-Bericht, 23. Dezember 2026",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "USA beschlagnahmen 48 Websites eines mutmaßlichen Krypto-Ponzi-Systems",
-   "tekst": "Das US-Justizministerium gab am 21. Dezember bekannt, 48 Webdomains beschlagnahmt zu haben, die mit PO Wealth Sharing und Vantapeak verbunden sind, einem nach seiner Darstellung Krypto-Ponzi-System. Teilnehmer wurden über eine Chat-App angeworben und sollten mindestens 300 bis 500 $ einzahlen, während Opfer Abhebegebühren von etwa 20 % meldeten.",
-   "waarom": "Anwerbung über Chatgruppen, versprochene Handelssignale und hohe Abhebegebühren sind klassische Warnsignale. Senden Sie niemals Geld an eine Plattform, die Sie nicht unabhängig prüfen können.",
+   "titel": "Paribu sagt, es decke Diebstahl von 13,6 Millionen $ aus Hot Wallets",
+   "tekst": "Die türkische Börse Paribu bestätigte am Mittwoch, dass am Dienstag rund 13,6 Millionen $ in 39 Transaktionen in 12 Minuten aus ihren Hot Wallets gestohlen wurden. Ihr Sicherheitssystem blockierte danach weitere unbefugte Anfragen, und rund 9,9 Millionen $ lagen unbewegt in 17 Ethereum-Wallets. Paribu sagte, ein kleiner Prozentsatz der Kundengelder sei betroffen, es decke alle Verluste vollständig und Ein- und Auszahlungen seien am Mittwochabend wieder vollständig geöffnet gewesen.",
+   "waarom": "Geld auf einer Börse hängt von der Sicherheit und den Zusagen dieses Unternehmens ab. Lassen Sie dort nur, was Sie brauchen, sichern Sie Ihr Konto gut und achten Sie nach einem Hack auf falsche Erstattungslinks.",
    "bronnen": [
     {
-     "naam": "CoinDesk – 48 Domains beschlagnahmt, 22. Dezember 2026",
-     "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak"
+     "naam": "Cointelegraph – Diebstahl aus Hot Wallets bei Paribu, 23. Dezember 2026",
+     "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
     },
     {
-     "naam": "Decrypt – Domains von PO Wealth Sharing",
-     "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+     "naam": "CryptoNews – Paribu öffnet Auszahlungen vollständig wieder, 23. Dezember 2026",
+     "url": "https://cryptonews.mobile/news/paribu-halts-withdrawals-hot-wallet-incident"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "land": "DE",
-   "titel": "Deutschland: Jahresfrist bleibt 2027 bestehen",
-   "tekst": "Die einjährige Haltefrist für private Kryptogewinne in Deutschland bleibt zum Jahreswechsel bestehen, berichtete die Steuerkanzlei Winheller am 22. Dezember, weil die geplante Reform vom Kabinett nicht beschlossen wurde, auch nicht in dessen letzter Sitzung des Jahres am 16. Dezember. Der Entwurf würde Gewinne aus Käufen nach dem 31. Dezember 2026 unabhängig von der Haltedauer mit 25 % besteuern, ist aber kein Gesetz. Börsen müssen Kundendaten für 2026 bis zum 31. Juli 2027 an die Finanzverwaltung melden.",
-   "waarom": "Für deutsche Halter ändert sich am 1. Januar nichts, doch die Regel für neue Käufe ist nicht gesichert. Bewahren Sie vollständige Unterlagen zu jedem Kauf und Verkauf auf.",
+   "land": "FR",
+   "titel": "Frankreich: ein Jahr, um 2027 versteckte Krypto anzugeben",
+   "tekst": "Frankreich öffnet vom 1. Januar bis 31. Dezember 2027 ein einjähriges Fenster, in dem Steuerpflichtige versteckte Krypto und Auslandskonten mit geringeren Strafen angeben können, sagte das Finanzministerium am 18. Dezember. Es ist keine Amnestie: Antragsteller müssen weiter die gesamte geschuldete Steuer zahlen, und nur Zuschläge, Bußgelder und Verzugszinsen können gesenkt werden. Wer bereits in einer Steuerprüfung oder in einem damit verbundenen Zoll- oder Gerichtsverfahren steckt, kann nicht teilnehmen.",
+   "waarom": "Für französische Inhaber nicht angegebener Krypto könnte eine Meldung 2027 geringere Strafen bedeuten, aber die Steuer selbst bleibt fällig. Holen Sie vor einem Antrag unabhängige Steuerberatung ein.",
    "bronnen": [
     {
-     "naam": "Winheller – was sich zum 1. Januar 2027 ändert, 22. Dezember 2026",
-     "url": "https://winheller.com/blog/aenderungen-01-01-2027-kryptosteuer/"
+     "naam": "CoinMarketCap – französisches Fenster für Kryptoangaben, 23. Dezember 2026",
+     "url": "https://coinmarketcap.com/academy/article/france-undeclared-crypto-tax-window-2027"
+    },
+    {
+     "naam": "Coinicoin – Angabefenster in Frankreich, 24. Dezember 2026",
+     "url": "http://coinicoin.com/reports/france-crypto-tax-disclosure-window-2027-wallet-histories"
     }
    ]
   },
   {
    "cat": "Regelgeving",
    "land": "NL",
-   "titel": "Niederlande: Sammelklage gegen Box-3-Steuer auf Krypto in Vorbereitung",
-   "tekst": "Der Widerstand gegen den niederländischen Plan wächst, direkt gehaltene Kryptowerte ab 2029 jährlich auf ihre Wertänderung zu besteuern, während börsennotierte Kryptofonds erst beim Verkauf besteuert würden. Eine kollektive Klage wird vorbereitet und in den ersten Tagen meldeten sich mehrere tausend Menschen an, mit einem erwarteten Beitrag von etwa 10 € pro Person. Ein Verfahren hat noch nicht begonnen.",
-   "waarom": "Für niederländische Halter ändert sich derzeit nichts, und eine Klage bietet keine Garantie. Führen Sie gute Unterlagen, während die Regeln für 2029 Gestalt annehmen.",
+   "titel": "Niederlande: verlorene Krypto kann in Box 3 null Euro wert sein",
+   "tekst": "Krypto, auf die Sie keinen Zugriff mehr haben, bleibt ein Vermögenswert in Box 3, ihr Wert kann aber null sein, wenn am 1. Januar niemand dafür zahlen will, berichtete CurrentCrypto am Mittwoch unter Berufung auf eine Position einer Wissensgruppe der Steuerverwaltung. Der Eigentümer muss glaubhaft machen, dass der Zugriff wirklich verloren ist, etwa wenn sowohl der private Schlüssel als auch die Wiederherstellungswörter weg sind. Will ein Käufer noch etwas für die unerreichbaren Münzen zahlen, zählt stattdessen dieser höchste Betrag.",
+   "waarom": "Für niederländische Inhaber verschwindet Krypto bei Zugriffsverlust also nicht automatisch aus der Steuererklärung. Bewahren Sie Ihre Wiederherstellungswörter sicher und offline auf, denn ohne sie sind meist auch die Münzen selbst weg.",
    "bronnen": [
     {
-     "naam": "Newsfacts – Widerstand gegen Box-3-Steuer auf Krypto, 22. Dezember 2026",
-     "url": "https://newsfacts.info/v/6b2af1a999f676806e3444b1/verzet-groeit-tegen-nieuwe-box-3-belasting-op-crypto-en-goud"
+     "naam": "CurrentCrypto – verlorene Krypto in Box 3, 23. Dezember 2026",
+     "url": "https://currentcrypto.nl/belastingdienst-verloren-crypto-kan-in-box-3-nul-euro-waard-zijn/"
     }
    ]
   }
