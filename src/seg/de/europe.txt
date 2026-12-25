@@ -109,26 +109,32 @@ Italien
 ### 54
 [1]Mehr lesen (auf Englisch)[/1]
 ### 55
-Wohnen Sie in einem anderen Land? Informieren Sie sich bei Ihrer Steuerbehörde oder fragen Sie eine Steuerberatung. Ihr Land können Sie oben auf jeder Seite wählen.
+Österreich
 ### 56
-Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Regeln und Termine können sich noch ändern.
+27,5 % auf Gewinne, keine steuerfreie Haltefrist
 ### 57
-Quellen
+[1]Mehr lesen[/1]
 ### 58
-[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+Wohnen Sie in einem anderen Land? Informieren Sie sich bei Ihrer Steuerbehörde oder fragen Sie eine Steuerberatung. Ihr Land können Sie oben auf jeder Seite wählen.
 ### 59
-[1]EUR-Lex – Verordnung (EU) 2023/1114 (MiCA)[/1]
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Regeln und Termine können sich noch ändern.
 ### 60
-[1]Europäische Kommission – DAC8 und Steuertransparenz[/1]
+Quellen
 ### 61
-Kurz gesagt
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
 ### 62
-MiCA gilt in der ganzen EU.
+[1]EUR-Lex – Verordnung (EU) 2023/1114 (MiCA)[/1]
 ### 63
-Nutzen Sie nur Plattformen mit Lizenz.
+[1]Europäische Kommission – DAC8 und Steuertransparenz[/1]
 ### 64
-Prüfen Sie das ESMA-Register.
+Kurz gesagt
 ### 65
-Das Finanzamt erhält Ihre Daten.
+MiCA gilt in der ganzen EU.
 ### 66
+Nutzen Sie nur Plattformen mit Lizenz.
+### 67
+Prüfen Sie das ESMA-Register.
+### 68
+Das Finanzamt erhält Ihre Daten.
+### 69
 Die Steuern unterscheiden sich je Land.

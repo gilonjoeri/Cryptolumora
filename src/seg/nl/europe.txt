@@ -109,26 +109,32 @@ Italië
 ### 54
 [1]Lees meer (Engels)[/1]
 ### 55
-Woon je in een ander land? Zoek de regels op bij je belastingdienst of vraag het een belastingadviseur. Je kiest je land bovenaan elke pagina.
+Oostenrijk
 ### 56
-Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Regels en data kunnen nog veranderen.
+27,5% op winsten, geen belastingvrije houdperiode
 ### 57
-Bronnen
+[1]Lees meer (Engels)[/1]
 ### 58
-[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
+Woon je in een ander land? Zoek de regels op bij je belastingdienst of vraag het een belastingadviseur. Je kiest je land bovenaan elke pagina.
 ### 59
-[1]EUR-Lex – Verordening (EU) 2023/1114 (MiCA)[/1]
+Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Regels en data kunnen nog veranderen.
 ### 60
-[1]Europese Commissie – DAC8 en fiscale transparantie[/1]
+Bronnen
 ### 61
-In het kort
+[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
 ### 62
-MiCA geldt in de hele EU.
+[1]EUR-Lex – Verordening (EU) 2023/1114 (MiCA)[/1]
 ### 63
-Gebruik alleen platformen met een vergunning.
+[1]Europese Commissie – DAC8 en fiscale transparantie[/1]
 ### 64
-Controleer het ESMA-register.
+In het kort
 ### 65
-De fiscus krijgt je gegevens.
+MiCA geldt in de hele EU.
 ### 66
+Gebruik alleen platformen met een vergunning.
+### 67
+Controleer het ESMA-register.
+### 68
+De fiscus krijgt je gegevens.
+### 69
 Belastingen verschillen per land.
