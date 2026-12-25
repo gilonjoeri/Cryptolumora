@@ -87,6 +87,7 @@ html[data-country=FR] .loc .cc::before{content:"· FR"}
 html[data-country=ES] .loc .cc::before{content:"· ES"}
 html[data-country=DE] .loc .cc::before{content:"· DE"}
 html[data-country=IT] .loc .cc::before{content:"· IT"}
+html[data-country=AT] .loc .cc::before{content:"· AT"}
 .loc[open] summary{border-color:var(--brand2)}
 .loc-p{position:absolute;right:0;top:calc(100% + 8px);z-index:70;width:min(320px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:14px}
 .loc-h{font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:2px 0 8px}
@@ -98,6 +99,7 @@ html[data-country=IT] .loc .cc::before{content:"· IT"}
 html[data-country=BE] .loc-g [data-setcountry=BE],html[data-country=NL] .loc-g [data-setcountry=NL],
 html[data-country=FR] .loc-g [data-setcountry=FR],html[data-country=ES] .loc-g [data-setcountry=ES],
 html[data-country=DE] .loc-g [data-setcountry=DE],html[data-country=IT] .loc-g [data-setcountry=IT],
+html[data-country=AT] .loc-g [data-setcountry=AT],
 html[data-country=EU] .loc-g [data-setcountry=EU]{border-color:var(--brand2);background:var(--brand-soft);color:var(--brand2)}
 .loc-n{font-size:13px;color:var(--muted);margin:2px 0 0}
 
@@ -108,6 +110,7 @@ html[data-country=FR] [data-only]:not([data-only~=FR]),
 html[data-country=ES] [data-only]:not([data-only~=ES]),
 html[data-country=DE] [data-only]:not([data-only~=DE]),
 html[data-country=IT] [data-only]:not([data-only~=IT]),
+html[data-country=AT] [data-only]:not([data-only~=AT]),
 html[data-country=EU] [data-only]:not([data-only~=EU]),
 html:not([data-country]) [data-only]:not([data-only~=EU]){display:none!important}
 .tag.land{margin-inline-start:6px;background:light-dark(#e8eefc,#16213f);color:var(--brand2)}

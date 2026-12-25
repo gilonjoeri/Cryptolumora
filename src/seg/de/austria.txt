@@ -1,0 +1,134 @@
+### 0
+Österreich-Ratgeber · aktualisiert im Dezember 2026
+### 1
+Krypto in Österreich: kaufen, Regeln und Steuern
+### 2
+In Österreich gibt es keine steuerfreie Haltefrist wie in Deutschland: Seit März 2022 werden Gewinne mit Krypto, die nach dem 28. Februar 2021 gekauft wurde, pauschal mit 27,5 % besteuert, egal wie lange Sie sie gehalten haben. So funktioniert es, und dann wird die Steuer bereits für Sie einbehalten.
+### 3
+Krypto in Österreich: kaufen, Regeln und Steuern
+### 4
+Eckdaten der Kryptosteuer in Österreich
+### 5
+Besonderer Steuersatz auf Krypto-Gewinne
+### 6
+27,5 %
+### 7
+[1]Haltefrist für steuerfreie Gewinne[/1][2]Keine[/2]
+### 8
+[1]Tausch Krypto gegen Krypto[/1][2]Nicht besteuert[/2]
+### 9
+[1]Krypto gekauft bis 28. Februar 2021[/1][2]Alte Regeln[/2]
+### 10
+[1]Österreichische Plattformen[/1][2]Behalten die Steuer ein[/2]
+### 11
+[1]Ausländische Plattformen[/1][2]Selbst erklären[/2]
+### 12
+Kapitel
+### 13
+[1]Sicher kaufen[/1][2]Regeln und Aufsicht[/2][3]Steuern[/3][4]Rechner[/4][5]Steuererklärung[/5][6]Quellen[/6]
+### 14
+Krypto kaufen in Österreich, Schritt für Schritt
+### 15
+[1]Wählen Sie eine Plattform mit MiCA-Lizenz.[/1] Seit Ende 2025 brauchen Plattformen, die in Österreich tätig sind, eine europäische MiCA-Lizenz. Prüfen Sie vor einer Einzahlung die Unternehmensdatenbank der FMA und das ESMA-Register.
+### 16
+[1]Eröffnen Sie ein Konto und weisen Sie sich aus.[/1] Das ist gesetzlich vorgeschrieben. Eine Plattform, die Ihre Identität nicht prüft, arbeitet nicht nach europäischen Regeln.
+### 17
+[1]Zahlen Sie einen kleinen Betrag ein.[/1] Meist per Überweisung oder Karte. Fangen Sie klein an, damit Sie lernen, ohne viel zu riskieren.
+### 18
+[1]Achten Sie auf alle Kosten.[/1] Handelsgebühren, Spread und Auszahlungsgebühren können bei kleinen Beträgen mehrere Prozent ausmachen.
+### 19
+[1]Entscheiden Sie, wo Sie Ihre Krypto aufbewahren.[/1] Auf der Plattform ist es einfach; in Ihrer eigenen Wallet haben Sie mehr Kontrolle und mehr Verantwortung. Lesen Sie die Erklärung zu [2]Wallets und Aufbewahrung[/2].
+### 20
+[1]Bewahren Sie Ihre Kaufbelege auf.[/1] Datum, Menge und Preis jedes Kaufs und Verkaufs sind Ihr Nachweis, was Sie bezahlt haben — und bei alter Krypto, wann Sie sie gekauft haben.
+### 21
+[1]Es gibt keine Einlagensicherung.[/1] Die Einlagensicherung deckt keine Krypto ab. Geht eine Plattform pleite, bekommen Sie Ihre Coins nur zurück, wenn sie vom Geld der Plattform getrennt verwahrt wurden, wie MiCA es verlangt.
+### 22
+Regeln und Aufsicht
+### 23
+MiCA: das EU-Kryptogesetz
+### 24
+Die europäische Verordnung MiCA gilt seit dem 30. Dezember 2024 vollständig. Plattformen brauchen eine Lizenz, müssen Kundenvermögen getrennt halten, klar informieren und ihre Kunden vor Marktmissbrauch schützen. In Österreich endete die Übergangsfrist für bestehende Anbieter Ende Dezember 2025.
+### 25
+Die FMA
+### 26
+Die Finanzmarktaufsicht (FMA) erteilt in Österreich die MiCA-Lizenzen und beaufsichtigt Kryptoplattformen. In ihrer Unternehmensdatenbank können Sie prüfen, ob ein Anbieter seine Dienste in Österreich anbieten darf. Beachten Sie: Eine MiCA-Lizenz deckt nicht alles ab, was eine Plattform anbietet. Lending, Borrowing und viele Staking-Produkte fallen oft nicht unter MiCA, wie die FMA selbst warnt.
+### 27
+Steuern auf Krypto
+### 28
+Seit dem 1. März 2022 zählen Einkünfte aus Krypto in Österreich zu den Einkünften aus Kapitalvermögen und werden mit einem besonderen Pauschalsatz von 27,5 % besteuert. Das gilt für Krypto, die nach dem 28. Februar 2021 gekauft wurde. Anders als in Deutschland gibt es keine Haltefrist, nach der Gewinne steuerfrei werden, und auch keine Freigrenze von 1.000 € — die einzige kleine Schwelle ist eine allgemeine Grenze von 22 € für Kapitaleinkünfte in der Steuererklärung.
+### 29
+Was zählt als Verkauf?
+### 30
+Krypto gegen Euro oder eine andere offizielle Währung verkaufen;
+### 31
+mit Krypto ein Produkt oder eine Dienstleistung bezahlen.
+### 32
+Der Tausch einer Krypto gegen eine andere ist in Österreich kein Verkauf: In diesem Moment fällt keine Steuer an, und Ihre ursprünglichen Anschaffungskosten gehen auf die neuen Coins über. Der Gewinn ist der Verkaufspreis minus dem, was Sie bezahlt haben; Österreich nutzt einen gleitenden Durchschnittspreis pro Wallet.
+### 33
+Alte Krypto von vor März 2021
+### 34
+Krypto, die Sie bis einschließlich 28. Februar 2021 gekauft haben, bleibt unter den alten Regeln. Nach diesen Regeln war ein privater Verkauf nur innerhalb eines Jahres nach dem Kauf steuerpflichtig, sodass der Verkauf solcher alter Coins heute in der Regel steuerfrei ist. Neue Coins, die Sie damit verdienen — durch Staking, einen Airdrop oder einen Hardfork — zählen aber als neue Krypto unter dem 27,5-%-Regime. Bewahren Sie den Nachweis Ihres Kaufdatums auf.
+### 35
+Staking, Lending und Mining
+### 36
+Belohnungen aus dem Verleihen Ihrer Krypto und aus Mining werden bei Erhalt besteuert, zum Wert in diesem Moment. Klassisches Staking — Coins sperren, um Transaktionen mit zu validieren — wird bei Erhalt nicht besteuert, aber die neuen Coins erhalten Anschaffungskosten von 0 €, sodass beim späteren Verkauf der volle Betrag besteuert wird. Vorsicht: Ein Produkt namens „Staking", das in Wahrheit Lending ist, wird bei Erhalt besteuert; die Bezeichnung entscheidet nicht.
+### 37
+Verluste
+### 38
+Verluste aus Krypto lassen sich mit anderen gleichartig besteuerten Kapitaleinkünften desselben Jahres verrechnen — zum Beispiel Dividenden oder Aktiengewinnen —, aber nicht mit Gehalt oder Sparzinsen und nicht in einem späteren Jahr. Eine österreichische Plattform verrechnet Verluste innerhalb Ihrer Krypto automatisch; die Verrechnung mit Aktien oder ausländischen Einkünften ist nur über die Steuererklärung möglich.
+### 39
+Rechner: Wie viel Steuer auf Ihren Gewinn?
+### 40
+Eine vereinfachte Schätzung für 2026. Beträge in Euro eingeben.
+### 41
+[1]Dieses Jahr realisierte Krypto-Gewinne[/1][2/]
+### 42
+[1]Dieses Jahr realisierte Krypto-Verluste[/1][2/]
+### 43
+[1]Andere Kapitalgewinne dieses Jahr (z. B. Aktien)[/1][2/]
+### 44
+[1]Steuerpflichtig[/1][2]—[/2]
+### 45
+[1]Steuersatz[/1][2]27,5 %[/2]
+### 46
+[1]Geschätzte Steuer[/1][2]—[/2]
+### 47
+[1]Sie behalten[/1][2]—[/2]
+### 48
+Grün: was Sie behalten. Rot: die Steuer. Beispielbeträge sind eingetragen. Das ist eine Schätzung, keine Steuerberatung.
+### 49
+Steuererklärung und Meldungen
+### 50
+[1]Österreichische Plattformen behalten die Steuer ein.[/1] Seit 2024 ziehen österreichische Anbieter die 27,5 % selbst ab (KESt). Für die meisten Privatanleger ist die Steuer damit erledigt; Sie müssen sie nicht noch einmal erklären.
+### 51
+[1]Ausländische Plattformen: selbst erklären.[/1] Wurde keine österreichische Steuer einbehalten — typisch bei ausländischen Börsen oder der eigenen Wallet —, erklären Sie die Einkünfte in der Beilage E 1kv Ihrer Steuererklärung: auf Papier bis 30. April, über FinanzOnline bis 30. Juni des Folgejahres.
+### 52
+[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Österreich dem Krypto-Meldepflichtgesetz, melden Plattformen ab 2026 die Transaktionen ihrer Kunden. Die ersten Meldungen, über 2026, sind bis 31. Juli 2027 fällig.
+### 53
+[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis — besonders für Krypto, die vor März 2021 gekauft wurde.
+### 54
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
+### 55
+Quellen
+### 56
+[1]Bundesministerium für Finanzen – steuerliche Behandlung von Kryptowährungen[/1]
+### 57
+[1]FMA – MiCA-Lizenzen und Aufsicht[/1]
+### 58
+[1]FMA – welche Krypto-Produkte reguliert sind[/1]
+### 59
+[1]USP.gv.at – Einkommensteuererklärung und Beilage E 1kv[/1]
+### 60
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+### 61
+Kurz gesagt
+### 62
+Gewinne mit 27,5 % besteuert, keine steuerfreie Haltefrist.
+### 63
+Tausch Krypto gegen Krypto wird nicht besteuert.
+### 64
+Vor März 2021 gekauft? Alte Regeln, heute in der Regel steuerfrei.
+### 65
+Österreichische Plattformen behalten die Steuer ein, ausländische nicht.
+### 66
+Wählen Sie eine Plattform mit MiCA-Lizenz.

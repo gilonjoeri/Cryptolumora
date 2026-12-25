@@ -109,26 +109,32 @@ Italie
 ### 54
 [1]En savoir plus (en anglais)[/1]
 ### 55
-Vous vivez dans un autre pays ? Renseignez-vous auprès de votre administration fiscale ou demandez à un conseiller fiscal. Vous pouvez choisir votre pays en haut de chaque page.
+Autriche
 ### 56
-Cette explication est une information générale fondée sur les règles connues en décembre 2026. Les règles et les dates peuvent encore changer.
+27,5 % sur les plus-values, sans période de détention exonérée
 ### 57
-Sources
+[1]En savoir plus (en anglais)[/1]
 ### 58
-[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
+Vous vivez dans un autre pays ? Renseignez-vous auprès de votre administration fiscale ou demandez à un conseiller fiscal. Vous pouvez choisir votre pays en haut de chaque page.
 ### 59
-[1]EUR-Lex – Règlement (UE) 2023/1114 (MiCA)[/1]
+Cette explication est une information générale fondée sur les règles connues en décembre 2026. Les règles et les dates peuvent encore changer.
 ### 60
-[1]Commission européenne – DAC8 et transparence fiscale[/1]
+Sources
 ### 61
-En bref
+[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
 ### 62
-MiCA s'applique dans toute l'UE.
+[1]EUR-Lex – Règlement (UE) 2023/1114 (MiCA)[/1]
 ### 63
-N'utilisez que des plateformes agréées.
+[1]Commission européenne – DAC8 et transparence fiscale[/1]
 ### 64
-Consultez le registre de l'ESMA.
+En bref
 ### 65
-Le fisc reçoit vos données.
+MiCA s'applique dans toute l'UE.
 ### 66
+N'utilisez que des plateformes agréées.
+### 67
+Consultez le registre de l'ESMA.
+### 68
+Le fisc reçoit vos données.
+### 69
 La fiscalité varie selon les pays.

@@ -1,6 +1,6 @@
 # Landvarianten voor de startpagina (kaart 'per land' en rekentool-kaart), per taal.
 ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M14 4v16"/></svg>'
-C7 = ["BE", "NL", "FR", "ES", "DE", "IT", "EU"]
+C7 = ["BE", "NL", "FR", "ES", "DE", "IT", "AT", "EU"]
 
 CARD = {
  "en": {
@@ -10,6 +10,7 @@ CARD = {
   "ES": ("Crypto in Spain and taxes", "In Spain crypto gains are taxed at 19 to 30%, even when you swap one coin for another. How it works, with a calculator.", "Read the Spanish guide"),
   "DE": ("Crypto in Germany and taxes", "In Germany crypto sold after more than a year is tax-free; within a year, gains above the €1,000 limit are taxed. How it works, with a calculator.", "Read the German guide"),
   "IT": ("Crypto in Italy and the 33% tax", "Since 2026 Italy taxes crypto gains at 33%, with no exemption. How it works, with a calculator and what to declare.", "Read the Italian guide"),
+  "AT": ("Crypto in Austria and the 27.5% tax", "In Austria gains are taxed at a flat 27.5%, with no tax-free holding period like in Germany. How it works, with a calculator.", "Read the Austrian guide"),
   "EU": ("Crypto rules in Europe", "MiCA, DAC8 and the travel rule: the EU rules that protect you and what tax authorities can see, wherever you live.", "Read the European guide"),
  },
  "nl": {
@@ -19,6 +20,7 @@ CARD = {
   "ES": ("Crypto in Spanje en belastingen", "In Spanje betaal je 19 tot 30% op cryptowinst, ook als je de ene munt voor de andere ruilt. Zo werkt het, met een rekentool.", "Lees de Spaanse gids"),
   "DE": ("Crypto in Duitsland en belastingen", "In Duitsland is crypto na meer dan een jaar belastingvrij; binnen een jaar betaal je belasting zodra je winst 1.000 € bereikt. Zo werkt het, met een rekentool.", "Lees de Duitse gids"),
   "IT": ("Crypto in Italië en de 33%-belasting", "Sinds 2026 belast Italië cryptowinst aan 33%, zonder vrijstelling. Zo werkt het, met een rekentool en wat je moet aangeven.", "Lees de Italiaanse gids"),
+  "AT": ("Crypto in Oostenrijk en de belasting van 27,5%", "In Oostenrijk betaal je een vast tarief van 27,5% op winst, zonder belastingvrije houdperiode zoals in Duitsland. Zo werkt het, met een rekentool.", "Lees de Oostenrijkse gids"),
   "EU": ("Cryptoregels in Europa", "MiCA, DAC8 en de travel rule: de Europese regels die je beschermen en wat de fiscus ziet, waar je ook woont.", "Lees de Europese gids"),
  },
  "fr": {
@@ -28,6 +30,7 @@ CARD = {
   "ES": ("La crypto en Espagne et la fiscalité", "En Espagne, les gains crypto sont taxés de 19 à 30 %, même lors d'un échange entre cryptos. Comment ça marche, avec un calculateur.", "Lire le guide espagnol"),
   "DE": ("La crypto en Allemagne et la fiscalité", "En Allemagne, les cryptos vendues après plus d'un an sont exonérées ; avant un an, les gains sont taxés dès 1 000 €. Comment ça marche, avec un calculateur.", "Lire le guide allemand"),
   "IT": ("La crypto en Italie et la taxe de 33 %", "Depuis 2026, l'Italie taxe les plus-values crypto à 33 %, sans exonération. Comment ça marche, avec un calculateur et ce qu'il faut déclarer.", "Lire le guide italien"),
+  "AT": ("La crypto en Autriche et la taxe de 27,5 %", "En Autriche, les gains sont taxés à 27,5 %, sans période de détention exonérée comme en Allemagne. Comment ça marche, avec un calculateur.", "Lire le guide autrichien"),
   "EU": ("Les règles crypto en Europe", "MiCA, DAC8 et la règle de voyage : les règles européennes qui vous protègent et ce que voit le fisc, où que vous viviez.", "Lire le guide européen"),
  },
  "es": {
@@ -37,6 +40,7 @@ CARD = {
   "ES": ("Cripto en España e impuestos", "En España, las ganancias cripto tributan del 19 al 30 %, incluso al cambiar una moneda por otra. Cómo funciona, con calculadora.", "Leer la guía de España"),
   "DE": ("Cripto en Alemania e impuestos", "En Alemania, la cripto vendida tras más de un año está exenta; antes de un año, las ganancias tributan si llegan a 1.000 €. Cómo funciona, con calculadora.", "Leer la guía de Alemania"),
   "IT": ("Cripto en Italia y el impuesto del 33 %", "Desde 2026, Italia grava las ganancias cripto al 33 %, sin exención. Cómo funciona, con calculadora y qué declarar.", "Leer la guía de Italia"),
+  "AT": ("Cripto en Austria y el impuesto del 27,5 %", "En Austria las ganancias tributan al 27,5 %, sin periodo de tenencia exento como en Alemania. Cómo funciona, con calculadora.", "Leer la guía de Austria"),
   "EU": ("Normas cripto en Europa", "MiCA, DAC8 y la regla de viaje: las normas europeas que te protegen y lo que ve Hacienda, vivas donde vivas.", "Leer la guía europea"),
  },
  "de": {
@@ -46,6 +50,7 @@ CARD = {
   "ES": ("Krypto in Spanien und Steuern", "In Spanien werden Krypto-Gewinne mit 19 bis 30 % besteuert, auch beim Tausch einer Coin gegen eine andere. So funktioniert es, mit Rechner.", "Zum Spanien-Ratgeber"),
   "DE": ("Krypto in Deutschland und Steuern", "Nach mehr als einem Jahr Haltedauer sind Krypto-Gewinne steuerfrei; davor gilt die Freigrenze von 1.000 €. So funktioniert es, mit Rechner und Infos zur geplanten Reform.", "Zum Deutschland-Ratgeber"),
   "IT": ("Krypto in Italien und die 33-%-Steuer", "Seit 2026 besteuert Italien Krypto-Gewinne mit 33 %, ohne Freibetrag. So funktioniert es, mit Rechner und Meldepflichten.", "Zum Italien-Ratgeber"),
+  "AT": ("Krypto in Österreich und die 27,5-%-Steuer", "In Österreich werden Gewinne pauschal mit 27,5 % besteuert, ohne steuerfreie Haltefrist wie in Deutschland. So funktioniert es, mit Rechner.", "Zum Österreich-Ratgeber"),
   "EU": ("Krypto-Regeln in Europa", "MiCA, DAC8 und Travel Rule: die EU-Regeln, die Sie schützen, und was das Finanzamt sieht, egal wo Sie wohnen.", "Zum Europa-Ratgeber"),
  },
  "it": {
@@ -55,6 +60,7 @@ CARD = {
   "ES": ("Cripto in Spagna e tasse", "In Spagna i guadagni cripto sono tassati dal 19 al 30%, anche quando scambi una moneta con un'altra. Come funziona, con calcolatore.", "Leggi la guida sulla Spagna"),
   "DE": ("Cripto in Germania e tasse", "In Germania le cripto vendute dopo più di un anno sono esenti; entro un anno i guadagni si tassano se arrivano a 1.000 €. Come funziona, con calcolatore.", "Leggi la guida sulla Germania"),
   "IT": ("Cripto in Italia e imposta del 33%", "Dal 2026 l'Italia tassa le plusvalenze cripto al 33%, senza franchigia. Come funziona, con calcolatore e cosa dichiarare.", "Leggi la guida sull'Italia"),
+  "AT": ("Cripto in Austria e imposta del 27,5%", "In Austria i guadagni sono tassati al 27,5%, senza periodo di detenzione esente come in Germania. Come funziona, con calcolatore.", "Leggi la guida sull'Austria"),
   "EU": ("Regole cripto in Europa", "MiCA, DAC8 e travel rule: le regole europee che ti proteggono e cosa vede il fisco, ovunque tu viva.", "Leggi la guida europea"),
  },
 }
@@ -65,6 +71,7 @@ TOOL = {
         "ES": ("Crypto tax calculator", "Estimate the tax on your crypto gains in the savings base."),
         "DE": ("Holding period calculator", "See which gains are tax-free and what you pay on short-term gains."),
         "IT": ("33% tax calculator", "Estimate the substitute tax on your crypto gains."),
+        "AT": ("27.5% tax calculator", "Estimate the Austrian tax on your crypto gains after losses."),
         "EU": ("European rules", "What MiCA and DAC8 mean for you, wherever you live.")},
  "nl": {"BE": ("Meerwaardebelasting berekenen", "Schat hoeveel van je cryptowinst onder de Belgische belasting van 10% valt."),
         "NL": ("Box 3 berekenen", "Schat je box 3-heffing over crypto en andere beleggingen."),
@@ -72,6 +79,7 @@ TOOL = {
         "ES": ("Belasting berekenen", "Schat de Spaanse belasting op je cryptowinst."),
         "DE": ("Houdperiode berekenen", "Zie welke winst belastingvrij is en wat je betaalt op korte termijn."),
         "IT": ("33%-belasting berekenen", "Schat de Italiaanse belasting op je cryptowinst."),
+        "AT": ("27,5%-belasting berekenen", "Schat de Oostenrijkse belasting op je cryptowinst na verliezen."),
         "EU": ("Europese regels", "Wat MiCA en DAC8 voor jou betekenen, waar je ook woont.")},
  "fr": {"BE": ("Calculateur de taxe sur les plus-values", "Estimez la part de vos gains crypto soumise à la taxe belge de 10 %."),
         "NL": ("Calculateur box 3", "Estimez votre impôt box 3 sur la crypto et vos autres placements."),
@@ -79,6 +87,7 @@ TOOL = {
         "ES": ("Calculateur d'impôt espagnol", "Estimez l'impôt sur vos gains crypto dans la base de l'épargne."),
         "DE": ("Calculateur de durée de détention", "Voyez quels gains sont exonérés et ce que vous payez à court terme."),
         "IT": ("Calculateur de la taxe de 33 %", "Estimez l'impôt italien sur vos plus-values crypto."),
+        "AT": ("Calculateur de la taxe de 27,5 %", "Estimez l'impôt autrichien sur vos gains crypto après pertes."),
         "EU": ("Règles européennes", "Ce que MiCA et DAC8 signifient pour vous, où que vous viviez.")},
  "es": {"BE": ("Calculadora del impuesto belga", "Calcula qué parte de tus ganancias cripto paga el impuesto belga del 10 %."),
         "NL": ("Calculadora del box 3", "Calcula tu impuesto del box 3 sobre cripto y otras inversiones."),
@@ -86,6 +95,7 @@ TOOL = {
         "ES": ("Calculadora de impuestos cripto", "Calcula el impuesto de tus ganancias cripto en la base del ahorro."),
         "DE": ("Calculadora del periodo de tenencia", "Mira qué ganancias están exentas y qué pagas a corto plazo."),
         "IT": ("Calculadora del impuesto del 33 %", "Calcula el impuesto italiano sobre tus ganancias cripto."),
+        "AT": ("Calculadora del impuesto del 27,5 %", "Calcula el impuesto austriaco sobre tus ganancias cripto tras las pérdidas."),
         "EU": ("Normas europeas", "Qué significan MiCA y DAC8 para ti, vivas donde vivas.")},
  "de": {"BE": ("Rechner für die belgische Steuer", "Schätzen Sie, wie viel Ihres Krypto-Gewinns unter die belgische 10-%-Steuer fällt."),
         "NL": ("Box-3-Rechner", "Schätzen Sie Ihre Box-3-Steuer auf Krypto und andere Anlagen."),
@@ -93,6 +103,7 @@ TOOL = {
         "ES": ("Rechner für die spanische Steuer", "Schätzen Sie die Steuer auf Ihre Krypto-Gewinne in Spanien."),
         "DE": ("Haltefrist-Rechner", "Sehen Sie, welche Gewinne steuerfrei sind und was Sie bei kurzer Haltedauer zahlen."),
         "IT": ("Rechner für die 33-%-Steuer", "Schätzen Sie die italienische Steuer auf Ihre Krypto-Gewinne."),
+        "AT": ("Rechner für die 27,5-%-Steuer", "Schätzen Sie die österreichische Steuer auf Ihre Krypto-Gewinne nach Verlusten."),
         "EU": ("Europäische Regeln", "Was MiCA und DAC8 für Sie bedeuten, egal wo Sie wohnen.")},
  "it": {"BE": ("Calcolatore della tassa belga", "Stima quanta parte del guadagno cripto rientra nella tassa belga del 10%."),
         "NL": ("Calcolatore box 3", "Stima l'imposta del box 3 su cripto e altri investimenti."),
@@ -100,6 +111,7 @@ TOOL = {
         "ES": ("Calcolatore della tassa spagnola", "Stima l'imposta spagnola sui guadagni cripto."),
         "DE": ("Calcolatore del periodo di detenzione", "Vedi quali guadagni sono esenti e quanto paghi a breve termine."),
         "IT": ("Calcolatore dell'imposta del 33%", "Stima l'imposta sostitutiva sulle plusvalenze cripto."),
+        "AT": ("Calcolatore dell'imposta del 27,5%", "Stima l'imposta austriaca sui tuoi guadagni cripto dopo le perdite."),
         "EU": ("Regole europee", "Cosa significano MiCA e DAC8 per te, ovunque tu viva.")},
 }
 

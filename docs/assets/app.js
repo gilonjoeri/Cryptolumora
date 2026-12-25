@@ -23,10 +23,10 @@ window.CB = window.CB || {};
     try { localStorage.setItem('cb-lang', a.dataset.setlang); } catch (e) {}
   }));
 
-  /* ====== Land (BE, NL, FR, ES, DE, IT of EU = ander land) ======
+  /* ====== Land (BE, NL, FR, ES, DE, IT, AT of EU = ander land) ======
      Het land wordt in de kop van elke pagina gekozen (eigen keuze > tijdzone > taalregio).
      CSS toont of verbergt blokken met data-only="BE NL ..." op basis van html[data-country]. */
-  const COUNTRIES = ['BE', 'NL', 'FR', 'ES', 'DE', 'IT', 'EU'];
+  const COUNTRIES = ['BE', 'NL', 'FR', 'ES', 'DE', 'IT', 'AT', 'EU'];
   CB.country = document.documentElement.dataset.country || 'EU';
   CB.forMe = item => !item.land || String(item.land).split(/\s+/).includes(CB.country);
   CB.setCountry = c => {
@@ -245,6 +245,7 @@ window.CB = window.CB || {};
     ES: CB.L('Spanje', 'Spain', 'Espagne', 'España', 'Spanien', 'Spagna'),
     DE: CB.L('Duitsland', 'Germany', 'Allemagne', 'Alemania', 'Deutschland', 'Germania'),
     IT: CB.L('Italië', 'Italy', 'Italie', 'Italia', 'Italien', 'Italia'),
+    AT: CB.L('Oostenrijk', 'Austria', 'Autriche', 'Austria', 'Österreich', 'Austria'),
     EU: CB.L('Europa', 'Europe', 'Europe', 'Europa', 'Europa', 'Europa')
   })[c] || c;
   CB.slug = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);

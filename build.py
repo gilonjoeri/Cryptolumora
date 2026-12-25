@@ -3,7 +3,7 @@
 Kop, menu, taal- en landkeuze en voettekst worden rond elke pagina uit src/pages/<taal>/ geplakt.
 
 Landspecifieke inhoud: elk element met data-only="BE NL ..." is alleen zichtbaar voor die landen
-(BE, NL, FR, ES, DE, IT of EU = elk ander land). Het land wordt in de kop gekozen: eigen keuze > tijdzone > taalregio.
+(BE, NL, FR, ES, DE, IT, AT of EU = elk ander land). Het land wordt in de kop gekozen: eigen keuze > tijdzone > taalregio.
 
 Macro's in de pagina's (worden bij het bouwen ingevuld, per land):
   {{reg}}             naam van de toezichthouder (FSMA, AFM, AMF, CNMV of 'je nationale toezichthouder')
@@ -31,7 +31,7 @@ LANGS = ["en", "nl", "fr", "es", "de", "it"]
 DIRS = {"en": "", "nl": "nl/", "fr": "fr/", "es": "es/", "de": "de/", "it": "it/"}
 LANGNAME = {"en": "English", "nl": "Nederlands", "fr": "Français", "es": "Español", "de": "Deutsch", "it": "Italiano"}
 OGLOC = {"en": "en_GB", "nl": "nl_BE", "fr": "fr_FR", "es": "es_ES", "de": "de_DE", "it": "it_IT"}
-COUNTRIES = ["BE", "NL", "FR", "ES", "DE", "IT", "EU"]
+COUNTRIES = ["BE", "NL", "FR", "ES", "DE", "IT", "AT", "EU"]
 
 LOGO = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1652f0"/>'
         '<path d="M18 13 4 8v12l14-5z" fill="#fdda24" opacity=".85"/><path d="M22 13l14-5v12l-14-5z" fill="#fdda24" opacity=".85"/>'
@@ -43,30 +43,30 @@ WORDMARK = '<span>Crypto<b>Lumora</b></span>'
 
 # Landnamen en 'in <land>' per taal
 CN = {
-    "en": {"BE": "Belgium", "NL": "the Netherlands", "FR": "France", "ES": "Spain", "DE": "Germany", "IT": "Italy", "EU": "Europe"},
-    "nl": {"BE": "België", "NL": "Nederland", "FR": "Frankrijk", "ES": "Spanje", "DE": "Duitsland", "IT": "Italië", "EU": "Europa"},
-    "fr": {"BE": "Belgique", "NL": "Pays-Bas", "FR": "France", "ES": "Espagne", "DE": "Allemagne", "IT": "Italie", "EU": "Europe"},
-    "es": {"BE": "Bélgica", "NL": "Países Bajos", "FR": "Francia", "ES": "España", "DE": "Alemania", "IT": "Italia", "EU": "Europa"},
-    "de": {"BE": "Belgien", "NL": "Niederlande", "FR": "Frankreich", "ES": "Spanien", "DE": "Deutschland", "IT": "Italien", "EU": "Europa"},
-    "it": {"BE": "Belgio", "NL": "Paesi Bassi", "FR": "Francia", "ES": "Spagna", "DE": "Germania", "IT": "Italia", "EU": "Europa"},
+    "en": {"BE": "Belgium", "NL": "the Netherlands", "FR": "France", "ES": "Spain", "DE": "Germany", "IT": "Italy", "AT": "Austria", "EU": "Europe"},
+    "nl": {"BE": "België", "NL": "Nederland", "FR": "Frankrijk", "ES": "Spanje", "DE": "Duitsland", "IT": "Italië", "AT": "Oostenrijk", "EU": "Europa"},
+    "fr": {"BE": "Belgique", "NL": "Pays-Bas", "FR": "France", "ES": "Espagne", "DE": "Allemagne", "IT": "Italie", "AT": "Autriche", "EU": "Europe"},
+    "es": {"BE": "Bélgica", "NL": "Países Bajos", "FR": "Francia", "ES": "España", "DE": "Alemania", "IT": "Italia", "AT": "Austria", "EU": "Europa"},
+    "de": {"BE": "Belgien", "NL": "Niederlande", "FR": "Frankreich", "ES": "Spanien", "DE": "Deutschland", "IT": "Italien", "AT": "Österreich", "EU": "Europa"},
+    "it": {"BE": "Belgio", "NL": "Paesi Bassi", "FR": "Francia", "ES": "Spagna", "DE": "Germania", "IT": "Italia", "AT": "Austria", "EU": "Europa"},
 }
 CN_SHORT = {  # in het keuzemenu
-    "en": {"BE": "Belgium", "NL": "Netherlands", "FR": "France", "ES": "Spain", "DE": "Germany", "IT": "Italy", "EU": "Other country"},
-    "nl": {"BE": "België", "NL": "Nederland", "FR": "Frankrijk", "ES": "Spanje", "DE": "Duitsland", "IT": "Italië", "EU": "Ander land"},
-    "fr": {"BE": "Belgique", "NL": "Pays-Bas", "FR": "France", "ES": "Espagne", "DE": "Allemagne", "IT": "Italie", "EU": "Autre pays"},
-    "es": {"BE": "Bélgica", "NL": "Países Bajos", "FR": "Francia", "ES": "España", "DE": "Alemania", "IT": "Italia", "EU": "Otro país"},
-    "de": {"BE": "Belgien", "NL": "Niederlande", "FR": "Frankreich", "ES": "Spanien", "DE": "Deutschland", "IT": "Italien", "EU": "Anderes Land"},
-    "it": {"BE": "Belgio", "NL": "Paesi Bassi", "FR": "Francia", "ES": "Spagna", "DE": "Germania", "IT": "Italia", "EU": "Altro paese"},
+    "en": {"BE": "Belgium", "NL": "Netherlands", "FR": "France", "ES": "Spain", "DE": "Germany", "IT": "Italy", "AT": "Austria", "EU": "Other country"},
+    "nl": {"BE": "België", "NL": "Nederland", "FR": "Frankrijk", "ES": "Spanje", "DE": "Duitsland", "IT": "Italië", "AT": "Oostenrijk", "EU": "Ander land"},
+    "fr": {"BE": "Belgique", "NL": "Pays-Bas", "FR": "France", "ES": "Espagne", "DE": "Allemagne", "IT": "Italie", "AT": "Autriche", "EU": "Autre pays"},
+    "es": {"BE": "Bélgica", "NL": "Países Bajos", "FR": "Francia", "ES": "España", "DE": "Alemania", "IT": "Italia", "AT": "Austria", "EU": "Otro país"},
+    "de": {"BE": "Belgien", "NL": "Niederlande", "FR": "Frankreich", "ES": "Spanien", "DE": "Deutschland", "IT": "Italien", "AT": "Österreich", "EU": "Anderes Land"},
+    "it": {"BE": "Belgio", "NL": "Paesi Bassi", "FR": "Francia", "ES": "Spagna", "DE": "Germania", "IT": "Italia", "AT": "Austria", "EU": "Altro paese"},
 }
 IN = {
-    "en": {"BE": "in Belgium", "NL": "in the Netherlands", "FR": "in France", "ES": "in Spain", "DE": "in Germany", "IT": "in Italy", "EU": "in Europe"},
-    "nl": {"BE": "in België", "NL": "in Nederland", "FR": "in Frankrijk", "ES": "in Spanje", "DE": "in Duitsland", "IT": "in Italië", "EU": "in Europa"},
-    "fr": {"BE": "en Belgique", "NL": "aux Pays-Bas", "FR": "en France", "ES": "en Espagne", "DE": "en Allemagne", "IT": "en Italie", "EU": "en Europe"},
-    "es": {"BE": "en Bélgica", "NL": "en los Países Bajos", "FR": "en Francia", "ES": "en España", "DE": "en Alemania", "IT": "en Italia", "EU": "en Europa"},
-    "de": {"BE": "in Belgien", "NL": "in den Niederlanden", "FR": "in Frankreich", "ES": "in Spanien", "DE": "in Deutschland", "IT": "in Italien", "EU": "in Europa"},
-    "it": {"BE": "in Belgio", "NL": "nei Paesi Bassi", "FR": "in Francia", "ES": "in Spagna", "DE": "in Germania", "IT": "in Italia", "EU": "in Europa"},
+    "en": {"BE": "in Belgium", "NL": "in the Netherlands", "FR": "in France", "ES": "in Spain", "DE": "in Germany", "IT": "in Italy", "AT": "in Austria", "EU": "in Europe"},
+    "nl": {"BE": "in België", "NL": "in Nederland", "FR": "in Frankrijk", "ES": "in Spanje", "DE": "in Duitsland", "IT": "in Italië", "AT": "in Oostenrijk", "EU": "in Europa"},
+    "fr": {"BE": "en Belgique", "NL": "aux Pays-Bas", "FR": "en France", "ES": "en Espagne", "DE": "en Allemagne", "IT": "en Italie", "AT": "en Autriche", "EU": "en Europe"},
+    "es": {"BE": "en Bélgica", "NL": "en los Países Bajos", "FR": "en Francia", "ES": "en España", "DE": "en Alemania", "IT": "en Italia", "AT": "en Austria", "EU": "en Europa"},
+    "de": {"BE": "in Belgien", "NL": "in den Niederlanden", "FR": "in Frankreich", "ES": "in Spanien", "DE": "in Deutschland", "IT": "in Italien", "AT": "in Österreich", "EU": "in Europa"},
+    "it": {"BE": "in Belgio", "NL": "nei Paesi Bassi", "FR": "in Francia", "ES": "in Spagna", "DE": "in Germania", "IT": "in Italia", "AT": "in Austria", "EU": "in Europa"},
 }
-REG = {"BE": "FSMA", "NL": "AFM", "FR": "AMF", "ES": "CNMV", "DE": "BaFin", "IT": "CONSOB",
+REG = {"BE": "FSMA", "NL": "AFM", "FR": "AMF", "ES": "CNMV", "DE": "BaFin", "IT": "CONSOB", "AT": "FMA",
        "EU": {"en": "your national regulator", "nl": "je nationale toezichthouder", "fr": "votre autorité nationale", "es": "tu supervisor nacional",
               "de": "Ihrer nationalen Aufsichtsbehörde", "it": "la tua autorità nazionale"}}
 
@@ -281,6 +281,9 @@ NEWGUIDES = [
     P("g-IT", ["tools.js"], hot=True,
       en=M("italy.html", "Crypto in Italy: rules and the 33% tax 2026 | CryptoLumora", "Crypto in Italy: buying safely, MiCA, CONSOB and the Bank of Italy, the 33% tax on crypto gains since 2026 and what to declare.", "Guide to crypto for people in Italy: CONSOB supervision, MiCA, the 33% substitute tax with a calculator and the RW and RT sections."),
       it=M("italia.html", "Cripto in Italia: regole e tassa del 33% nel 2026 | CryptoLumora", "Cripto in Italia: comprare in sicurezza, MiCA, CONSOB e Banca d'Italia, l'imposta del 33% sulle plusvalenze dal 2026 e cosa dichiarare.", "Guida alle cripto per chi vive in Italia: vigilanza CONSOB, MiCA, imposta sostitutiva del 33% con calcolatore e quadri RW e RT.")),
+    P("g-AT", ["tools.js"], hot=True,
+      en=M("austria.html", "Crypto in Austria: rules and the 27.5% tax 2026 | CryptoLumora", "Crypto in Austria: buying safely, MiCA and the FMA, the flat 27.5% tax on gains with no tax-free holding period, and what to declare.", "Guide to crypto for people in Austria: FMA supervision, MiCA, the 27.5% special tax rate with a calculator and annex E 1kv."),
+      de=M("oesterreich.html", "Krypto in Österreich: Regeln und 27,5 % Steuer 2026 | CryptoLumora", "Krypto in Österreich: sicher kaufen, MiCA und FMA, die pauschale Steuer von 27,5 % auf Gewinne ohne steuerfreie Haltefrist und was Sie erklären müssen.", "Ratgeber zu Krypto für Menschen in Österreich: FMA-Aufsicht, MiCA, der besondere Steuersatz von 27,5 % mit Rechner und Beilage E 1kv."))
 ]
 for _p in PAGES:
     _p.update(EXTRA.get(_p["key"], {}))
@@ -377,9 +380,9 @@ def early_script(p, lang):
             "try{var t=ls&&(ls.getItem('cb-theme')||sessionStorage.getItem('cb-theme'));if(t){d.setAttribute('data-cb',t);d.style.setProperty('color-scheme',t,'important')}}catch(e){}"
             # land: eigen keuze > tijdzone > regio van de browsertaal > EU
             "var C=null;try{C=ls&&ls.getItem('cb-country')}catch(e){}"
-            "if(!/^(BE|NL|FR|ES|DE|IT|EU)$/.test(C||'')){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}"
-            "C={'Europe/Brussels':'BE','Europe/Amsterdam':'NL','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Rome':'IT'}[z]||'';"
-            "if(!C){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!C;i++){var r=(String(L[i]).split('-')[1]||'').toUpperCase();if(/^(BE|NL|FR|ES|DE|IT)$/.test(r))C=r}}"
+            "if(!/^(BE|NL|FR|ES|DE|IT|AT|EU)$/.test(C||'')){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}"
+            "C={'Europe/Brussels':'BE','Europe/Amsterdam':'NL','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Rome':'IT','Europe/Vienna':'AT'}[z]||'';"
+            "if(!C){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!C;i++){var r=(String(L[i]).split('-')[1]||'').toUpperCase();if(/^(BE|NL|FR|ES|DE|IT|AT)$/.test(r))C=r}}"
             "C=C||'EU'}d.setAttribute('data-country',C);"
             # taal: eigen keuze > browsertaal; zoekrobots worden niet doorgestuurd
             "var ua=navigator.userAgent||'';if(/bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|headless|preview/i.test(ua))return;"
@@ -469,7 +472,7 @@ def header(p, lang):
             nav.append(f'<a href="{BY[k][lang]["file"]}"{cur}>{n}</a>')
     risks = BY["risks"][lang]["file"] if p["key"] in BY and lang in p else BY["risks"][lang]["file"]
     return f"""<a class="sr" href="#main">{tx['skip']}</a>
-<div class="risk"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT EU">{tx['risk']}</span> <a href="{risks}">{tx['riskl']}</a></div>
+<div class="risk"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT AT EU">{tx['risk']}</span> <a href="{risks}">{tx['riskl']}</a></div>
 <header class="top"><div class="wrap">
 <a class="logo" href="index.html" aria-label="{BRAND}, {tx['home']}"><img class="lg-l" src="{pre}assets/logo-light.png" alt="" width="218" height="34"><img class="lg-d" src="{pre}assets/logo-dark.png" alt="" width="218" height="34"></a>
 <nav class="nav" id="nav" aria-label="Menu">
@@ -506,7 +509,7 @@ def footer(p, lang):
 {''.join(cols)}
 </div>
 <div class="legal">
-<p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
+<p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT AT EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
 <p>{tx['l3']}</p>
 <p>&copy; 2026 {BRAND} &middot; {DOMAIN}</p>
 </div>
@@ -541,7 +544,7 @@ def build():
     news_lastmod = m.group(1) if m else "2026-12-22"
     for p, lang in urls:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url_of(p, l)}"/>' for l in langs_of(p))
-        lastmod = news_lastmod if p["key"] == "news" else "2026-12-22"
+        lastmod = news_lastmod if p["key"] == "news" else ("2026-12-25" if p["key"] in ("g-AT", "g-EU") else "2026-12-22")
         sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>{lastmod}</lastmod>{alts}</url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")

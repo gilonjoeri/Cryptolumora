@@ -109,26 +109,32 @@ Italia
 ### 54
 [1]Más información (en inglés)[/1]
 ### 55
-¿Vives en otro país? Consulta las normas con tu administración tributaria o pregunta a un asesor fiscal. Puedes elegir tu país en la parte superior de cada página.
+Austria
 ### 56
-Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Las normas y las fechas aún pueden cambiar.
+27,5 % sobre las ganancias, sin periodo de tenencia exento
 ### 57
-Fuentes
+[1]Más información (en inglés)[/1]
 ### 58
-[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
+¿Vives en otro país? Consulta las normas con tu administración tributaria o pregunta a un asesor fiscal. Puedes elegir tu país en la parte superior de cada página.
 ### 59
-[1]EUR-Lex – Reglamento (UE) 2023/1114 (MiCA)[/1]
+Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Las normas y las fechas aún pueden cambiar.
 ### 60
-[1]Comisión Europea – DAC8 y transparencia fiscal[/1]
+Fuentes
 ### 61
-En resumen
+[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
 ### 62
-MiCA se aplica en toda la UE.
+[1]EUR-Lex – Reglamento (UE) 2023/1114 (MiCA)[/1]
 ### 63
-Usa solo plataformas con licencia.
+[1]Comisión Europea – DAC8 y transparencia fiscal[/1]
 ### 64
-Consulta el registro de ESMA.
+En resumen
 ### 65
-Hacienda recibe tus datos.
+MiCA se aplica en toda la UE.
 ### 66
+Usa solo plataformas con licencia.
+### 67
+Consulta el registro de ESMA.
+### 68
+Hacienda recibe tus datos.
+### 69
 Los impuestos varían según el país.

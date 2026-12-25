@@ -109,26 +109,32 @@ Italia
 ### 54
 [1]Approfondisci[/1]
 ### 55
-Vivi in un altro paese? Informati presso la tua amministrazione fiscale o chiedi a un consulente fiscale. Puoi scegliere il tuo paese in cima a ogni pagina.
+Austria
 ### 56
-Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Regole e date possono ancora cambiare.
+27,5% sulle plusvalenze, senza periodo di detenzione esente
 ### 57
-Fonti
+[1]Approfondisci (in inglese)[/1]
 ### 58
-[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
+Vivi in un altro paese? Informati presso la tua amministrazione fiscale o chiedi a un consulente fiscale. Puoi scegliere il tuo paese in cima a ogni pagina.
 ### 59
-[1]EUR-Lex – Regolamento (UE) 2023/1114 (MiCA)[/1]
+Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Regole e date possono ancora cambiare.
 ### 60
-[1]Commissione europea – DAC8 e trasparenza fiscale[/1]
+Fonti
 ### 61
-In breve
+[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
 ### 62
-MiCA vale in tutta l'UE.
+[1]EUR-Lex – Regolamento (UE) 2023/1114 (MiCA)[/1]
 ### 63
-Usa solo piattaforme autorizzate.
+[1]Commissione europea – DAC8 e trasparenza fiscale[/1]
 ### 64
-Controlla il registro dell'ESMA.
+In breve
 ### 65
-Il fisco riceve i tuoi dati.
+MiCA vale in tutta l'UE.
 ### 66
+Usa solo piattaforme autorizzate.
+### 67
+Controlla il registro dell'ESMA.
+### 68
+Il fisco riceve i tuoi dati.
+### 69
 Le tasse cambiano da paese a paese.

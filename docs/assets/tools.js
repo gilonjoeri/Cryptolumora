@@ -96,6 +96,18 @@
     bars(pv * (1 - r), pv * r);
   });
 
+  /* Oostenrijk 2026: bijzonder tarief 27,5% op gerealiseerde cryptowinst; verliezen alleen
+     verrekenbaar met gelijksoortig belaste kapitaalinkomsten in hetzelfde jaar. */
+  if ($('at-winst')) live(['at-winst', 'at-verlies', 'at-ander'], () => {
+    const winst = Math.max(0, num('at-winst')), verlies = Math.max(0, num('at-verlies')), ander = Math.max(0, num('at-ander'));
+    const bel = Math.max(0, winst + ander - verlies);
+    const taks = bel * 0.275;
+    $('at-belastbaar').textContent = eur0(bel);
+    $('at-taks').textContent = CB.eur(taks, { dec: 2 });
+    $('at-netto').textContent = eur0(Math.max(0, winst + ander - taks));
+    bars(Math.max(0, winst + ander - taks), taks);
+  });
+
   /* ---------- DCA-calculator ---------- */
   if ($('d-bedrag')) {
     const paths = {
