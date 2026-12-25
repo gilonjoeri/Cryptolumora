@@ -2,6 +2,7 @@
    Eigen samenvatting + bronnen. Geen koop- of verkoopadvies. */
 window.CB_DAG = {
   datum: "vrijdag 25 december 2026",
+  iso: "2026-12-25",
   titel: "Bitcoin stijgt naar ongeveer $49.300 maar blijft in extreme angst, handelsbestand VS–China verlengd en Butter-lek haalt ongeveer $3,2 miljoen weg",
   kort: "Bitcoin steeg vrijdagochtend vroeg ongeveer 4,8% tot ruwweg $49.300, terwijl het sentiment met 15 in extreme angst bleef. De Verenigde Staten en China verlengden hun handelsbestand tot 10 juli 2027, maar een lek via oude Butter Network-goedkeuringen haalde ongeveer $3,2 miljoen uit wallets weg. Crypto blijft risicovol: koersen kunnen sterk dalen en je kunt je inleg verliezen. Dit is informatie, geen beleggingsadvies.",
   cijfers: [

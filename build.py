@@ -534,9 +534,15 @@ def build():
             count += 1
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    # nieuwspagina's: lastmod = datum van de dagupdate (iso-veld in daily-en.js),
+    # zodat een rebuild de dagelijkse sitemap-verversing niet terugdraait
+    daily = OUT / "assets/daily-en.js"
+    m = re.search(r'\biso:\s*"(\d{4}-\d{2}-\d{2})"', daily.read_text(encoding="utf-8")) if daily.exists() else None
+    news_lastmod = m.group(1) if m else "2026-12-22"
     for p, lang in urls:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url_of(p, l)}"/>' for l in langs_of(p))
-        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>2026-12-22</lastmod>{alts}</url>")
+        lastmod = news_lastmod if p["key"] == "news" else "2026-12-22"
+        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>{lastmod}</lastmod>{alts}</url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")

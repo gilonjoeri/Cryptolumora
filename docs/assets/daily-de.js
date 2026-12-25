@@ -3,6 +3,7 @@
    Das Feld "cat" behält den niederländischen Kategorieschlüssel; "land" begrenzt eine Meldung auf ein Land. */
 window.CB_DAG = {
  "datum": "Freitag, 25. Dezember 2026",
+  "iso": "2026-12-25",
  "titel": "Bitcoin steigt nahe 49.300 $, bleibt aber in extremer Angst, Handelsfrieden USA–China verlängert und Butter-Lücke leert rund 3,2 Millionen $",
  "kort": "Bitcoin stieg am frühen Freitag um rund 4,8 % auf etwa 49.300 $, während die Stimmung mit 15 in extremer Angst blieb. Die Vereinigten Staaten und China verlängerten ihren Handelsfrieden bis zum 10. Juli 2027, doch eine Lücke über alte Butter-Network-Genehmigungen leerte rund 3,2 Millionen $ aus Wallets. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist Information, keine Anlageberatung.",
  "cijfers": [

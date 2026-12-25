@@ -34,7 +34,28 @@
     const d = window.CB_DAG, wrap = $('d-wrap');
     if (!d || !wrap) return;
     wrap.hidden = false;
-    $('d-k').textContent = `${L('Vandaag', 'Today', 'Aujourd’hui', 'Hoy', 'Heute', 'Oggi')} · ${d.datum}`;
+    const vandaag = L('Vandaag', 'Today', 'Aujourd’hui', 'Hoy', 'Heute', 'Oggi');
+    $('d-k').innerHTML = /^\d{4}-\d{2}-\d{2}$/.test(d.iso || '')
+      ? `${esc(vandaag)} · <time datetime="${esc(d.iso)}">${esc(d.datum)}</time>`
+      : esc(`${vandaag} · ${d.datum}`);
+    /* Structured data: vertelt Google expliciet dat dit de dagupdate van
+       deze datum is (alleen met een geldige iso-datum uit de data). */
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d.iso || '') && !document.getElementById('d-ld')) {
+      const lang = document.documentElement.lang || 'en';
+      const ld = document.createElement('script');
+      ld.type = 'application/ld+json'; ld.id = 'd-ld';
+      ld.textContent = JSON.stringify({
+        '@context': 'https://schema.org', '@type': 'NewsArticle',
+        headline: d.titel, description: d.kort, inLanguage: lang,
+        datePublished: d.iso, dateModified: d.iso,
+        author: { '@type': 'Organization', name: 'CryptoLumora', url: 'https://www.cryptolumora.com/' },
+        publisher: { '@type': 'Organization', name: 'CryptoLumora', url: 'https://www.cryptolumora.com/',
+          logo: { '@type': 'ImageObject', url: 'https://www.cryptolumora.com/assets/icon-512.png' } },
+        image: `https://www.cryptolumora.com/assets/og-image-${lang}.jpg`,
+        mainEntityOfPage: location.href.split('#')[0], isAccessibleForFree: true
+      });
+      document.head.appendChild(ld);
+    }
     $('d-h').textContent = d.titel;
     $('d-kort').textContent = d.kort;
     $('d-figs').innerHTML = (d.cijfers || []).map(fig).join('');
