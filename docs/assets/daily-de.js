@@ -2,103 +2,93 @@
    Eigene Zusammenfassung plus Quellen. Keine Kauf- oder Verkaufsempfehlung.
    Das Feld "cat" behält den niederländischen Kategorieschlüssel; "land" begrenzt eine Meldung auf ein Land. */
 window.CB_DAG = {
- "datum": "Donnerstag, 24. Dezember 2026",
- "titel": "Bitcoin stabilisiert sich nahe 47.100 $ in extremer Angst, US-Inflation erhöht Chance auf Zinserhöhung und Paribu deckt Diebstahl von 13,6 Millionen $",
- "kort": "Bitcoin veränderte sich am frühen Donnerstag kaum und die Stimmung blieb mit 13 in extremer Angst. Die US-Inflation fiel am Mittwoch höher aus als erwartet und erhöhte die Chance auf eine weitere Zinserhöhung der Federal Reserve im Januar, während die türkische Börse Paribu sagte, sie decke einen Diebstahl von 13,6 Millionen $ aus ihren Hot Wallets. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist Information, keine Anlageberatung.",
+ "datum": "Freitag, 25. Dezember 2026",
+ "titel": "Bitcoin steigt nahe 49.300 $, bleibt aber in extremer Angst, Handelsfrieden USA–China verlängert und Butter-Lücke leert rund 3,2 Millionen $",
+ "kort": "Bitcoin stieg am frühen Freitag um rund 4,8 % auf etwa 49.300 $, während die Stimmung mit 15 in extremer Angst blieb. Die Vereinigten Staaten und China verlängerten ihren Handelsfrieden bis zum 10. Juli 2027, doch eine Lücke über alte Butter-Network-Genehmigungen leerte rund 3,2 Millionen $ aus Wallets. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist Information, keine Anlageberatung.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 47.100 $",
-   "sub": "24. Dez. 05:01 · +0,2 % in 24 Std."
+   "waarde": "≈ 49.300 $",
+   "sub": "25. Dez. 05:01 · +4,8 % in 24 Std."
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.527 $",
-   "sub": "24. Dez. 05:01 · +0,7 % in 24 Std."
+   "waarde": "≈ 1.564 $",
+   "sub": "25. Dez. 05:01 · +2,4 % in 24 Std."
   },
   {
    "label": "Gesamter Kryptomarkt",
-   "waarde": "≈ 1,76 Billionen $",
-   "sub": "+0,4 % in 24 Std."
+   "waarde": "≈ 1,82 Billionen $",
+   "sub": "+3,4 % in 24 Std."
   },
   {
    "label": "Stimmung",
-   "waarde": "13 · extreme Angst",
-   "sub": "Fear-&-Greed-Index, 24. Dez."
+   "waarde": "15 · extreme Angst",
+   "sub": "Fear-&-Greed-Index, 25. Dez."
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin stabilisiert sich, Stimmung weiter in extremer Angst",
-   "tekst": "Bitcoin notierte am frühen Donnerstag bei rund 47.100 $, 0,2 % höher in 24 Stunden. Ether stieg um 0,7 % auf etwa 1.527 $ und der gesamte Kryptomarkt gewann 0,4 % auf rund 1,76 Billionen $. Der Fear-&-Greed-Index stieg von 10 auf 13, weiter in extremer Angst.",
-   "waarom": "Ein ruhigerer Tag beseitigt das Risiko nicht. Starke Rückgänge bleiben bei Krypto normal, nutzen Sie also nur Geld, dessen Verlust Sie wirklich verkraften können.",
+   "titel": "Bitcoin klettert nahe 49.300 $, Stimmung weiter in extremer Angst",
+   "tekst": "Bitcoin notierte am frühen Freitag bei rund 49.300 $, 4,8 % höher in 24 Stunden und nahe, aber unter, 50.000 $. Ether stieg um 2,4 % auf etwa 1.564 $ und der gesamte Kryptomarkt gewann 3,4 % auf rund 1,82 Billionen $. Der Fear-&-Greed-Index lag bei 15, weiter in extremer Angst.",
+   "waarom": "Ein steigender Tag beseitigt das Risiko nicht. Starke Rückgänge bleiben bei Krypto normal, nutzen Sie also nur Geld, dessen Verlust Sie wirklich verkraften können.",
    "bronnen": [
     {
-     "naam": "Blockdeck – Tagesbriefing, 24. Dezember 2026",
-     "url": "https://blockdeck.app/daily-brief/2026-12-24"
+     "naam": "Blockdeck – daily brief, 25 December 2026",
+     "url": "https://blockdeck.app/daily-brief/2026-12-25"
     }
    ]
   },
   {
    "cat": "Macro",
-   "titel": "US-Inflation über den Erwartungen erhöht Chance auf Erhöhung im Januar",
-   "tekst": "Die US-PCE-Inflation, das bevorzugte Maß der Federal Reserve, lag im November bei 3,8 % gegenüber dem Vorjahr, über den 3,7 %, die Ökonomen erwartet hatten, zeigten am Mittwoch veröffentlichte Zahlen. Die Kerninflation ohne Lebensmittel und Energie stieg auf 3,4 %, nach 3,3 % im Oktober. Händler schätzen die Wahrscheinlichkeit einer weiteren Erhöhung der Fed um einen Viertelprozentpunkt im Januar auf etwa 85 %, laut CME FedWatch.",
-   "waarom": "Höhere Zinsen können sicherere Anlagen attraktiver machen und riskante Anlagen wie Krypto unter Druck setzen. Das ist Gegenwind, keine Kursprognose.",
+   "titel": "Handelsfrieden USA–China verlängert, großer Optionsverfall steht an",
+   "tekst": "Die Vereinigten Staaten und China haben ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027 verlängert, was Sorgen vor neuen Zollerhöhungen milderte. Zugleich sollten am ersten Weihnachtstag rund 9,5 Milliarden $ an Bitcoin-Optionen auf Deribit auslaufen. Der Handel ist über die Feiertage dünner, was Kursbewegungen größer machen kann.",
+   "waarom": "Ruhigere Handelsnachrichten können riskantere Anlagen stützen, aber dünner Feiertagshandel kann Bewegungen in beide Richtungen auch verstärken. Das ist Kontext, keine Kursprognose.",
    "bronnen": [
     {
-     "naam": "Cointelegraph – US-Inflation und Chance auf Zinserhöhung, 23. Dezember 2026",
-     "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises"
-    },
-    {
-     "naam": "Bitcoin Magazine – Bitcoin nach dem PCE-Bericht, 23. Dezember 2026",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
+     "naam": "Cointelegraph – Bitcoin nears $50,000, 24 December 2026",
+     "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Paribu sagt, es decke Diebstahl von 13,6 Millionen $ aus Hot Wallets",
-   "tekst": "Die türkische Börse Paribu bestätigte am Mittwoch, dass am Dienstag rund 13,6 Millionen $ in 39 Transaktionen in 12 Minuten aus ihren Hot Wallets gestohlen wurden. Ihr Sicherheitssystem blockierte danach weitere unbefugte Anfragen, und rund 9,9 Millionen $ lagen unbewegt in 17 Ethereum-Wallets. Paribu sagte, ein kleiner Prozentsatz der Kundengelder sei betroffen, es decke alle Verluste vollständig und Ein- und Auszahlungen seien am Mittwochabend wieder vollständig geöffnet gewesen.",
-   "waarom": "Geld auf einer Börse hängt von der Sicherheit und den Zusagen dieses Unternehmens ab. Lassen Sie dort nur, was Sie brauchen, sichern Sie Ihr Konto gut und achten Sie nach einem Hack auf falsche Erstattungslinks.",
+   "titel": "Butter-Lücke leert rund 3,2 Millionen $ über alte Genehmigungen",
+   "tekst": "Am Donnerstag nutzte ein Angreifer Token-Genehmigungen, die Nutzer zuvor dem alten Router-V3-Vertrag von Butter Network erteilt hatten, um Wallets zu leeren, ohne ihre Schlüssel zu brauchen. Die Sicherheitsfirma Blockaid schätzte die Verluste auf rund 3,2 Millionen $ über mehrere Netzwerke, darunter Tron. Butter bat Nutzer, die alten Genehmigungen zu widerrufen, OKX Wallet entfernte die Butter-Routen und eine Rückzahlung war nicht angekündigt.",
+   "waarom": "Alte Genehmigungen können aktiv bleiben, lange nachdem Sie einen Dienst nicht mehr nutzen, prüfen und widerrufen Sie also Rechte, die Sie nicht mehr brauchen. Vorsicht auch vor unaufgeforderten „Rückhol“-Angeboten nach einem Diebstahl: Teilen Sie nie Ihre Wiederherstellungsphrase und zahlen Sie nie im Voraus, um Münzen zurückzubekommen.",
    "bronnen": [
     {
-     "naam": "Cointelegraph – Diebstahl aus Hot Wallets bei Paribu, 23. Dezember 2026",
-     "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+     "naam": "Bilan Crypto – Butter Network approvals, 25 December 2026",
+     "url": "https://bilancrypto.fr/actualites/butter-network-okx-autorisations-2026-12-25?lang=en"
     },
     {
-     "naam": "CryptoNews – Paribu öffnet Auszahlungen vollständig wieder, 23. Dezember 2026",
-     "url": "https://cryptonews.mobile/news/paribu-halts-withdrawals-hot-wallet-incident"
+     "naam": "crypto.news – warning on fake recovery offers, 25 December 2026",
+     "url": "https://crypto.news/binance-warns-crypto-theft-victims-recovery-scams/"
+    }
+   ]
+  },
+  {
+   "cat": "Bedrijven",
+   "titel": "Binance markiert acht Token; Coinbase setzt Aussetzungen im Januar",
+   "tekst": "Binance stellte am Donnerstag acht Token unter sein Monitoring Tag, eine Warnung, dass sie als volatiler und riskanter gelten und später gestrichen werden könnten, auch wenn sie vorerst handelbar bleiben. Coinbase beschränkte fünf andere Token auf Limitorders vor einer Aussetzung am 22. Januar 2027. Coinbase sagte, Auszahlungen blieben für betroffene Nutzer möglich.",
+   "waarom": "Ein Token kann seinen Platz auf einer großen Plattform verlieren, obwohl es anderswo noch existiert. Wenn Sie kleinere Münzen halten, prüfen Sie Nachrichten Ihrer Plattform, damit eine Frist Sie nicht überrascht.",
+   "bronnen": [
+    {
+     "naam": "The Cryptonomist – Binance and Coinbase token reviews, 24 December 2026",
+     "url": "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "land": "FR",
-   "titel": "Frankreich: ein Jahr, um 2027 versteckte Krypto anzugeben",
-   "tekst": "Frankreich öffnet vom 1. Januar bis 31. Dezember 2027 ein einjähriges Fenster, in dem Steuerpflichtige versteckte Krypto und Auslandskonten mit geringeren Strafen angeben können, sagte das Finanzministerium am 18. Dezember. Es ist keine Amnestie: Antragsteller müssen weiter die gesamte geschuldete Steuer zahlen, und nur Zuschläge, Bußgelder und Verzugszinsen können gesenkt werden. Wer bereits in einer Steuerprüfung oder in einem damit verbundenen Zoll- oder Gerichtsverfahren steckt, kann nicht teilnehmen.",
-   "waarom": "Für französische Inhaber nicht angegebener Krypto könnte eine Meldung 2027 geringere Strafen bedeuten, aber die Steuer selbst bleibt fällig. Holen Sie vor einem Antrag unabhängige Steuerberatung ein.",
+   "titel": "Frist für nicht MiCA-konforme Stablecoins auf EU-Plattformen rückt näher",
+   "tekst": "Die ESMA, die europäische Marktaufsicht, erwartet, dass zugelassene Kryptoplattformen ihre Dienste für Stablecoins, die MiCA nicht erfüllen, einschließlich Verwahrung, bis zum 8. Januar 2027 abgebaut haben. Diese Erwartung steht in einer Stellungnahme vom 8. Oktober 2026 an die nationalen Aufsichtsbehörden und ist selbst kein neues Gesetz. Manche Plattformen können eine frühere Frist für Inhaber von Münzen wie USDT setzen.",
+   "waarom": "Wenn Sie einen Stablecoin auf einer europäischen Plattform halten, prüfen Sie rechtzeitig die eigene Frist dieser Plattform. Regeln und Daten können je Plattform abweichen, und Warten bis zum letzten Tag kann wenige Optionen lassen.",
    "bronnen": [
     {
-     "naam": "CoinMarketCap – französisches Fenster für Kryptoangaben, 23. Dezember 2026",
-     "url": "https://coinmarketcap.com/academy/article/france-undeclared-crypto-tax-window-2027"
-    },
-    {
-     "naam": "Coinicoin – Angabefenster in Frankreich, 24. Dezember 2026",
-     "url": "http://coinicoin.com/reports/france-crypto-tax-disclosure-window-2027-wallet-histories"
-    }
-   ]
-  },
-  {
-   "cat": "Regelgeving",
-   "land": "NL",
-   "titel": "Niederlande: verlorene Krypto kann in Box 3 null Euro wert sein",
-   "tekst": "Krypto, auf die Sie keinen Zugriff mehr haben, bleibt ein Vermögenswert in Box 3, ihr Wert kann aber null sein, wenn am 1. Januar niemand dafür zahlen will, berichtete CurrentCrypto am Mittwoch unter Berufung auf eine Position einer Wissensgruppe der Steuerverwaltung. Der Eigentümer muss glaubhaft machen, dass der Zugriff wirklich verloren ist, etwa wenn sowohl der private Schlüssel als auch die Wiederherstellungswörter weg sind. Will ein Käufer noch etwas für die unerreichbaren Münzen zahlen, zählt stattdessen dieser höchste Betrag.",
-   "waarom": "Für niederländische Inhaber verschwindet Krypto bei Zugriffsverlust also nicht automatisch aus der Steuererklärung. Bewahren Sie Ihre Wiederherstellungswörter sicher und offline auf, denn ohne sie sind meist auch die Münzen selbst weg.",
-   "bronnen": [
-    {
-     "naam": "CurrentCrypto – verlorene Krypto in Box 3, 23. Dezember 2026",
-     "url": "https://currentcrypto.nl/belastingdienst-verloren-crypto-kan-in-box-3-nul-euro-waard-zijn/"
+     "naam": "CryptoCodes – ESMA stablecoin deadline, updated 24 December 2026",
+     "url": "https://www.cryptocodes.eu/news/usdt-exchange-8-january-2027-esma-stablecoins-25-november-2026"
     }
    ]
   }
