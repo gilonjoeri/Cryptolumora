@@ -3,6 +3,7 @@
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
   datum: "Friday 25 December 2026",
+  iso: "2026-12-25",
   titel: "Bitcoin rises near $49,300 but stays in extreme fear, US–China truce extended and Butter exploit drains about $3.2 million",
   kort: "Bitcoin rose about 4.8% early on Friday to roughly $49,300, while sentiment stayed in extreme fear at 15. The United States and China extended their trade truce to 10 July 2027, but an exploit of old Butter Network approvals drained about $3.2 million from wallets. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
   cijfers: [

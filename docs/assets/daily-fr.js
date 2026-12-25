@@ -3,6 +3,7 @@
    Le champ "cat" garde la clé néerlandaise ; "land" limite une info à un pays. */
 window.CB_DAG = {
   datum: "vendredi 25 décembre 2026",
+  iso: "2026-12-25",
   titel: "Le bitcoin monte près de 49 300 $ mais reste en peur extrême, trêve commerciale États-Unis–Chine prolongée et faille Butter d'environ 3,2 millions $",
   kort: "Le bitcoin a progressé d'environ 4,8 % tôt vendredi, à environ 49 300 $, tandis que le sentiment restait en peur extrême, à 15. Les États-Unis et la Chine ont prolongé leur trêve commerciale jusqu'au 10 juillet 2027, mais une faille utilisant d'anciennes autorisations Butter Network a vidé environ 3,2 millions $ de portefeuilles. La crypto reste risquée : les cours peuvent chuter fortement et vous pouvez perdre votre mise. Ceci est une information, pas un conseil en investissement.",
   cijfers: [

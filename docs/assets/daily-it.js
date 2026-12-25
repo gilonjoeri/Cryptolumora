@@ -3,6 +3,7 @@
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
  "datum": "venerdì 25 dicembre 2026",
+  "iso": "2026-12-25",
  "titel": "Bitcoin sale vicino a 49.300 $ ma resta in paura estrema, tregua commerciale USA–Cina prolungata e falla Butter svuota circa 3,2 milioni $",
  "kort": "Il bitcoin è salito di circa il 4,8% nelle prime ore di venerdì, a circa 49.300 $, mentre il sentiment è rimasto in paura estrema, a 15. Stati Uniti e Cina hanno prolungato la tregua commerciale fino al 10 luglio 2027, ma una falla con vecchie autorizzazioni di Butter Network ha svuotato circa 3,2 milioni $ dai wallet. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
  "cijfers": [
