@@ -3,7 +3,7 @@ Sobre nosotros
 ### 1
 Explicaciones honestas sobre cripto, para Europa
 ### 2
-CryptoLumora es una web independiente sobre cripto, hecha en Bélgica para lectores de toda Europa. Lumen significa luz en latín, y eso es lo que queremos aportar en un mercado lleno de bombo: explicaciones tranquilas, las noticias de la semana y los riesgos que otros prefieren callar.
+CryptoLumora es una web independiente sobre cripto, hecha en Bélgica para lectores de toda Europa. Lumen significa luz en latín, y eso es lo que queremos aportar en un mercado lleno de bombo: explicaciones tranquilas, las noticias del día y de la semana, y los riesgos que otros prefieren callar.
 ### 3
 Lo que defendemos
 ### 4
@@ -15,9 +15,9 @@ Lo que defendemos
 ### 7
 [1]Tu país, tus normas.[/1] Los impuestos y la supervisión varían según el país. Mostramos las normas de Bélgica, los Países Bajos, Francia, España, Alemania e Italia, y las normas europeas para todos los demás. Eliges tu país en la parte superior de cada página.
 ### 8
-Cómo se hace el resumen semanal
+Cómo se hacen nuestras noticias
 ### 9
-Cada lunes aparece un nuevo resumen semanal en seis idiomas. Seguimos fuentes de noticias internacionales y nacionales, elegimos lo que más importa a los lectores en Europa y lo resumimos con nuestras palabras, explicando cada vez lo que significa para ti. Las noticias que solo afectan a un país se muestran a los lectores de ese país. Usamos herramientas de IA para recopilar, resumir y traducir; las fuentes siempre aparecen con la noticia. ¿Aun así ves un error? Avísanos y lo corregiremos.
+Cada mañana aparece en la parte superior de la página de noticias una actualización diaria («Hoy») con los acontecimientos más importantes de las últimas 24 horas, y cada lunes un nuevo resumen semanal, siempre en seis idiomas. Seguimos fuentes de noticias internacionales y nacionales, elegimos lo que más importa a los lectores en Europa y lo resumimos con nuestras palabras, explicando cada vez lo que significa para ti. Las noticias que solo afectan a un país se muestran a los lectores de ese país. Usamos herramientas de IA para recopilar, resumir y traducir; las fuentes siempre aparecen con la noticia. ¿Aun así ves un error? Avísanos y lo corregiremos.
 ### 10
 Cómo ganamos dinero
 ### 11

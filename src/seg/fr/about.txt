@@ -3,7 +3,7 @@
 ### 1
 Des explications honnêtes sur la crypto, pour l'Europe
 ### 2
-CryptoLumora est un site indépendant sur la crypto, conçu en Belgique pour des lecteurs de toute l'Europe. Lumen signifie lumière en latin, et c'est ce que nous voulons apporter dans un marché plein de battage : des explications calmes, l'actualité de la semaine et les risques que d'autres préfèrent taire.
+CryptoLumora est un site indépendant sur la crypto, conçu en Belgique pour des lecteurs de toute l'Europe. Lumen signifie lumière en latin, et c'est ce que nous voulons apporter dans un marché plein de battage : des explications calmes, l'actualité du jour et de la semaine, et les risques que d'autres préfèrent taire.
 ### 3
 Nos principes
 ### 4
@@ -15,9 +15,9 @@ Nos principes
 ### 7
 [1]Votre pays, vos règles.[/1] La fiscalité et la supervision varient selon les pays. Nous présentons les règles de la Belgique, des Pays-Bas, de la France, de l'Espagne, de l'Allemagne et de l'Italie, et les règles européennes pour tous les autres. Vous choisissez votre pays en haut de chaque page.
 ### 8
-Comment naît le résumé de la semaine
+Comment naissent nos actualités
 ### 9
-Chaque lundi paraît un nouveau résumé de la semaine en six langues. Nous suivons des sources d'information internationales et nationales, sélectionnons ce qui compte le plus pour les lecteurs en Europe et le résumons avec nos propres mots, en expliquant chaque fois ce que cela signifie pour vous. Une actualité qui ne concerne qu'un pays est montrée aux lecteurs de ce pays. Nous utilisons des outils d'IA pour rassembler, résumer et traduire ; les sources figurent toujours avec l'article. Vous repérez quand même une erreur ? Dites-le-nous et nous la corrigerons.
+Chaque matin paraît en haut de la page d'actualité une mise à jour quotidienne (« Aujourd'hui ») avec les développements les plus importants des dernières 24 heures, et chaque lundi un nouveau résumé de la semaine, à chaque fois en six langues. Nous suivons des sources d'information internationales et nationales, sélectionnons ce qui compte le plus pour les lecteurs en Europe et le résumons avec nos propres mots, en expliquant chaque fois ce que cela signifie pour vous. Une actualité qui ne concerne qu'un pays est montrée aux lecteurs de ce pays. Nous utilisons des outils d'IA pour rassembler, résumer et traduire ; les sources figurent toujours avec l'article. Vous repérez quand même une erreur ? Dites-le-nous et nous la corrigerons.
 ### 10
 Comment nous gagnons de l'argent
 ### 11

@@ -3,7 +3,7 @@
 ### 1
 Ehrliche Erklärungen zu Krypto, für Europa
 ### 2
-CryptoLumora ist eine unabhängige Website über Krypto, gemacht in Belgien für Leserinnen und Leser in ganz Europa. Lumen ist Latein für Licht, und das wollen wir in einen Markt voller Hype bringen: ruhige Erklärungen, die News der Woche und die Risiken, die andere lieber verschweigen.
+CryptoLumora ist eine unabhängige Website über Krypto, gemacht in Belgien für Leserinnen und Leser in ganz Europa. Lumen ist Latein für Licht, und das wollen wir in einen Markt voller Hype bringen: ruhige Erklärungen, die News des Tages und der Woche und die Risiken, die andere lieber verschweigen.
 ### 3
 Wofür wir stehen
 ### 4
@@ -15,9 +15,9 @@ Wofür wir stehen
 ### 7
 [1]Ihr Land, Ihre Regeln.[/1] Steuern und Aufsicht unterscheiden sich je nach Land. Wir zeigen die Regeln für Belgien, die Niederlande, Frankreich, Spanien, Deutschland und Italien und die europäischen Regeln für alle anderen. Ihr Land wählen Sie oben auf jeder Seite.
 ### 8
-So entsteht der Wochenüberblick
+So entstehen unsere News
 ### 9
-Jeden Montag erscheint ein neuer Wochenüberblick in sechs Sprachen. Wir verfolgen internationale und nationale Nachrichtenquellen, wählen aus, was für Leser in Europa am wichtigsten ist, und fassen es in eigenen Worten zusammen, jeweils mit der Erklärung, was es für Sie bedeutet. Meldungen, die nur ein Land betreffen, zeigen wir Lesern in diesem Land. Zum Sammeln, Zusammenfassen und Übersetzen nutzen wir KI-Werkzeuge; die Quellen stehen immer bei der Meldung. Sehen Sie trotzdem einen Fehler? Sagen Sie es uns, dann korrigieren wir ihn.
+Jeden Morgen erscheint oben auf der Nachrichtenseite ein Tagesupdate („Heute“) mit den wichtigsten Entwicklungen der letzten 24 Stunden, und jeden Montag ein neuer Wochenüberblick, jeweils in sechs Sprachen. Wir verfolgen internationale und nationale Nachrichtenquellen, wählen aus, was für Leser in Europa am wichtigsten ist, und fassen es in eigenen Worten zusammen, jeweils mit der Erklärung, was es für Sie bedeutet. Meldungen, die nur ein Land betreffen, zeigen wir Lesern in diesem Land. Zum Sammeln, Zusammenfassen und Übersetzen nutzen wir KI-Werkzeuge; die Quellen stehen immer bei der Meldung. Sehen Sie trotzdem einen Fehler? Sagen Sie es uns, dann korrigieren wir ihn.
 ### 10
 Wie wir Geld verdienen
 ### 11
