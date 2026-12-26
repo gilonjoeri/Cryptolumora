@@ -2,94 +2,104 @@
    Riassunto con parole nostre più fonti. Nessun consiglio di acquisto o vendita.
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
- "datum": "venerdì 25 dicembre 2026",
-  "iso": "2026-12-25",
- "titel": "Bitcoin sale vicino a 49.300 $ ma resta in paura estrema, tregua commerciale USA–Cina prolungata e falla Butter svuota circa 3,2 milioni $",
- "kort": "Il bitcoin è salito di circa il 4,8% nelle prime ore di venerdì, a circa 49.300 $, mentre il sentiment è rimasto in paura estrema, a 15. Stati Uniti e Cina hanno prolungato la tregua commerciale fino al 10 luglio 2027, ma una falla con vecchie autorizzazioni di Butter Network ha svuotato circa 3,2 milioni $ dai wallet. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
+ "datum": "sabato 26 dicembre 2026",
+ "iso": "2026-12-26",
+ "titel": "Bitcoin scende vicino a 49.000 $ in paura estrema, falla nei depositi Coinbase e intrusione in un operatore Lido fanno scattare avvisi di sicurezza",
+ "kort": "Il bitcoin è sceso dello 0,7% nelle prime ore di sabato, a circa 49.000 $, dopo aver toccato brevemente i 50.000 $, mentre il sentiment è rimasto in paura estrema, a 15. Coinbase ha detto che una falla nel trattamento dei depositi ha preso parte dei suoi fondi senza toccare quelli dei clienti, e l'operatore Lido Launchnodes ha iniziato a ritirare i validatori dopo un'intrusione. Le cripto restano rischiose: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 49.300 $",
-   "sub": "25 dic 05:01 · +4,8% in 24 ore"
+   "waarde": "≈ 49.000 $",
+   "sub": "26 dic 05:01 · −0,7% in 24 ore"
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.564 $",
-   "sub": "25 dic 05:01 · +2,4% in 24 ore"
+   "waarde": "≈ 1.560 $",
+   "sub": "26 dic 05:01 · −0,1% in 24 ore"
   },
   {
    "label": "Mercato cripto totale",
    "waarde": "≈ 1,82 bilioni $",
-   "sub": "+3,4% in 24 ore"
+   "sub": "−0,5% in 24 ore"
   },
   {
    "label": "Sentiment",
    "waarde": "15 · paura estrema",
-   "sub": "Indice Fear & Greed, 25 dic"
+   "sub": "Indice Fear & Greed, 26 dic"
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin sale vicino a 49.300 $, sentiment ancora in paura estrema",
-   "tekst": "Il bitcoin valeva circa 49.300 $ nelle prime ore di venerdì, in rialzo del 4,8% in 24 ore e vicino a 50.000 $, senza raggiungerli. Ether è salito del 2,4% a circa 1.564 $ e il mercato cripto totale ha guadagnato il 3,4% a circa 1,82 bilioni $. L'indice Fear & Greed era a 15, ancora in paura estrema.",
-   "waarom": "Una giornata di rialzo non elimina il rischio. Le forti cadute restano normali nelle cripto, quindi usa solo soldi che puoi davvero permetterti di perdere.",
+   "titel": "Bitcoin scende vicino a 49.000 $, sentiment ancora in paura estrema",
+   "tekst": "Il bitcoin valeva circa 49.000 $ nelle prime ore di sabato, in calo dello 0,7% in 24 ore dopo aver toccato brevemente i 50.000 $. Ether è rimasto vicino a 1.560 $, in calo dello 0,1%, il mercato cripto totale era a circa 1,82 bilioni $, in calo dello 0,5%, e l'indice Fear & Greed era a 15, in paura estrema. Gli ETF bitcoin spot statunitensi hanno raccolto 281,7 milioni $ il 24 dicembre, abbastanza per chiudere la settimana festiva accorciata con 7,6 milioni $ di afflussi netti.",
+   "waarom": "Un giorno di afflussi negli ETF non elimina il rischio, e gli scambi ridotti delle feste possono amplificare i movimenti. Usa solo soldi che puoi davvero permetterti di perdere.",
    "bronnen": [
     {
-     "naam": "Blockdeck – daily brief, 25 December 2026",
-     "url": "https://blockdeck.app/daily-brief/2026-12-25"
-    }
-   ]
-  },
-  {
-   "cat": "Macro",
-   "titel": "Tregua commerciale USA–Cina prolungata mentre arriva una grande scadenza di opzioni",
-   "tekst": "Stati Uniti e Cina hanno prolungato la tregua commerciale di sei mesi, fino al 10 luglio 2027, attenuando i timori di nuovi aumenti dei dazi. Allo stesso tempo, circa 9,5 miliardi $ di opzioni su bitcoin scadevano su Deribit il giorno di Natale. Gli scambi sono più sottili durante le feste, il che può rendere i movimenti di prezzo più ampi.",
-   "waarom": "Notizie commerciali più calme possono sostenere gli asset più rischiosi, ma scambi festivi sottili possono anche amplificare i movimenti in entrambe le direzioni. È contesto, non una previsione sui prezzi.",
-   "bronnen": [
+     "naam": "Blockdeck – daily brief, 26 December 2026",
+     "url": "https://blockdeck.app/daily-brief/2026-12-26"
+    },
     {
-     "naam": "Cointelegraph – Bitcoin nears $50,000, 24 December 2026",
-     "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+     "naam": "Bitz Digest – 26 December 2026",
+     "url": "https://news.bitz.io/bitz-digest-2026-12-26/"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Falla Butter svuota circa 3,2 milioni $ tramite vecchie autorizzazioni",
-   "tekst": "Giovedì un attaccante ha usato autorizzazioni sui token che gli utenti avevano concesso in precedenza al vecchio contratto Router V3 di Butter Network per svuotare wallet, senza bisogno delle loro chiavi. La società di sicurezza Blockaid ha stimato le perdite in circa 3,2 milioni $ su più reti, inclusa Tron. Butter ha chiesto agli utenti di revocare le vecchie autorizzazioni, OKX Wallet ha rimosso le rotte Butter e non era stato annunciato alcun rimborso.",
-   "waarom": "Le vecchie autorizzazioni possono restare attive a lungo dopo che smetti di usare un servizio, quindi controlla e revoca i permessi che non ti servono più. Attenzione anche alle offerte non richieste di «recupero» dopo un furto: non condividere mai la frase di recupero e non pagare in anticipo per riavere le monete.",
+   "titel": "Coinbase: la falla nei depositi ha preso fondi dell'azienda, non dei clienti",
+   "tekst": "Il giorno di Natale Coinbase ha detto che alcuni attaccanti avevano sfruttato una falla nel trattamento dei depositi per prendere parte dei suoi fondi, che la falla era corretta e che non c'era stato accesso ai suoi sistemi né ai conti dei clienti. Coinbase non ha dato alcuna cifra; il tracker Lookonchain ha stimato circa 85,6 milioni $ spostati verso una quarantina di wallet, una cifra che Coinbase non ha confermato.",
+   "waarom": "Aspettati phishing che usa questa notizia come esca. Non condividere mai la tua frase di recupero né un codice a due fattori, e apri l'app tu stesso invece di seguire i link di messaggi urgenti.",
    "bronnen": [
     {
-     "naam": "Bilan Crypto – Butter Network approvals, 25 December 2026",
-     "url": "https://bilancrypto.fr/actualites/butter-network-okx-autorisations-2026-12-25?lang=en"
+     "naam": "SafeTune – Coinbase Christmas exploit, 26 December 2026",
+     "url": "https://safetune.net/news/coinbase-christmas-deposit-bug-corporate-cash/"
     },
     {
-     "naam": "crypto.news – warning on fake recovery offers, 25 December 2026",
-     "url": "https://crypto.news/binance-warns-crypto-theft-victims-recovery-scams/"
+     "naam": "Bitz Digest – 26 December 2026",
+     "url": "https://news.bitz.io/bitz-digest-2026-12-26/"
     }
    ]
   },
   {
-   "cat": "Bedrijven",
-   "titel": "Binance segnala otto token; Coinbase fissa sospensioni a gennaio",
-   "tekst": "Binance ha messo giovedì otto token sotto il suo Monitoring Tag, un avviso che sono considerati più volatili e rischiosi e potrebbero essere rimossi in seguito, anche se per ora restano negoziabili. Coinbase ha limitato altri cinque token ai soli ordini limite prima di una sospensione il 22 gennaio 2027. Coinbase ha detto che i prelievi resterebbero disponibili per gli utenti coinvolti.",
-   "waarom": "Un token può perdere il suo posto su una grande piattaforma pur esistendo ancora altrove. Se detieni monete più piccole, controlla i messaggi della tua piattaforma per non farti sorprendere da una scadenza.",
+   "cat": "Veiligheid",
+   "titel": "L'operatore Lido Launchnodes ritira i validatori dopo un'intrusione",
+   "tekst": "Lido ha detto il 25 dicembre che Launchnodes aveva iniziato, per precauzione, a ritirare tutti i validatori Ethereum che gestisce per il protocollo dopo una compromissione della sua infrastruttura. I 1.164 validatori, con 185.305 ETH, avevano smesso di attestare il 23 dicembre; è stake coinvolto, non una perdita confermata. Lido ha detto che i detentori di stETH non devono fare nulla, e non è stato segnalato alcun segno di accesso alle chiavi dei validatori.",
+   "waarom": "Lo staking tramite un operatore aggiunge rischio operativo anche senza accesso alle chiavi. Segui gli aggiornamenti ufficiali e diffida dei messaggi falsi che ti chiedono di spostare il tuo stake.",
    "bronnen": [
     {
-     "naam": "The Cryptonomist – Binance and Coinbase token reviews, 24 December 2026",
-     "url": "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
+     "naam": "Bitz Digest – 26 December 2026",
+     "url": "https://news.bitz.io/bitz-digest-2026-12-26/"
+    },
+    {
+     "naam": "CryptoClick – Bitcoin, ETF inflows and Lido breach, 26 December 2026",
+     "url": "https://cryptoclick.io/articles/bitcoin-holds-near-49800-etf-inflows-lido-breach/"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "titel": "Si avvicina la scadenza per le stablecoin non conformi a MiCA sulle piattaforme UE",
-   "tekst": "L'ESMA, il supervisore europeo dei mercati, si aspetta che le piattaforme cripto autorizzate abbiano chiuso, entro l'8 gennaio 2027, i servizi per le stablecoin che non rispettano MiCA, custodia inclusa. Questa attesa è in un parere dell'8 ottobre 2026 rivolto ai supervisori nazionali e non è di per sé una nuova legge. Alcune piattaforme possono fissare una scadenza anticipata per chi detiene monete come USDT.",
-   "waarom": "Se detieni una stablecoin su una piattaforma europea, controlla per tempo la scadenza propria di quella piattaforma. Regole e date possono differire per piattaforma, e aspettare l'ultimo giorno può lasciare poche opzioni.",
+   "land": "BE",
+   "titel": "Belgio: cambiare cripto può contare come guadagno tassabile a fine anno",
+   "tekst": "Dal 1° gennaio 2026 il Belgio tassa al 10% i guadagni su attività finanziarie, cripto incluse, e cambiare una moneta con un'altra o in una stablecoin può realizzare un guadagno anche se nessun euro arriva sul tuo conto bancario. I primi 10.000 € di guadagni del 2026 per persona sono esenti, in comune per tutte le attività finanziarie, e senza ritenuta automatica per le cripto li dichiari tu stesso nella dichiarazione del 2027. Conserva i saldi del 31 dicembre 2025 e le esportazioni delle operazioni.",
+   "waarom": "Ciò che realizzi prima di mezzanotte del 31 dicembre appartiene al 2026, e le perdite compensano solo i guadagni dello stesso anno, quindi i tuoi documenti contano. Questa è informazione generale, non consulenza fiscale.",
    "bronnen": [
     {
-     "naam": "CryptoCodes – ESMA stablecoin deadline, updated 24 December 2026",
-     "url": "https://www.cryptocodes.eu/news/usdt-exchange-8-january-2027-esma-stablecoins-25-november-2026"
+     "naam": "Beleggen voor Dummies – crypto en meerwaardebelasting, 25 december 2026",
+     "url": "https://beleggenfordummies.be/crypto-meerwaardebelasting-ruil-en-verlies/"
+    }
+   ]
+  },
+  {
+   "cat": "Regelgeving",
+   "land": "NL",
+   "titel": "Paesi Bassi: si chiude il primo anno di segnalazione DAC8, regole fiscali invariate",
+   "tekst": "Il 2026 è il primo anno completo di segnalazione secondo le norme europee DAC8: i fornitori devono trasmettere i dati di clienti e operazioni del 2026 al Belastingdienst entro il 31 gennaio 2027 e dire ai clienti prima di quella data che cosa hanno condiviso. DAC8 aggiunge segnalazioni, non una nuova tassa: le cripto dei privati restano in box 3, valutate il 1° gennaio alle 00:00, con un patrimonio esente di 60.280 € per il 2027 senza partner.",
+   "waarom": "Una piattaforma estera o il tuo wallet non rendono più invisibili le tue posizioni. Conserva uno screenshot o un riepilogo annuale del 1° gennaio, così la tua dichiarazione corrisponde alla segnalazione del fornitore; questa è informazione generale, non consulenza fiscale.",
+   "bronnen": [
+    {
+     "naam": "Willstreet – crypto onder DAC8 in 2027, 25 december 2026",
+     "url": "https://willstreet.nl/artikelen/2026-12-25-crypto-dac8-2027/"
     }
    ]
   }

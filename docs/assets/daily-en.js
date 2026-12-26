@@ -2,94 +2,104 @@
    Our own summary plus sources. No buy or sell advice.
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
-  datum: "Friday 25 December 2026",
-  iso: "2026-12-25",
-  titel: "Bitcoin rises near $49,300 but stays in extreme fear, US–China truce extended and Butter exploit drains about $3.2 million",
-  kort: "Bitcoin rose about 4.8% early on Friday to roughly $49,300, while sentiment stayed in extreme fear at 15. The United States and China extended their trade truce to 10 July 2027, but an exploit of old Butter Network approvals drained about $3.2 million from wallets. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
+  datum: "Saturday 26 December 2026",
+  iso: "2026-12-26",
+  titel: "Bitcoin slips to about $49,000 in extreme fear, Coinbase deposit bug and Lido operator breach raise security warnings",
+  kort: "Bitcoin fell 0.7% early on Saturday to about $49,000 after briefly touching $50,000, while sentiment stayed in extreme fear at 15. Coinbase said a deposit-processing bug took some of its own cash and did not touch customer funds, and Lido operator Launchnodes began exiting validators after a breach. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ $49,300",
-      sub: "25 Dec 05:01 CET · +4.8% in 24h"
+      waarde: "≈ $49,000",
+      sub: "26 Dec 05:01 CET · −0.7% in 24h"
     },
     {
       label: "Ether",
-      waarde: "≈ $1,564",
-      sub: "25 Dec 05:01 CET · +2.4% in 24h"
+      waarde: "≈ $1,560",
+      sub: "26 Dec 05:01 CET · −0.1% in 24h"
     },
     {
       label: "Total crypto market",
       waarde: "≈ $1.82 trillion",
-      sub: "+3.4% in 24h"
+      sub: "−0.5% in 24h"
     },
     {
       label: "Sentiment",
       waarde: "15 · extreme fear",
-      sub: "Fear & Greed index, 25 Dec"
+      sub: "Fear & Greed index, 26 Dec"
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin climbs near $49,300, sentiment still in extreme fear",
-      tekst: "Bitcoin traded at about $49,300 early on Friday, up 4.8% in 24 hours and close to, but below, $50,000. Ether rose 2.4% to about $1,564 and the total crypto market gained 3.4% to roughly $1.82 trillion. The Fear & Greed index stood at 15, still in extreme fear.",
-      waarom: "A rising day does not remove the risk. Sharp falls remain normal in crypto, so only use money you can truly afford to lose.",
+      titel: "Bitcoin slips to about $49,000, sentiment stays in extreme fear",
+      tekst: "Bitcoin traded at about $49,000 early on Saturday, down 0.7% in 24 hours after briefly touching $50,000. Ether held near $1,560, down 0.1%, the total crypto market stood at about $1.82 trillion, down 0.5%, and the Fear & Greed index read 15, in extreme fear. US spot Bitcoin ETFs took in $281.7 million on 24 December, enough to leave the shortened holiday week with $7.6 million in net inflows.",
+      waarom: "One day of ETF inflows does not remove the risk, and thin holiday trading can make swings larger. Only use money you can truly afford to lose.",
       bronnen: [
         {
-          naam: "Blockdeck – daily brief, 25 December 2026",
-          url: "https://blockdeck.app/daily-brief/2026-12-25"
-        }
-      ]
-    },
-    {
-      cat: "Macro",
-      titel: "US–China trade truce extended as large options expiry arrives",
-      tekst: "The United States and China have extended their trade truce by six months, to 10 July 2027, easing fears of new tariff increases. At the same time, about $9.5 billion in Bitcoin options were due to expire on Deribit on Christmas Day. Trading is thinner over the holidays, which can make price swings larger.",
-      waarom: "Calmer trade news can support riskier assets, but thin holiday trading can also amplify moves in either direction. This is context, not a price forecast.",
-      bronnen: [
+          naam: "Blockdeck – daily brief, 26 December 2026",
+          url: "https://blockdeck.app/daily-brief/2026-12-26"
+        },
         {
-          naam: "Cointelegraph – Bitcoin nears $50,000, 24 December 2026",
-          url: "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+          naam: "Bitz Digest – 26 December 2026",
+          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
         }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Butter exploit drains about $3.2 million through old approvals",
-      tekst: "On Thursday an attacker used token approvals that users had previously granted to Butter Network's old Router V3 contract to empty wallets, without needing their keys. Security firm Blockaid estimated losses at about $3.2 million across several networks, including Tron. Butter asked users to revoke the old approvals, OKX Wallet removed the Butter routes, and no refund had been announced.",
-      waarom: "Old approvals can stay active long after you stop using a service, so review and revoke permissions you no longer need. Also beware unsolicited 'recovery' offers after a theft: never share your recovery phrase or pay upfront to get coins back.",
+      titel: "Coinbase says deposit bug took company cash, not customer funds",
+      tekst: "On Christmas Day Coinbase said attackers had exploited a bug in how it processes deposits to take some of its own cash, that the bug was patched and that there was no access to its systems or customer accounts. Coinbase gave no amount; tracker Lookonchain estimated about $85.6 million moved to roughly 40 wallets, a figure Coinbase has not confirmed.",
+      waarom: "Expect phishing that uses this news as bait. Never share your recovery phrase or a two-factor code, and open the app yourself instead of following links in urgent messages.",
       bronnen: [
         {
-          naam: "Bilan Crypto – Butter Network approvals, 25 December 2026",
-          url: "https://bilancrypto.fr/actualites/butter-network-okx-autorisations-2026-12-25?lang=en"
+          naam: "SafeTune – Coinbase Christmas exploit, 26 December 2026",
+          url: "https://safetune.net/news/coinbase-christmas-deposit-bug-corporate-cash/"
         },
         {
-          naam: "crypto.news – warning on fake recovery offers, 25 December 2026",
-          url: "https://crypto.news/binance-warns-crypto-theft-victims-recovery-scams/"
+          naam: "Bitz Digest – 26 December 2026",
+          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
         }
       ]
     },
     {
-      cat: "Bedrijven",
-      titel: "Binance flags eight tokens; Coinbase sets January suspensions",
-      tekst: "Binance placed eight tokens under its Monitoring Tag on Thursday, a warning that they are considered more volatile and riskier and could be delisted later, though they remain tradable for now. Coinbase moved five other tokens to limit-only trading ahead of a suspension on 22 January 2027. Coinbase said withdrawals would remain available for the affected users.",
-      waarom: "A token can lose its place on a large platform even while it still exists elsewhere. If you hold smaller coins, check messages from your platform so a deadline does not catch you by surprise.",
+      cat: "Veiligheid",
+      titel: "Lido operator Launchnodes exits validators after breach",
+      tekst: "Lido said on 25 December that Launchnodes had begun precautionary exits of all the Ethereum validators it operates for the protocol after an infrastructure compromise. The 1,164 validators, holding 185,305 ETH, had stopped attesting on 23 December; that is affected stake, not a confirmed loss. Lido said stETH holders need take no action, and no sign of validator key access was reported.",
+      waarom: "Staking through an operator adds operational risk even when keys are not accessed. Follow official updates and beware fake messages telling you to move your stake.",
       bronnen: [
         {
-          naam: "The Cryptonomist – Binance and Coinbase token reviews, 24 December 2026",
-          url: "https://en.cryptonomist.ch/2026/12/24/cryptocurrency-exchange-delisting/"
+          naam: "Bitz Digest – 26 December 2026",
+          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
+        },
+        {
+          naam: "CryptoClick – Bitcoin, ETF inflows and Lido breach, 26 December 2026",
+          url: "https://cryptoclick.io/articles/bitcoin-holds-near-49800-etf-inflows-lido-breach/"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      titel: "Deadline approaches for non-MiCA stablecoins on EU platforms",
-      tekst: "ESMA, the European markets supervisor, expects authorised crypto platforms to have wound down services for stablecoins that do not comply with MiCA, including custody, by 8 January 2027. The expectation was set out in an opinion on 8 October 2026 and is addressed to national supervisors rather than being a new law itself. Some platforms may set an earlier deadline for holders of coins such as USDT.",
-      waarom: "If you hold a stablecoin on a European platform, check that platform's own deadline in good time. Rules and dates can differ per platform, and waiting until the last day can leave few options.",
+      land: "BE",
+      titel: "Belgium: swapping crypto can count as a taxable gain at year-end",
+      tekst: "Since 1 January 2026 Belgium taxes gains on financial assets, including crypto, at 10%, and swapping one coin for another or into a stablecoin can realise a gain even if no euros reach your bank account. The first €10,000 of 2026 gains per person is exempt, shared across financial assets, and with no automatic withholding for crypto you declare it yourself in your 2027 return. Keep your 31 December 2025 balances and transaction exports.",
+      waarom: "What you realise before midnight on 31 December belongs to 2026, and losses only offset gains in the same year, so records matter. This is general information, not tax advice.",
       bronnen: [
         {
-          naam: "CryptoCodes – ESMA stablecoin deadline, updated 24 December 2026",
-          url: "https://www.cryptocodes.eu/news/usdt-exchange-8-january-2027-esma-stablecoins-25-november-2026"
+          naam: "Beleggen voor Dummies – crypto en meerwaardebelasting, 25 december 2026",
+          url: "https://beleggenfordummies.be/crypto-meerwaardebelasting-ruil-en-verlies/"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "NL",
+      titel: "Netherlands: first DAC8 reporting year closes, tax rules unchanged",
+      tekst: "2026 is the first full reporting year under the European DAC8 rules: providers must pass 2026 customer and transaction data to the Belastingdienst by 31 January 2027 and tell clients before that date what they shared. DAC8 adds reporting, not a new tax: private crypto stays in box 3, valued at 1 January at 00:00, with a tax-free allowance of €60,280 for 2027 without a partner.",
+      waarom: "A foreign platform or your own wallet no longer makes holdings invisible. Keep a 1 January screenshot or year overview so your own return matches the provider report; this is general information, not tax advice.",
+      bronnen: [
+        {
+          naam: "Willstreet – crypto onder DAC8 in 2027, 25 december 2026",
+          url: "https://willstreet.nl/artikelen/2026-12-25-crypto-dac8-2027/"
         }
       ]
     }
