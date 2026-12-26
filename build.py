@@ -26,6 +26,10 @@ DOMAIN = "cryptolumora.com"
 PUB = "ca-pub-3975623197483325"
 BRAND = "CryptoLumora"
 EMAIL = "info@cryptolumora.com"
+# IndexNow (Bing e.a.): publieke verificatiesleutel, geen geheim. Het sleutelbestand
+# docs/<sleutel>.txt hoort openbaar op de site te staan; tools/indexnow.py meldt
+# gewijzigde URL's aan. Zie https://www.indexnow.org/documentation
+INDEXNOW_KEY = "3306e16ba340858689d68e03c2a2c8f0"
 
 LANGS = ["en", "nl", "fr", "es", "de", "it"]
 DIRS = {"en": "", "nl": "nl/", "fr": "fr/", "es": "es/", "de": "de/", "it": "it/"}
@@ -551,6 +555,7 @@ def build():
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
     (OUT / "ads.txt").write_text(f"google.com, {PUB.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     (OUT / "CNAME").write_text(f"www.{DOMAIN}\n", encoding="utf-8")
+    (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     print("gebouwd:", count, "pagina's", ("| ONTBREEKT: " + " ".join(missing)) if missing else "")
 
 if __name__ == "__main__":
