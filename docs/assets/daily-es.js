@@ -2,104 +2,96 @@
    Resumen con nuestras palabras + fuentes. Sin consejos de compra o venta.
    El campo "cat" conserva la clave neerlandesa; "land" limita una noticia a un país. */
 window.CB_DAG = {
-  datum: "sábado 26 de diciembre de 2026",
-  iso: "2026-12-26",
-  titel: "El bitcoin baja a unos 49.000 $ en miedo extremo, una brecha de depósitos de Coinbase y una intrusión en un operador de Lido alertan sobre seguridad",
-  kort: "El bitcoin bajó un 0,7 % a primera hora del sábado, hasta unos 49.000 $, tras tocar brevemente los 50.000 $, mientras el sentimiento se mantuvo en miedo extremo, en 15. Coinbase dijo que una brecha al procesar depósitos se llevó parte de su propio dinero sin tocar los fondos de los clientes, y el operador de Lido Launchnodes empezó a retirar validadores tras una intrusión. Las criptomonedas siguen siendo arriesgadas: los precios pueden caer mucho y puedes perder tu dinero. Esto es información, no asesoramiento de inversión.",
+  datum: "domingo 27 de diciembre de 2026",
+  iso: "2026-12-27",
+  titel: "Bitcoin sube ligeramente a unos 49.300 $ con miedo extremo, se congela una pequeña parte de los fondos vinculados a Coinbase",
+  kort: "Bitcoin subió un 0,7 % el domingo a primera hora hasta unos 49.300 $ y Ether ganó un 1,1 % hasta unos 1.579 $, mientras el sentimiento se mantenía en miedo extremo en 16. Un investigador dijo que unos 604.000 $ vinculados al ataque navideño contra Coinbase fueron congelados en Bybit, solo una pequeña parte de la pérdida estimada. Las criptomonedas siguen siendo arriesgadas: los precios pueden caer mucho y puedes perder tu dinero. Esto es información, no asesoramiento de inversión.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ 49.000 $",
-      sub: "26 dic 05:01 · −0,7 % en 24 h"
+      waarde: "≈ 49.300 $",
+      sub: "27 dic 05:01 CET · +0,7 % en 24 h"
     },
     {
       label: "Ether",
-      waarde: "≈ 1.560 $",
-      sub: "26 dic 05:01 · −0,1 % en 24 h"
+      waarde: "≈ 1.579 $",
+      sub: "27 dic 05:01 CET · +1,1 % en 24 h"
     },
     {
       label: "Mercado cripto total",
-      waarde: "≈ 1,82 billones $",
-      sub: "−0,5 % en 24 h"
+      waarde: "≈ 1,79 billones $",
+      sub: "+0,5 % en 24 h"
     },
     {
       label: "Sentimiento",
-      waarde: "15 · miedo extremo",
-      sub: "Índice Fear & Greed, 26 dic"
+      waarde: "16 · miedo extremo",
+      sub: "Índice Fear & Greed, 27 dic"
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "El bitcoin baja a unos 49.000 $, el sentimiento sigue en miedo extremo",
-      tekst: "El bitcoin cotizaba a unos 49.000 $ a primera hora del sábado, un 0,7 % menos en 24 horas tras tocar brevemente los 50.000 $. El ether se mantuvo cerca de 1.560 $, un 0,1 % menos, el mercado cripto total rondaba 1,82 billones $, un 0,5 % menos, y el índice Fear & Greed estaba en 15, en miedo extremo. Los ETF de bitcoin al contado de EE. UU. recibieron 281,7 millones $ el 24 de diciembre, suficiente para cerrar la semana festiva acortada con 7,6 millones $ de entradas netas.",
-      waarom: "Un día de entradas en los ETF no elimina el riesgo, y la menor actividad festiva puede ampliar los movimientos. Usa solo dinero que de verdad puedas permitirte perder.",
+      titel: "Bitcoin sube ligeramente a unos 49.300 $, el sentimiento sigue en miedo extremo",
+      tekst: "Bitcoin cotizaba a unos 49.300 $ el domingo a primera hora, un 0,7 % más en 24 horas y un 4,7 % más en siete días. Ether subió un 1,1 % hasta unos 1.579 $, el mercado cripto total estaba en unos 1,79 billones $, un 0,5 % más, y el índice Fear & Greed marcaba 16, en miedo extremo. La subida no fue pareja: 56 de las 100 monedas más grandes bajaron.",
+      waarom: "Una pequeña subida en un mercado navideño con poca liquidez no elimina el riesgo. Usa solo dinero que de verdad puedas permitirte perder.",
       bronnen: [
         {
-          naam: "Blockdeck – daily brief, 26 December 2026",
-          url: "https://blockdeck.app/daily-brief/2026-12-26"
-        },
-        {
-          naam: "Bitz Digest – 26 December 2026",
-          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
+          naam: "Blockdeck – daily brief, 27 December 2026",
+          url: "https://blockdeck.app/daily-brief/2026-12-27"
         }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Coinbase: la brecha de depósitos se llevó dinero de la empresa, no de los clientes",
-      tekst: "El día de Navidad Coinbase dijo que unos atacantes habían aprovechado una brecha al procesar depósitos para llevarse parte de su propio dinero, que la brecha estaba corregida y que no hubo acceso a sus sistemas ni a las cuentas de clientes. Coinbase no dio ninguna cifra; el rastreador Lookonchain estimó unos 85,6 millones $ movidos a unas 40 carteras, una cifra que Coinbase no ha confirmado.",
-      waarom: "Espera phishing que use esta noticia como cebo. Nunca compartas tu frase de recuperación ni un código de doble factor, y abre la aplicación tú mismo en lugar de seguir enlaces de mensajes urgentes.",
+      titel: "Investigador: unos 604.000 $ vinculados al ataque a Coinbase, congelados en Bybit",
+      tekst: "El sábado, el investigador Darcy Niu, de la empresa de seguridad Salus, dijo que unos 604.095 USDC vinculados al ataque navideño contra Coinbase habían sido congelados en Bybit tras llegar a seis direcciones de depósito en 17 transacciones. Dijo que los preparativos pudieron empezar más de dos meses antes. Coinbase no ha comunicado la pérdida total y dice que los fondos de los clientes no se vieron afectados; el rastreador Lookonchain estimó unos 85,6 millones $, una cifra que Coinbase no ha confirmado.",
+      waarom: "Espera phishing que use esta noticia como cebo. Nunca compartas tu frase de recuperación ni un código de dos factores, y abre la aplicación tú mismo en lugar de seguir enlaces de mensajes urgentes.",
       bronnen: [
         {
-          naam: "SafeTune – Coinbase Christmas exploit, 26 December 2026",
-          url: "https://safetune.net/news/coinbase-christmas-deposit-bug-corporate-cash/"
-        },
-        {
-          naam: "Bitz Digest – 26 December 2026",
-          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
+          naam: "TradingView / Stocktwits – Coinbase exploit funds frozen on Bybit, 27 December 2026",
+          url: "https://www.tradingview.com/news/stocktwits:81b217dc4094b:0-coin-stock-to-face-first-trading-test-since-christmas-exploit-investigator-says-funds-linked-to-attack-frozen-on-bybit/"
         }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "El operador de Lido Launchnodes retira validadores tras una intrusión",
-      tekst: "Lido dijo el 25 de diciembre que Launchnodes había empezado, por precaución, a retirar todos los validadores de Ethereum que opera para el protocolo tras una intrusión en su infraestructura. Los 1.164 validadores, con 185.305 ETH, habían dejado de atestiguar el 23 de diciembre; es participación afectada, no una pérdida confirmada. Lido dijo que los titulares de stETH no tienen que hacer nada, y no se informó de señales de acceso a las claves de los validadores.",
-      waarom: "Hacer staking a través de un operador añade riesgo operativo aunque no se acceda a las claves. Sigue las novedades oficiales y desconfía de mensajes falsos que te pidan mover tu participación.",
+      titel: "Antarctic Wallet primero dijo que los fondos estaban seguros y luego confirmó un hackeo de unos 2,4 millones $",
+      tekst: "Antarctic Wallet dijo a sus usuarios el 26 de diciembre que su dinero estaba seguro y confirmó menos de cuatro horas después que sus sistemas internos habían sido hackeados, con unos 2,4 millones $ contados en la cartera de un atacante. El servicio, que guarda las criptomonedas de sus clientes, sigue sin funcionar y no ha dicho cuánto se llevaron en total ni cuándo podrán volver los usuarios. Dice que cubrirá todas las pérdidas con una reserva de la empresa.",
+      waarom: "El dinero guardado por una empresa solo es tan seguro como esa empresa. Sus propias condiciones dicen que los activos de los usuarios no están asegurados ni cubiertos por una garantía de depósitos, así que nunca dejes en una plataforma más de lo que necesites allí.",
       bronnen: [
         {
-          naam: "Bitz Digest – 26 December 2026",
-          url: "https://news.bitz.io/bitz-digest-2026-12-26/"
-        },
-        {
-          naam: "CryptoClick – Bitcoin, ETF inflows and Lido breach, 26 December 2026",
-          url: "https://cryptoclick.io/articles/bitcoin-holds-near-49800-etf-inflows-lido-breach/"
-        }
-      ]
-    },
-    {
-      cat: "Regelgeving",
-      land: "BE",
-      titel: "Bélgica: cambiar cripto puede contar como ganancia imponible a fin de año",
-      tekst: "Desde el 1 de enero de 2026 Bélgica grava al 10 % las ganancias de activos financieros, incluidas las criptomonedas, y cambiar una moneda por otra o por una stablecoin puede realizar una ganancia aunque no lleguen euros a tu cuenta bancaria. Los primeros 10.000 € de ganancias de 2026 por persona están exentos, en común para todos los activos financieros, y sin retención automática para cripto los declaras tú mismo en tu declaración de 2027. Guarda tus saldos del 31 de diciembre de 2025 y tus exportaciones de operaciones.",
-      waarom: "Lo que realices antes de medianoche del 31 de diciembre pertenece a 2026, y las pérdidas solo compensan ganancias del mismo año, así que tus registros importan. Esto es información general, no asesoramiento fiscal.",
-      bronnen: [
-        {
-          naam: "Beleggen voor Dummies – crypto en meerwaardebelasting, 25 december 2026",
-          url: "https://beleggenfordummies.be/crypto-meerwaardebelasting-ruil-en-verlies/"
+          naam: "OnchainBeat – Antarctic Wallet hack, 26 December 2026",
+          url: "https://onchainbeat.com/news/2026/12/antarctic-wallet-said-funds-were-safe-after-2-4m-hack/"
         }
       ]
     },
     {
       cat: "Regelgeving",
       land: "NL",
-      titel: "Países Bajos: cierra el primer año de reporte DAC8, reglas fiscales sin cambios",
-      tekst: "2026 es el primer año completo de reporte bajo las normas europeas DAC8: los proveedores deben entregar los datos de clientes y operaciones de 2026 al Belastingdienst a más tardar el 31 de enero de 2027 y decir a los clientes antes de esa fecha qué compartieron. DAC8 añade reporte, no un impuesto nuevo: la cripto de particulares sigue en box 3, valorada el 1 de enero a las 00:00, con un patrimonio exento de 60.280 € para 2027 sin pareja.",
-      waarom: "Una plataforma extranjera o tu propia cartera ya no hace invisibles tus tenencias. Guarda una captura o resumen anual del 1 de enero para que tu declaración coincida con el reporte del proveedor; esto es información general, no asesoramiento fiscal.",
+      titel: "Países Bajos: desde 2029, las criptomonedas en propiedad directa tributarán cada año por ganancias no cobradas",
+      tekst: "El Senado neerlandés adoptó el nuevo sistema de la box 3 el 15 de diciembre: desde el 1 de enero de 2029 el impuesto sigue el rendimiento realmente obtenido, al 35,5 % hasta 60.000 € y al 38,5 % por encima, con 1.800 € de rendimiento exentos por persona. Las criptomonedas en propiedad directa son una excepción temporal en 2029: una subida de valor ese año tributa aunque no vendas, mientras que las criptomonedas a través de un fondo o ETF tributan en principio al vender. Hasta 2029 sigue vigente la box 3 actual.",
+      waarom: "Si guardas criptomonedas tú mismo en los Países Bajos, conserva tus datos de compra y los valores de fin de año, para poder demostrar una ganancia o pérdida futura. Esto es información general, no asesoramiento fiscal personal.",
       bronnen: [
         {
-          naam: "Willstreet – crypto onder DAC8 in 2027, 25 december 2026",
-          url: "https://willstreet.nl/artikelen/2026-12-25-crypto-dac8-2027/"
+          naam: "Beleggen.co – crypto in box 3 vanaf 2029, 27 december 2026",
+          url: "https://beleggen.co/nieuws/crypto-box-3-2029-belasting-papieren-winst"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "FR",
+      titel: "Francia: el presupuesto de 2027 no grava los cambios a stablecoins",
+      tekst: "La ley de finanzas francesa para 2027, adoptada el 18 de diciembre, no grava cambiar criptomonedas por una stablecoin, así que ese cambio queda en diferimiento y el impuesto solo se debe cuando vendes por euros. El Consejo Constitucional aún tiene que pronunciarse sobre la ley. El tipo sobre las ventas se mantiene en 2027.",
+      waarom: "Un cambio no gravado en Francia puede contar como venta gravable en otro país, por ejemplo Bélgica, España o Italia. Comprueba la norma donde vives antes de cambiar.",
+      bronnen: [
+        {
+          naam: "Coindaro – impôt crypto en France, mise à jour du 26 décembre 2026",
+          url: "https://www.coindaro.com/fr/apprendre/impot-crypto-france-ce-qui-est-imposable/"
+        },
+        {
+          naam: "CryptoCodes – crypto tax changes 2027 by country, 26 December 2026",
+          url: "https://www.cryptocodes.eu/news/crypto-tax-changes-2027-by-country-26-december-2026"
         }
       ]
     }
