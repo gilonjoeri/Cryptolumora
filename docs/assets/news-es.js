@@ -4,6 +4,137 @@
    El campo "land" (BE, NL, FR, ES) limita una noticia a los lectores de ese país. */
 window.CB_NIEUWS = [
   {
+    week: 52, jaar: 2026, periode: "21–27 de diciembre de 2026", gepubliceerd: "28 de diciembre de 2026",
+    titel: "El bitcoin vuelve hacia los 50.000 $, las cuentas de Binance cierran y Coinbase pierde dinero de la empresa",
+    kort: "El bitcoin subió cerca de un 6 % esta semana y cotizó por encima de 50.000 $ durante tres días, mientras que el ether ganó alrededor de un 2,4 %. El sentimiento se mantuvo en miedo extremo. Las cuentas de Binance en Francia, España, Italia y Polonia cierran el 31 de diciembre, y un fallo en Coinbase permitió a un atacante llevarse dinero de la empresa, aunque los fondos de los clientes no se vieron afectados según la plataforma.",
+    cijfers: [
+      { label: "Bitcoin", waarde: "≈ 49.300 $", sub: "27 dic. · +6,1 % esta semana" },
+      { label: "Ether", waarde: "≈ 1.579 $", sub: "27 dic. · +2,4 % esta semana" },
+      { label: "Tipo de depósito del BCE", waarde: "2,75 %", sub: "desde el 23 de diciembre" },
+      { label: "Sentimiento", waarde: "16 · miedo extremo", sub: "índice Fear & Greed, 27 dic." }
+    ],
+    items: [
+      {
+        cat: "Markt",
+        titel: "El bitcoin gana un 6 % y toca los 50.000 $ tres días seguidos",
+        tekst: "El bitcoin cayó a unos 44.468 $ el lunes, saltó el martes y subió más el jueves, cuando los ETF estadounidenses de bitcoin al contado captaron 281,7 millones de dólares en una sesión reducida, su mayor entrada desde el 8 de diciembre. El viernes el precio llegó a unos 50.705 $, por encima de 50.000 $ por primera vez desde el 10 de diciembre, y también cotizó por encima de ese nivel el sábado y el domingo, para cerrar la semana en unos 49.282 $, un 6,1 % más. El ether subió cerca de un 2,4 % hasta unos 1.579 $, y los ETF de ether añadieron 36,4 millones de dólares el jueves. En las cuatro sesiones, los ETF de bitcoin solo ganaron 7,6 millones de dólares netos, y diciembre sigue con unos 1.700 millones de dólares de salidas.",
+        waarom: "Una subida del 6 % con el sentimiento en miedo extremo (16 en el índice Fear & Greed) muestra lo rápido que pueden girar los precios y el ánimo. Quien compró cerca del máximo de 2025 sigue con pérdidas fuertes: invierte solo dinero que de verdad puedas permitirte perder.",
+        bronnen: [
+          { naam: "ByStock – Crypto weekly report, week 52", url: "https://bystock.fun/report/2026-w52" },
+          { naam: "CryptoWatchDesk – Bitcoin ETFs draw $281.7M on Christmas Eve", url: "https://cryptowatchdesk.com/news/etf-desk-dec-24-bitcoin-etfs-281-7-million-christmas-eve-inflow-erases-weekly-outflows-ether-36-4-million" }
+        ]
+      },
+      {
+        cat: "Macro",
+        titel: "Los tipos más altos del BCE entran en vigor y la Fed sigue aún más alta",
+        tekst: "La tercera subida de tipos del Banco Central Europeo en 2026 entró en vigor el 23 de diciembre: el tipo de depósito pasó del 2,50 % al 2,75 %. El BCE señala el choque energético que mantiene alta la inflación; en noviembre la inflación de la zona euro fue del 3,7 %. En Estados Unidos, la horquilla objetivo de la Reserva Federal es del 4,00 % al 4,25 % desde el 10 de diciembre. La Fed decide de nuevo el 26–27 de enero y el BCE el 4 de febrero.",
+        waarom: "Los tipos más altos hacen más atractivas las cuentas de ahorro y los bonos y encarecen los préstamos, lo que a menudo retira dinero de activos de riesgo como las cripto. Es una de las razones por las que la recuperación sigue siendo frágil.",
+        bronnen: [
+          { naam: "InfoDaily – ECB and Fed raise rates in December", url: "https://www.infodaily.net/business/ecb-fed-bank-of-england-rates-december-2026" },
+          { naam: "The Bleecker Journal – Interest rates are rising again", url: "https://thebleeckerjournal.com/story/fed-ecb-interest-rates-2026" }
+        ]
+      },
+      {
+        cat: "Regelgeving",
+        titel: "El registro MiCA llega a unas 437 empresas; Bitget EU obtiene licencia en Austria",
+        tekst: "El fichero del registro de la ESMA del 22 de diciembre cuenta 437 empresas cripto autorizadas. El nuevo nombre grande es Bitget EU, autorizada por la FMA de Austria el 18 de diciembre y anunciada el 21 de diciembre para cinco servicios, con pasaporte para 29 países, aunque su web europea aún no está operativa y no se ha dado fecha de lanzamiento. KuCoin EU sigue figurando como autorizada, pese a que la FMA le prohibió operar el 7 de diciembre por sus controles de sanciones. Binance sigue sin figurar en el registro.",
+        waarom: "Una licencia no es una garantía de seguridad, y el registro puede ir por detrás de la actuación de un supervisor. Antes de depositar, busca el nombre jurídico exacto de tu plataforma en el registro de la ESMA.",
+        bronnen: [
+          { naam: "Kivorent News – ESMA MiCA register: 437 crypto firms", url: "https://kivorent.news/stories/esma-mica-register-kucoin-bitget-banks" },
+          { naam: "CryptoCodes – Bitget MiCA licence in Austria (in German)", url: "https://www.cryptocodes.eu/de/nachrichten/bitget-mica-lizenz-oesterreich-21-dezember-2026" }
+        ]
+      },
+      {
+        cat: "Regelgeving",
+        titel: "Las cuentas de Binance en Francia, España, Italia y Polonia cierran el 31 de diciembre",
+        tekst: "Binance sigue sin licencia MiCA, y las cuentas en Francia, España, Italia y Polonia, limitadas a retiradas desde el 1 de julio, cierran con efecto desde el 31 de diciembre. Los saldos restantes pagan desde el 29 de noviembre una comisión mensual del 0,025 % o 10 USDC, lo que sea mayor, con otro cargo después del 24 de diciembre. Las cripto que sigan ahí después del 31 de diciembre se tratan como inactivas y pueden convertirse o transferirse según las condiciones de Binance.",
+        waarom: "¿Aún tienes cripto en Binance en uno de estos países? Retíralas antes del 31 de diciembre, a una plataforma autorizada o a tu propia cartera. Comprueba qué sociedad de Binance nombran tus condiciones, porque eso decide si tu cuenta cierra.",
+        bronnen: [
+          { naam: "BeInCrypto – Binance users in 4 EU countries", url: "https://beincrypto.com/binance-eu-accounts-close-december-31/" },
+          { naam: "VarsCoin – Binance EU account closures on 31 December", url: "https://varscoin.com/en/news/binance-mica-eu-account-closure-december-2026" }
+        ]
+      },
+      {
+        cat: "Regelgeving",
+        titel: "Estados Unidos cierra las reglas de las stablecoins antes de que la nueva ley entre en vigor el 18 de enero",
+        tekst: "El 22 de diciembre el supervisor bancario estadounidense OCC dijo que puede suavizar, caso por caso, la regla que obliga a los emisores de stablecoins de pago a mantener un colchón de doce meses de gastos. Al día siguiente el Tesoro estadounidense publicó su regla final: los emisores de hasta 10.000 millones de dólares en stablecoins pueden seguir bajo supervisión de su estado si las normas de este son sustancialmente similares a las federales, y los emisores ya autorizados por un estado reciben un periodo de transición de hasta doce meses. La ley federal de stablecoins, la GENIUS Act, entra en vigor el 18 de enero de 2027.",
+        waarom: "Las stablecoins en dólares reciben reglas más estrictas en Estados Unidos. En Europa, MiCA ya decide qué stablecoins pueden ofrecerte las plataformas, y por eso algunas monedas en dólares siguen desapareciendo de las plataformas europeas.",
+        bronnen: [
+          { naam: "PlainBTC – Treasury and OCC adjust US stablecoin rules", url: "https://plainbtc.com/articles/treasury-occ-genius-act-stablecoin-rules-safe-harbor-dec-2026" },
+          { naam: "CoinAlertNews – OCC rethinks stablecoin buffer", url: "https://coinalertnews.com/news/2026/12/23/occ-stablecoin-buffer-treasury-rules" }
+        ]
+      },
+      {
+        cat: "Veiligheid",
+        titel: "Fallo en Coinbase: se llevaron dinero de la empresa, fondos de clientes intactos",
+        tekst: "El día de Navidad Coinbase confirmó que alguien explotó un fallo en su procesamiento de depósitos para llevarse parte del dinero de la propia empresa. El fallo está corregido y, según Coinbase, no hubo acceso a sus sistemas ni a sus cuentas ni impacto en los fondos de los clientes. Coinbase no dio una cifra; los analistas que siguen la cadena de bloques estiman entre 80 y 86 millones de dólares, sobre todo en USDC con algo de bitcoin envuelto. El 26 de diciembre una empresa de seguridad dijo que unos 604.000 USDC vinculados al atacante habían sido congelados en la plataforma Bybit.",
+        waarom: "Incluso una plataforma grande y cotizada puede caer por un fallo de software. Espera mensajes de phishing que usen esta noticia, no compartas nunca tu frase de recuperación y valora no dejarlo todo en una sola plataforma.",
+        bronnen: [
+          { naam: "CoinDesk – Coinbase exploited for $80 million", url: "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million" },
+          { naam: "DexSheet – Coinbase says bug was used to take corporate cash", url: "https://dexsheet.com/changes/2026-12-25-coinbase-deposit-bug-exploited-corporate-cash-taken/" }
+        ]
+      },
+      {
+        cat: "Veiligheid",
+        titel: "La plataforma turca Paribu pierde 13,6 millones de dólares; permisos antiguos vaciados en otro sitio",
+        tekst: "En la tarde del 22 de diciembre, 39 transacciones movieron unos 13,6 millones de dólares de las carteras calientes de la plataforma turca Paribu en unos doce minutos, antes de que su motor de reglas rechazara más solicitudes. Las retiradas reabrieron el 23 de diciembre, y Paribu dice que cubre la pérdida con fondos propios, con más de la mitad ya repuesta el 26 de diciembre. El 24 de diciembre la red Butter fue explotada mediante permisos antiguos de tokens en las carteras de los usuarios, con estimaciones de entre 2,8 y más de 4 millones de dólares.",
+        waarom: "Las carteras calientes y los permisos olvidados siguen siendo objetivos favoritos. Revoca los permisos que ya no uses y deja solo cantidades pequeñas en las plataformas.",
+        bronnen: [
+          { naam: "The Onchain Diary – Paribu hack: $13.6M from hot wallets", url: "https://theonchaindiary.com/articles/paribu-hot-wallet-hack/" },
+          { naam: "CryptoNews – Crypto hacks tracker 2026", url: "https://cryptonews.mobile/crypto-hacks" }
+        ]
+      },
+      {
+        cat: "Regelgeving", land: "ES",
+        titel: "España: la CNMV advierte de cinco webs no autorizadas",
+        tekst: "El 21 de diciembre el supervisor español CNMV publicó cinco nuevas advertencias sobre empresas no registradas ni autorizadas en España. Tres de ellas venden cripto o inteligencia artificial: una supuesta plataforma con cartera propia, paquetes de minería que prometen hasta un 2,5 % de beneficio diario y un robot de trading con IA. Ninguna puede ofrecer servicios de inversión o cripto en España.",
+        waarom: "Los beneficios diarios prometidos son una señal clásica de fraude. Comprueba cualquier proveedor en el registro de la CNMV o de la ESMA antes de depositar dinero.",
+        bronnen: [
+          { naam: "ComprarBitcoinsLocal – CNMV puts five crypto websites on its blacklist (in Spanish)", url: "https://www.comprarbitcoinslocal.com/2026/12/22/cnmv-cinco-webs-lista-negra-cripto-diciembre/" }
+        ]
+      },
+      {
+        cat: "Regelgeving", land: "DE",
+        titel: "Alemania: la BaFin advierte de 177 webs de trading con IA",
+        tekst: "Desde el 22 de diciembre el supervisor alemán BaFin advierte de 177 webs casi idénticas que prometen hasta 950 € al día con trading cripto asistido por IA. Según la BaFin, los operadores ofrecen servicios bancarios y cripto sin permiso y suplantan la identidad de otras empresas. Es ya la tercera serie de advertencias en torno a la misma cifra de 950 €.",
+        waarom: "Una etiqueta de IA no cambia nada sobre la necesidad de licencia. Busca la empresa en la base de datos de la BaFin y no pagues nunca dinero extra para supuestamente liberar tus beneficios.",
+        bronnen: [
+          { naam: "anwalt.de – BaFin warns about 177 crypto websites (in German)", url: "https://www.anwalt.de/rechtstipps/ki-trading-erfahrungen-bafin-warnt-vor-177-krypto-seiten-295286.html" }
+        ]
+      },
+      {
+        cat: "Regelgeving", land: "IT",
+        titel: "Italia: la CONSOB bloquea ocho webs más, 400 este año",
+        tekst: "El 23 de diciembre el supervisor italiano CONSOB ordenó bloquear ocho webs más, tres de las cuales ofrecían servicios cripto sin autorización. Eso eleva el total de 2026 a 400 webs bloqueadas, un 24 % más que las 322 de 2025; 151 de los bloqueos de este año fueron por cripto. Desde julio de 2019 la CONSOB ha hecho bloquear 1.922 webs, 275 de ellas por actividades cripto.",
+        waarom: "Una web bloqueada puede seguir siendo accesible desde el extranjero, así que una web que funciona no prueba nada. Comprueba que el operador está autorizado antes de invertir.",
+        bronnen: [
+          { naam: "CONSOB – Press release of 23 December 2026 (in Italian)", url: "https://www.consob.it/web/area-pubblica/w/comunicato-stampa-del-23-dicembre-2026" }
+        ]
+      },
+      {
+        cat: "Regelgeving", land: "BE",
+        titel: "Bélgica: cambiar cripto antes de fin de año puede contar como ganancia imponible",
+        tekst: "Desde el 1 de enero de 2026 Bélgica grava las ganancias cripto realizadas al 10 % por encima de una exención anual de 10.000 € por persona, en gestión normal del patrimonio privado; las ganancias especulativas pueden tributar al 33 %. Cada cambio cuenta como venta, incluido cambiar una moneda por otra o por una stablecoin. En las cripto no se retiene nada, así que debes declarar tú mismo las ganancias de 2026 en la declaración que presentas en 2027.",
+        waarom: "Cambiar a una stablecoin no evita el impuesto en Bélgica. Guarda un registro de cada operación y del valor de tus monedas el 31 de diciembre de 2025, que sirve de punto de partida para las tenencias más antiguas.",
+        bronnen: [
+          { naam: "CryptoTax.be – Crypto tax in Belgium: 2026 in review", url: "https://cryptotax.be/en/blog/crypto-belasting-2027-wat-verandert" },
+          { naam: "Hemelaer Invest – Crypto tax in Belgium 2026", url: "https://www.hemelaer-invest.com/en/blog/crypto-tax-belgium/" }
+        ]
+      }
+    ],
+    agenda: [
+      { datum: "31 dic. 2026", tekst: "Las cuentas de Binance en Francia, España, Italia y Polonia cierran. Retira antes." },
+      { datum: "7 ene. 2027", tekst: "Último día para que los clientes de la UE retiren sus fondos de KuCoin Global." },
+      { datum: "8 ene. 2027", tekst: "Bybit EU elimina siete pares de negociación con USDT." },
+      { datum: "18 ene. 2027", tekst: "La ley estadounidense de stablecoins (GENIUS Act) entra en vigor." },
+      { datum: "26–27 ene. 2027", tekst: "Decisión de tipos de la Reserva Federal estadounidense." },
+      { datum: "31 ene. 2027", tekst: "MetaMask cierra su servicio de staking." },
+      { datum: "4 feb. 2027", tekst: "Decisión de tipos del BCE." },
+      { datum: "Primavera de 2027", land: "BE", tekst: "Primera declaración de la renta belga con el nuevo impuesto del 10 % sobre las plusvalías cripto (rentas de 2026)." },
+      { datum: "31 jul 2027", land: "DE", tekst: "La oficina federal tributaria alemana recibe los primeros informes cripto DAC8, sobre 2026." }
+    ]
+  },
+  {
     week: 51, jaar: 2026, periode: "14–20 de diciembre de 2026", gepubliceerd: "21 de diciembre de 2026",
     titel: "El bitcoin da bandazos, la UE aparta a KuCoin y el phishing va a más",
     kort: "El bitcoin osciló esta semana entre unos 43.800 $ y algo más de 47.000 $, y terminó más o menos donde empezó. El ether se recuperó con más fuerza. El BCE subió los tipos por tercera vez este año, la UE prohibió las transacciones con KuCoin Global y una serie de filtraciones de datos alimenta un phishing dirigido.",
