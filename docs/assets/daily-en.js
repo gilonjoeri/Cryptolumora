@@ -2,96 +2,92 @@
    Our own summary plus sources. No buy or sell advice.
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
-  datum: "Sunday 27 December 2026",
-  iso: "2026-12-27",
-  titel: "Bitcoin edges up to about $49,300 in extreme fear, small part of Coinbase-linked funds frozen",
-  kort: "Bitcoin rose 0.7% early on Sunday to about $49,300 and Ether gained 1.1% to about $1,579, while sentiment stayed in extreme fear at 16. An investigator said about $604,000 linked to the Christmas Coinbase exploit was frozen at Bybit, only a small part of the estimated loss. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
+  datum: "Monday 28 December 2026",
+  iso: "2026-12-28",
+  titel: "Bitcoin slips to about $48,600, EU crypto register shows faulty links, Cashtab wallet site offline after attack",
+  kort: "Bitcoin fell 1.4% early on Monday to about $48,600 and Ether lost 0.9% to about $1,560, while sentiment dropped to 13, in extreme fear. A review found faulty links in nearly one in ten white-paper entries in the EU crypto register, and the Cashtab web wallet was taken offline after attackers replaced it with a malicious version. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ $49,300",
-      sub: "27 Dec 05:01 CET · +0.7% in 24h"
+      waarde: "≈ $48,600",
+      sub: "28 Dec 05:01 CET · −1.4% in 24h"
     },
     {
       label: "Ether",
-      waarde: "≈ $1,579",
-      sub: "27 Dec 05:01 CET · +1.1% in 24h"
+      waarde: "≈ $1,560",
+      sub: "28 Dec 05:01 CET · −0.9% in 24h"
     },
     {
       label: "Total crypto market",
-      waarde: "≈ $1.79 trillion",
-      sub: "+0.5% in 24h"
+      waarde: "≈ $1.77 trillion",
+      sub: "−1.1% in 24h"
     },
     {
       label: "Sentiment",
-      waarde: "16 · extreme fear",
-      sub: "Fear & Greed index, 27 Dec"
+      waarde: "13 · extreme fear",
+      sub: "Fear & Greed index, 28 Dec"
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin edges up to about $49,300, sentiment stays in extreme fear",
-      tekst: "Bitcoin traded at about $49,300 early on Sunday, up 0.7% in 24 hours and 4.7% over seven days. Ether rose 1.1% to about $1,579, the total crypto market stood at about $1.79 trillion, up 0.5%, and the Fear & Greed index read 16, in extreme fear. The gain was not shared evenly: 56 of the top 100 coins fell.",
-      waarom: "A small rise in thin holiday trading does not remove the risk. Only use money you can truly afford to lose.",
+      titel: "Bitcoin slips to about $48,600, fear deepens to 13",
+      tekst: "Bitcoin traded at about $48,600 early on Monday, down 1.4% in 24 hours, although it is still up 6.5% over seven days. Ether fell 0.9% to about $1,560 and the total crypto market stood at about $1.77 trillion, down 1.1%. The Fear & Greed index slipped from 16 to 13, deeper into extreme fear.",
+      waarom: "Trading is thin around the holidays, so prices can move quickly on little volume. Only use money you can truly afford to lose.",
       bronnen: [
         {
-          naam: "Blockdeck – daily brief, 27 December 2026",
-          url: "https://blockdeck.app/daily-brief/2026-12-27"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Investigator: about $604,000 linked to Coinbase exploit frozen at Bybit",
-      tekst: "On Saturday, investigator Darcy Niu of security firm Salus said about 604,095 USDC linked to the Christmas Coinbase exploit had been frozen at Bybit after reaching six deposit addresses in 17 transactions. He said preparations may have begun more than two months earlier. Coinbase has not disclosed the total loss and says customer funds were not affected; tracker Lookonchain estimated about $85.6 million, a figure Coinbase has not confirmed.",
-      waarom: "Expect phishing that uses this news as bait. Never share your recovery phrase or a two-factor code, and open the app yourself instead of following links in urgent messages.",
-      bronnen: [
-        {
-          naam: "TradingView / Stocktwits – Coinbase exploit funds frozen on Bybit, 27 December 2026",
-          url: "https://www.tradingview.com/news/stocktwits:81b217dc4094b:0-coin-stock-to-face-first-trading-test-since-christmas-exploit-investigator-says-funds-linked-to-attack-frozen-on-bybit/"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Antarctic Wallet first said funds were safe, then confirmed a hack of about $2.4 million",
-      tekst: "Antarctic Wallet told users on 26 December that their money was safe, then confirmed less than four hours later that its internal systems had been hacked, with about $2.4 million counted in a hacker's wallet. The service, which holds customers' crypto for them, is still offline and has not said how much was taken in total or when users can get back in. It says it will cover all losses from a company reserve.",
-      waarom: "Money held by a company is only as safe as that company. Its own terms say user assets are not insured and not covered by a deposit protection scheme, so never keep more on a platform than you need there.",
-      bronnen: [
-        {
-          naam: "OnchainBeat – Antarctic Wallet hack, 26 December 2026",
-          url: "https://onchainbeat.com/news/2026/12/antarctic-wallet-said-funds-were-safe-after-2-4m-hack/"
+          naam: "Blockdeck – daily brief, 28 December 2026",
+          url: "https://blockdeck.app/daily-brief/2026-12-28"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "NL",
-      titel: "Netherlands: from 2029, directly held crypto taxed yearly on gains you have not cashed in",
-      tekst: "The Dutch Senate adopted the new box 3 system on 15 December: from 1 January 2029 tax follows the return you actually make, at 35.5% up to €60,000 and 38.5% above that, with €1,800 of return exempt per person. Directly held crypto is a temporary exception in 2029: a rise in value that year is taxed even if you do not sell, while crypto held through a fund or ETF is in principle taxed on sale. Until 2029 the current box 3 stays in force.",
-      waarom: "If you hold crypto yourself in the Netherlands, keep your purchase records and year-end values, so a future gain or loss can be shown. This is general information, not personal tax advice.",
+      titel: "EU crypto register: nearly one in ten white-paper links faulty",
+      tekst: "An independent review found problems with 100 of 1,051 white-paper entries in ESMA's interim MiCA register in mid-November: 85 links were broken or did not lead to a white paper, and 15 pointed to other documents. The register has also carried duplicate provider listings and temporarily left out an authorised Danish provider in October. ESMA, which on 15 December again told investors to check the register, says a dedicated system with better data checks is expected around mid-2027.",
+      waarom: "A listing is not an approval: ESMA itself says listed white papers have not been reviewed or approved. Check a provider's exact legal name in the register and with its national regulator before you trust it with money.",
       bronnen: [
         {
-          naam: "Beleggen.co – crypto in box 3 vanaf 2029, 27 december 2026",
-          url: "https://beleggen.co/nieuws/crypto-box-3-2029-belasting-papieren-winst"
+          naam: "TradingView / Cointelegraph – EU MiCA register, 26 December 2026",
+          url: "https://www.tradingview.com/news/cointelegraph:916be6530094b:0-eu-s-mica-crypto-register-shows-cracks-2-years-after-rollout/"
+        }
+      ]
+    },
+    {
+      cat: "Veiligheid",
+      titel: "Cashtab web wallet replaced by malicious version, site taken offline",
+      tekst: "On Sunday between 15:35 and 20:15 UTC, attackers broke into the system that publishes the Cashtab web wallet and put a malicious version online, eCash said. The site has been taken offline for investigation; the mobile app and browser extension were not affected, based on checks so far. Some users' recovery phrases may have been exposed, so anyone who opened the site in that window should move remaining funds to a new wallet and send nothing more to the old one.",
+      waarom: "Even an official address can briefly serve bad code. Never type your recovery phrase into a website that asks for it unexpectedly, and close any Cashtab tab that is still open.",
+      bronnen: [
+        {
+          naam: "TradingView / Binance News – Cashtab attack, 28 December 2026",
+          url: "https://www.tradingview.com/news/binance_news:10e75bd9c094b:0-ecash-says-cashtab-deployment-infrastructure-was-attacked-some-users-seed-phrases-may-be-exposed/"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "FR",
-      titel: "France: 2027 budget does not tax swaps into stablecoins",
-      tekst: "France's finance law for 2027, adopted on 18 December, does not tax exchanging crypto for a stablecoin, so such a swap stays tax-deferred and tax only falls due when you sell for euros. The Constitutional Council still has to rule on the law. The rate on sales stays the same in 2027.",
-      waarom: "A swap that is not taxed in France can still count as a taxable sale in another country, for example Belgium, Spain or Italy. Check the rule where you live before you swap.",
+      land: "BE",
+      titel: "Belgium: gains and losses for 2026 close on 31 December",
+      tekst: "In Belgium, a sale, swap or payment with crypto up to and including 31 December counts for income year 2026, the first year of the 10% capital-gains tax under normal management of private assets. Losses can only be set against gains in the same year; a net loss does not carry over to 2027. The first €10,000 of net gains per person is exempt, across crypto, shares, ETFs and funds together.",
+      waarom: "Put your realised gains and losses for 2026 side by side now and keep your records and year-end balances, so you do not have to rebuild them later. This is general information, not personal tax advice.",
       bronnen: [
         {
-          naam: "Coindaro – impôt crypto en France, mise à jour du 26 décembre 2026",
-          url: "https://www.coindaro.com/fr/apprendre/impot-crypto-france-ce-qui-est-imposable/"
-        },
+          naam: "Cryptotax.be – checklist before 31 December 2026, status 23 December 2026",
+          url: "https://cryptotax.be/en/blog/crypto-eindejaar-checklist-2026"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "AT",
+      titel: "Austria: KuCoin EU still listed without note of FMA business ban",
+      tekst: "ESMA's register update of 22 December still shows KuCoin EU as authorised in Austria with no note of the FMA emergency order from early December that barred it from doing business, a review of the file found. The same file lists 441 provider entries for 437 firms, including Bitget EU, authorised in Austria on 18 December, whose European website is marked as not yet operational.",
+      waarom: "If you are in Austria, check a provider with the FMA itself as well as ESMA: a clean-looking register entry does not prove a firm may currently serve you, and a licence is not a safety guarantee.",
+      bronnen: [
         {
-          naam: "CryptoCodes – crypto tax changes 2027 by country, 26 December 2026",
-          url: "https://www.cryptocodes.eu/news/crypto-tax-changes-2027-by-country-26-december-2026"
+          naam: "Kivorent News – ESMA MiCA register, 26 December 2026",
+          url: "https://kivorent.news/stories/esma-mica-register-kucoin-bitget-banks"
         }
       ]
     }

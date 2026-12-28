@@ -2,96 +2,92 @@
    Résumé avec nos propres mots + sources. Aucun conseil d'achat ou de vente.
    Le champ "cat" garde la clé néerlandaise ; "land" limite une info à un pays. */
 window.CB_DAG = {
-  datum: "dimanche 27 décembre 2026",
-  iso: "2026-12-27",
-  titel: "Le bitcoin monte légèrement à environ 49 300 $ dans une peur extrême, une petite partie des fonds liés à Coinbase gelée",
-  kort: "Le bitcoin a progressé de 0,7 % dimanche matin tôt à environ 49 300 $ et l'ether a gagné 1,1 % à environ 1 579 $, tandis que le sentiment restait en peur extrême à 16. Un enquêteur a dit qu'environ 604 000 $ liés à l'attaque de Noël contre Coinbase avaient été gelés chez Bybit, une petite partie seulement de la perte estimée. Les cryptos restent risquées : les cours peuvent chuter fortement et vous pouvez perdre votre argent. Ceci est une information, pas un conseil en investissement.",
+  datum: "lundi 28 décembre 2026",
+  iso: "2026-12-28",
+  titel: "Le bitcoin glisse à environ 48 600 $, le registre crypto de l'UE montre des liens défectueux, le site du portefeuille Cashtab hors ligne après une attaque",
+  kort: "Le bitcoin a baissé de 1,4 % lundi matin tôt à environ 48 600 $ et l'ether a perdu 0,9 % à environ 1 560 $, tandis que le sentiment tombait à 13, en peur extrême. Un contrôle a trouvé des liens défectueux dans près d'une entrée de livre blanc sur dix du registre crypto de l'UE, et le portefeuille web Cashtab a été mis hors ligne après que des attaquants l'ont remplacé par une version malveillante. Les cryptos restent risquées : les cours peuvent chuter fortement et vous pouvez perdre votre argent. Ceci est une information, pas un conseil en investissement.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ 49 300 $",
-      sub: "27 déc. 05:01 CET · +0,7 % en 24 h"
+      waarde: "≈ 48 600 $",
+      sub: "28 déc. 05:01 CET · −1,4 % en 24 h"
     },
     {
       label: "Ether",
-      waarde: "≈ 1 579 $",
-      sub: "27 déc. 05:01 CET · +1,1 % en 24 h"
+      waarde: "≈ 1 560 $",
+      sub: "28 déc. 05:01 CET · −0,9 % en 24 h"
     },
     {
       label: "Marché crypto total",
-      waarde: "≈ 1,79 billion $",
-      sub: "+0,5 % en 24 h"
+      waarde: "≈ 1,77 billion $",
+      sub: "−1,1 % en 24 h"
     },
     {
       label: "Sentiment",
-      waarde: "16 · peur extrême",
-      sub: "Indice Fear & Greed, 27 déc."
+      waarde: "13 · peur extrême",
+      sub: "Indice Fear & Greed, 28 déc."
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Le bitcoin monte légèrement à environ 49 300 $, le sentiment reste en peur extrême",
-      tekst: "Le bitcoin valait environ 49 300 $ dimanche matin tôt, en hausse de 0,7 % en 24 heures et de 4,7 % sur sept jours. L'ether a progressé de 1,1 % à environ 1 579 $, le marché crypto total atteignait environ 1,79 billion $, en hausse de 0,5 %, et l'indice Fear & Greed affichait 16, en peur extrême. La hausse n'était pas partagée également : 56 des 100 plus grandes monnaies ont baissé.",
-      waarom: "Une petite hausse dans des échanges de fêtes peu liquides ne supprime pas le risque. N'utilisez que de l'argent que vous pouvez vraiment vous permettre de perdre.",
+      titel: "Le bitcoin glisse à environ 48 600 $, la peur s'aggrave à 13",
+      tekst: "Le bitcoin valait environ 48 600 $ lundi matin tôt, en baisse de 1,4 % en 24 heures, même s'il reste en hausse de 6,5 % sur sept jours. L'ether a baissé de 0,9 % à environ 1 560 $ et le marché crypto total s'élevait à environ 1,77 billion $, en baisse de 1,1 %. L'indice Fear & Greed est passé de 16 à 13, plus profondément en peur extrême.",
+      waarom: "Les échanges sont faibles pendant les fêtes, les cours peuvent donc bouger vite sur de petits volumes. N'utilisez que de l'argent que vous pouvez vraiment vous permettre de perdre.",
       bronnen: [
         {
-          naam: "Blockdeck – daily brief, 27 December 2026",
-          url: "https://blockdeck.app/daily-brief/2026-12-27"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Enquêteur : environ 604 000 $ liés à l'attaque Coinbase gelés chez Bybit",
-      tekst: "Samedi, l'enquêteur Darcy Niu, de la société de sécurité Salus, a dit qu'environ 604 095 USDC liés à l'attaque de Noël contre Coinbase avaient été gelés chez Bybit après être arrivés sur six adresses de dépôt en 17 transactions. Selon lui, les préparatifs ont pu commencer plus de deux mois plus tôt. Coinbase n'a pas communiqué la perte totale et dit que les fonds des clients n'ont pas été touchés ; le traqueur Lookonchain a estimé environ 85,6 millions $, un montant que Coinbase n'a pas confirmé.",
-      waarom: "Attendez-vous à du phishing qui utilise cette nouvelle comme appât. Ne partagez jamais votre phrase de récupération ni un code à deux facteurs, et ouvrez l'application vous-même au lieu de suivre les liens de messages urgents.",
-      bronnen: [
-        {
-          naam: "TradingView / Stocktwits – Coinbase exploit funds frozen on Bybit, 27 December 2026",
-          url: "https://www.tradingview.com/news/stocktwits:81b217dc4094b:0-coin-stock-to-face-first-trading-test-since-christmas-exploit-investigator-says-funds-linked-to-attack-frozen-on-bybit/"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Antarctic Wallet a d'abord dit que les fonds étaient en sécurité, puis confirmé un piratage d'environ 2,4 millions $",
-      tekst: "Antarctic Wallet a dit à ses utilisateurs le 26 décembre que leur argent était en sécurité, puis a confirmé moins de quatre heures plus tard que ses systèmes internes avaient été piratés, avec environ 2,4 millions $ comptés dans le portefeuille d'un pirate. Le service, qui conserve les cryptos de ses clients, est toujours hors ligne et n'a pas dit combien a été pris au total ni quand les utilisateurs pourront revenir. Il dit qu'il couvrira toutes les pertes sur une réserve de l'entreprise.",
-      waarom: "L'argent conservé par une entreprise n'est sûr que si cette entreprise l'est. Ses propres conditions disent que les actifs des utilisateurs ne sont ni assurés ni couverts par une garantie des dépôts, alors ne laissez jamais sur une plateforme plus que ce dont vous y avez besoin.",
-      bronnen: [
-        {
-          naam: "OnchainBeat – Antarctic Wallet hack, 26 December 2026",
-          url: "https://onchainbeat.com/news/2026/12/antarctic-wallet-said-funds-were-safe-after-2-4m-hack/"
+          naam: "Blockdeck – daily brief, 28 December 2026",
+          url: "https://blockdeck.app/daily-brief/2026-12-28"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "NL",
-      titel: "Pays-Bas : à partir de 2029, les cryptos détenues directement seront taxées chaque année sur des gains non encaissés",
-      tekst: "Le Sénat néerlandais a adopté le nouveau système de la box 3 le 15 décembre : à partir du 1er janvier 2029, l'impôt suit le rendement réellement obtenu, à 35,5 % jusqu'à 60 000 € et 38,5 % au-delà, avec 1 800 € de rendement exonérés par personne. Les cryptos détenues directement sont une exception temporaire en 2029 : une hausse de valeur cette année-là est taxée même si vous ne vendez pas, tandis que les cryptos détenues via un fonds ou un ETF sont en principe taxées à la vente. Jusqu'en 2029, l'actuelle box 3 reste en vigueur.",
-      waarom: "Si vous détenez vous-même des cryptos aux Pays-Bas, gardez vos justificatifs d'achat et vos valeurs de fin d'année, pour pouvoir montrer un gain ou une perte futur. Ceci est une information générale, pas un conseil fiscal personnel.",
+      titel: "Registre crypto de l'UE : près d'un lien de livre blanc sur dix défectueux",
+      tekst: "Un contrôle indépendant a trouvé, à la mi-novembre, des problèmes dans 100 des 1 051 entrées de livres blancs du registre MiCA provisoire de l'ESMA : 85 liens étaient cassés ou ne menaient pas à un livre blanc, et 15 pointaient vers d'autres documents. Le registre a aussi contenu des prestataires en double et omis temporairement un prestataire danois agréé en octobre. L'ESMA, qui a de nouveau appelé les investisseurs le 15 décembre à vérifier le registre, dit qu'un système dédié avec de meilleurs contrôles de données est attendu vers la mi-2027.",
+      waarom: "Une inscription n'est pas une approbation : l'ESMA dit elle-même que les livres blancs listés n'ont été ni examinés ni approuvés. Vérifiez le nom juridique exact d'un prestataire dans le registre et auprès de son régulateur national avant de lui confier de l'argent.",
       bronnen: [
         {
-          naam: "Beleggen.co – crypto in box 3 vanaf 2029, 27 december 2026",
-          url: "https://beleggen.co/nieuws/crypto-box-3-2029-belasting-papieren-winst"
+          naam: "TradingView / Cointelegraph – EU MiCA register, 26 December 2026",
+          url: "https://www.tradingview.com/news/cointelegraph:916be6530094b:0-eu-s-mica-crypto-register-shows-cracks-2-years-after-rollout/"
+        }
+      ]
+    },
+    {
+      cat: "Veiligheid",
+      titel: "Portefeuille web Cashtab remplacé par une version malveillante, site hors ligne",
+      tekst: "Dimanche entre 15 h 35 et 20 h 15 UTC, des attaquants se sont introduits dans le système qui publie le portefeuille web Cashtab et ont mis en ligne une version malveillante, dit eCash. Le site a été mis hors ligne pour enquête ; l'application mobile et l'extension de navigateur n'étaient pas touchées, selon les contrôles jusqu'ici. Les phrases de récupération de certains utilisateurs ont pu être exposées : quiconque a ouvert le site dans ce créneau doit déplacer les fonds restants vers un nouveau portefeuille et ne plus rien envoyer à l'ancien.",
+      waarom: "Même une adresse officielle peut brièvement servir du mauvais code. Ne tapez jamais votre phrase de récupération sur un site qui la demande de façon inattendue, et fermez tout onglet Cashtab encore ouvert.",
+      bronnen: [
+        {
+          naam: "TradingView / Binance News – Cashtab attack, 28 December 2026",
+          url: "https://www.tradingview.com/news/binance_news:10e75bd9c094b:0-ecash-says-cashtab-deployment-infrastructure-was-attacked-some-users-seed-phrases-may-be-exposed/"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "FR",
-      titel: "France : le budget 2027 ne taxe pas les échanges contre des stablecoins",
-      tekst: "La loi de finances française pour 2027, adoptée le 18 décembre, ne taxe pas l'échange de cryptos contre un stablecoin, donc un tel échange reste en sursis d'imposition et l'impôt n'est dû que lorsque vous vendez contre des euros. Le Conseil constitutionnel doit encore se prononcer sur la loi. Le taux sur les ventes reste le même en 2027.",
-      waarom: "Un échange non taxé en France peut compter comme une vente taxable dans un autre pays, par exemple en Belgique, en Espagne ou en Italie. Vérifiez la règle là où vous vivez avant d'échanger.",
+      land: "BE",
+      titel: "Belgique : les gains et pertes de 2026 se ferment le 31 décembre",
+      tekst: "En Belgique, une vente, un échange ou un paiement en crypto jusqu'au 31 décembre inclus compte pour l'année de revenus 2026, première année de la taxe de 10 % sur les plus-values en gestion normale du patrimoine privé. Les pertes ne peuvent s'imputer que sur les gains de la même année ; une perte nette ne se reporte pas sur 2027. Les premiers 10 000 € de plus-value nette par personne sont exonérés, crypto, actions, ETF et fonds confondus.",
+      waarom: "Mettez dès maintenant vos gains et pertes réalisés de 2026 côte à côte et gardez vos relevés et soldes de fin d'année, pour ne pas devoir les reconstruire plus tard. Ceci est une information générale, pas un conseil fiscal personnel.",
       bronnen: [
         {
-          naam: "Coindaro – impôt crypto en France, mise à jour du 26 décembre 2026",
-          url: "https://www.coindaro.com/fr/apprendre/impot-crypto-france-ce-qui-est-imposable/"
-        },
+          naam: "Cryptotax.be – checklist before 31 December 2026, status 23 December 2026",
+          url: "https://cryptotax.be/en/blog/crypto-eindejaar-checklist-2026"
+        }
+      ]
+    },
+    {
+      cat: "Regelgeving",
+      land: "AT",
+      titel: "Autriche : KuCoin EU toujours listé sans mention de l'interdiction de la FMA",
+      tekst: "La mise à jour du registre de l'ESMA du 22 décembre montre toujours KuCoin EU comme agréé en Autriche, sans mention de l'ordre d'urgence de la FMA de début décembre qui lui interdisait d'exercer, selon un examen du fichier. Le même fichier compte 441 entrées de prestataires pour 437 entreprises, dont Bitget EU, agréé en Autriche le 18 décembre, dont le site européen est marqué comme pas encore en service.",
+      waarom: "Si vous êtes en Autriche, vérifiez un prestataire aussi auprès de la FMA elle-même, pas seulement de l'ESMA : une entrée propre dans le registre ne prouve pas qu'une entreprise peut vous servir aujourd'hui, et un agrément n'est pas une garantie de sécurité.",
+      bronnen: [
         {
-          naam: "CryptoCodes – crypto tax changes 2027 by country, 26 December 2026",
-          url: "https://www.cryptocodes.eu/news/crypto-tax-changes-2027-by-country-26-december-2026"
+          naam: "Kivorent News – ESMA MiCA register, 26 December 2026",
+          url: "https://kivorent.news/stories/esma-mica-register-kucoin-bitget-banks"
         }
       ]
     }
