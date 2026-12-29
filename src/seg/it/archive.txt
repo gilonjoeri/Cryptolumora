@@ -14,3 +14,15 @@ In dollari, arrotondato. *Dicembre: fino al 19 dicembre.
 Mesi
 ### 7
 Filtra per tema
+### 8
+Informazioni su questo archivio
+### 9
+Questo archivio racconta la storia delle criptovalute nel 2026 mese per mese: gli alti e bassi del mercato, le nuove regole fiscali nei paesi europei, i grandi attacchi hacker e le misure delle autorità di vigilanza. Ogni mese combina gli eventi chiave con le cifre — incluso il risultato mensile di bitcoin nel grafico qui sopra — e i link alle fonti, così puoi risalire all'origine di ogni affermazione.
+### 10
+Vogliamo essere onesti su come è stata realizzata questa pagina: i mesi precedenti a dicembre 2026 sono stati compilati a posteriori, nel dicembre 2026, da fonti datate. È una ricostruzione accurata, non articoli pubblicati all'epoca. Il mese in corso è contrassegnato come tale e sarà completato quando il mese sarà del tutto finito. Usa il menu dei mesi per saltare a un periodo e i filtri per argomento per seguire un unico filo — per esempio solo la regolamentazione, o solo gli incidenti di sicurezza — per tutto l'anno.
+### 11
+Leggere le vecchie notizie con spirito critico
+### 12
+Un archivio è utile proprio perché mostra quanto rapidamente cambiano le cose. Un prezzo che in primavera sembrava un picco può sembrare modesto in inverno, e una proposta fiscale che dominava i titoli potrebbe non essere mai diventata legge. Leggi quindi ogni mese come un'istantanea di ciò che si sapeva allora e controlla le regole attuali nella guida del tuo paese prima di agire in base a ciò che trovi qui: aliquote fiscali, scadenze e regole sulle licenze sono già cambiate più volte nel 2026, e cambieranno ancora.
+### 13
+L'archivio ti aiuta anche a vedere schemi che un singolo titolo nasconde: quanto spesso le piattaforme sono state attaccate dopo un rally dei prezzi, come le campagne di phishing hanno seguito le violazioni di dati e come le regole europee sono passate dagli annunci alle scadenze. Riconoscere questi schemi è una delle migliori protezioni per un principiante: la maggior parte delle perdite nelle criptovalute non viene dal mercato in sé, ma da truffe, fretta e regole fraintese.

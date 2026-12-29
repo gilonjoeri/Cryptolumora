@@ -93,36 +93,42 @@ Una estimación simplificada para 2026, sin diferencias autonómicas. Introduce 
 ### 46
 Verde: lo que te queda de tu ganancia. Rojo: impuestos. Importes de ejemplo ya rellenados. Es una estimación, no asesoramiento fiscal.
 ### 47
-Declaración e información
+Ejemplo calculado
 ### 48
-[1]Decláralo tú mismo.[/1] Incluye cada venta y cada permuta en tu declaración de la renta (IRPF), en el apartado de ganancias por transmisión de monedas virtuales.
+Supón que tu ganancia neta en criptomonedas del año es de 8.000 € y que además tienes 1.000 € de otros rendimientos del ahorro, como intereses. Juntos forman una base del ahorro de 9.000 €. Los primeros 6.000 € tributan al 19 % y los siguientes 3.000 € al 21 %. Como la ganancia en criptomonedas se sitúa encima de tus otros rendimientos, el impuesto atribuible a las criptomonedas resulta ser de 1.580 €, una media de alrededor del 19,8 % sobre la ganancia, con el 21 % como tipo más alto alcanzado. Son los importes de ejemplo de la calculadora anterior.
 ### 49
-[1]Cripto en el extranjero: modelo 721.[/1] Si a 31 de diciembre tienes más de 50.000 € en cripto en proveedores fuera de España, debes declararlo en el modelo 721.
+España grava tanto las permutas como las ventas, y utiliza el método FIFO: las primeras monedas que compraste se consideran las primeras que vendes. Eso importa si compraste a precios muy distintos, porque el precio de compra más antiguo decide tu ganancia. Las pérdidas pueden compensarse con otras ganancias patrimoniales y, si quedan, trasladarse durante cuatro años. Es un ejemplo simplificado sin diferencias regionales, no un asesoramiento fiscal personal.
 ### 50
-[1]Hacienda lo ve.[/1] Las plataformas informan a la Agencia Tributaria y, con las normas europeas DAC8, las plataformas cripto de toda Europa transmiten datos de sus clientes desde 2026.
+Declaración e información
 ### 51
-[1]El staking, los préstamos y los airdrops[/1] pueden tributar de otra forma, por ejemplo como rendimientos del capital. Si tienes dudas, pregunta a un asesor fiscal.
+[1]Decláralo tú mismo.[/1] Incluye cada venta y cada permuta en tu declaración de la renta (IRPF), en el apartado de ganancias por transmisión de monedas virtuales.
 ### 52
-Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Para tu caso, consulta a la Agencia Tributaria o a un asesor fiscal.
+[1]Cripto en el extranjero: modelo 721.[/1] Si a 31 de diciembre tienes más de 50.000 € en cripto en proveedores fuera de España, debes declararlo en el modelo 721.
 ### 53
-Fuentes
+[1]Hacienda lo ve.[/1] Las plataformas informan a la Agencia Tributaria y, con las normas europeas DAC8, las plataformas cripto de toda Europa transmiten datos de sus clientes desde 2026.
 ### 54
-[1]Agencia Tributaria – monedas virtuales y modelo 721[/1]
+[1]El staking, los préstamos y los airdrops[/1] pueden tributar de otra forma, por ejemplo como rendimientos del capital. Si tienes dudas, pregunta a un asesor fiscal.
 ### 55
-[1]CNMV – criptoactivos, MiCA y advertencias[/1]
+Esta explicación es información general basada en las normas conocidas en diciembre de 2026. Para tu caso, consulta a la Agencia Tributaria o a un asesor fiscal.
 ### 56
-[1]INCIBE – línea de ayuda en ciberseguridad 017[/1]
+Fuentes
 ### 57
-[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
+[1]Agencia Tributaria – monedas virtuales y modelo 721[/1]
 ### 58
-En resumen
+[1]CNMV – criptoactivos, MiCA y advertencias[/1]
 ### 59
-Del 19 al 30 % sobre las ganancias cripto.
+[1]INCIBE – línea de ayuda en ciberseguridad 017[/1]
 ### 60
-Los cambios entre monedas también tributan.
+[1]ESMA – MiCA y el registro de plataformas autorizadas (en inglés)[/1]
 ### 61
-FIFO: lo primero que entra es lo primero que sale.
+En resumen
 ### 62
-Modelo 721 si tienes más de 50.000 € fuera.
+Del 19 al 30 % sobre las ganancias cripto.
 ### 63
+Los cambios entre monedas también tributan.
+### 64
+FIFO: lo primero que entra es lo primero que sale.
+### 65
+Modelo 721 si tienes más de 50.000 € fuera.
+### 66
 Elige una plataforma con licencia MiCA.

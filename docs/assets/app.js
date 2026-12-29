@@ -139,12 +139,49 @@ window.CB = window.CB || {};
   });
   CB.fillAds();
 
-  /* Cookie-instellingen opnieuw openen (Google-toestemmingsbericht) */
+  /* Cookie-instellingen opnieuw openen (Google-toestemmingsbericht).
+     Opent het Google-venster niet (bericht nog niet actief, geblokkeerd of
+     geen eigen domein), dan toont een terugvalmelding hoe je cookies via
+     je browser beheert, in plaats van dat de knop niets lijkt te doen. */
+  const consentFallback = () => {
+    if (document.getElementById('cb-consent-note')) return;
+    const note = document.createElement('div');
+    note.id = 'cb-consent-note';
+    note.className = 'note';
+    note.setAttribute('role', 'status');
+    note.style.cssText = 'position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;margin:0 auto;box-shadow:var(--shadow)';
+    const txt = document.createElement('p');
+    txt.style.margin = '0 0 10px';
+    txt.textContent = CB.L(
+      'Het cookievenster van Google opende niet. Je kunt cookies altijd beheren of verwijderen via de instellingen van je browser (privacy of sitegegevens). Zonder je toestemming plaatst Google geen gepersonaliseerde advertentiecookies; je keuze van thema, taal en land bewaart deze site alleen in je eigen browser. Meer uitleg staat in het privacybeleid onderaan elke pagina.',
+      'The Google cookie window did not open. You can always manage or delete cookies in your browser settings (privacy or site data). Without your consent, Google does not place personalised advertising cookies; this site keeps your theme, language and country choice only in your own browser. You can read more in the privacy policy at the bottom of every page.',
+      "La fenêtre de cookies de Google ne s'est pas ouverte. Vous pouvez toujours gérer ou supprimer les cookies dans les paramètres de votre navigateur (confidentialité ou données du site). Sans votre consentement, Google ne dépose pas de cookies publicitaires personnalisés ; ce site conserve votre choix de thème, de langue et de pays uniquement dans votre navigateur. Plus d'informations dans la politique de confidentialité en bas de chaque page.",
+      'La ventana de cookies de Google no se abrió. Siempre puedes gestionar o eliminar las cookies en los ajustes de tu navegador (privacidad o datos del sitio). Sin tu consentimiento, Google no coloca cookies publicitarias personalizadas; este sitio guarda tu elección de tema, idioma y país solo en tu propio navegador. Puedes leer más en la política de privacidad al final de cada página.',
+      'Das Cookie-Fenster von Google hat sich nicht geöffnet. Sie können Cookies jederzeit in den Einstellungen Ihres Browsers verwalten oder löschen (Datenschutz oder Websitedaten). Ohne Ihre Einwilligung setzt Google keine personalisierten Werbe-Cookies; diese Website speichert Ihre Auswahl von Design, Sprache und Land nur in Ihrem eigenen Browser. Mehr dazu steht in der Datenschutzerklärung am Ende jeder Seite.',
+      "La finestra dei cookie di Google non si è aperta. Puoi sempre gestire o eliminare i cookie nelle impostazioni del tuo browser (privacy o dati del sito). Senza il tuo consenso, Google non inserisce cookie pubblicitari personalizzati; questo sito conserva la tua scelta di tema, lingua e paese solo nel tuo browser. Puoi leggere di più nell'informativa sulla privacy in fondo a ogni pagina.");
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'btn ghost';
+    close.style.cssText = 'min-height:40px;padding:0 16px';
+    close.textContent = CB.L('Sluiten', 'Close', 'Fermer', 'Cerrar', 'Schließen', 'Chiudi');
+    close.addEventListener('click', () => note.remove());
+    note.append(txt, close);
+    document.body.appendChild(note);
+    close.focus();
+  };
   document.querySelectorAll('[data-consent]').forEach(b => b.addEventListener('click', () => {
-    window.googlefc = window.googlefc || {};
-    window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-    window.googlefc.callbackQueue.push({ CONSENT_DATA_READY: () => window.googlefc.showRevocationMessage() });
-    if (!CB.onOwnDomain) b.textContent = CB.L('Cookie-instellingen (werkt op je eigen domein)', 'Cookie settings (works on your own domain)', 'Paramètres des cookies (fonctionne sur votre propre domaine)', 'Configuración de cookies (funciona en tu propio dominio)', 'Cookie-Einstellungen (funktioniert auf Ihrer eigenen Domain)', 'Impostazioni cookie (funziona sul tuo dominio)');
+    let opened = false;
+    try {
+      window.googlefc = window.googlefc || {};
+      window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+      window.googlefc.callbackQueue.push({
+        CONSENT_DATA_READY: () => {
+          try { window.googlefc.showRevocationMessage(); opened = true; } catch (e) { consentFallback(); }
+        }
+      });
+    } catch (e) { consentFallback(); return; }
+    /* Geen reactie van Google binnen 1,5 seconde = venster niet actief of geblokkeerd. */
+    setTimeout(() => { if (!opened) consentFallback(); }, 1500);
   }));
 
   /* ====== Delen ====== */
