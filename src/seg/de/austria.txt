@@ -97,38 +97,44 @@ Eine vereinfachte Schätzung für 2026. Beträge in Euro eingeben.
 ### 48
 Grün: was Sie behalten. Rot: die Steuer. Beispielbeträge sind eingetragen. Das ist eine Schätzung, keine Steuerberatung.
 ### 49
-Steuererklärung und Meldungen
+Rechenbeispiel
 ### 50
-[1]Österreichische Plattformen behalten die Steuer ein.[/1] Seit 2024 ziehen österreichische Anbieter die 27,5 % selbst ab (KESt). Für die meisten Privatanleger ist die Steuer damit erledigt; Sie müssen sie nicht noch einmal erklären.
+Angenommen, Sie realisieren in einem Jahr Kryptogewinne von 4.000 € und verkaufen außerdem eine andere Position mit einem Verlust von 500 €. Der Verlust kann im selben Jahr verrechnet werden, sodass 3.500 € steuerpflichtig bleiben. Zum festen Satz von 27,5 % beträgt die Steuer 962,50 € und Sie behalten 3.037,50 € der Gewinne. Das sind die Beispielbeträge im Rechner oben.
 ### 51
-[1]Ausländische Plattformen: selbst erklären.[/1] Wurde keine österreichische Steuer einbehalten — typisch bei ausländischen Börsen oder der eigenen Wallet —, erklären Sie die Einkünfte in der Beilage E 1kv Ihrer Steuererklärung: auf Papier bis 30. April, über FinanzOnline bis 30. Juni des Folgejahres.
+Zwei österreichische Details sind hier wichtig. Der Tausch eines Coins in einen anderen wird in diesem Moment nicht besteuert; Ihre ursprünglichen Anschaffungskosten werden übertragen, und die Steuer fällt erst an, wenn Sie schließlich gegen Euro verkaufen. Und wenn Sie eine österreichische Plattform nutzen, behält diese die 27,5 % für Sie ein, während Gewinne auf einer ausländischen Plattform oder aus Ihrer eigenen Wallet von Ihnen in der Beilage E 1kv zu erklären sind. Verluste können nur im selben Jahr verrechnet werden, nicht vorgetragen. Dies ist ein vereinfachtes Beispiel, keine persönliche Steuerberatung.
 ### 52
-[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Österreich dem Krypto-Meldepflichtgesetz, melden Plattformen ab 2026 die Transaktionen ihrer Kunden. Die ersten Meldungen, über 2026, sind bis 31. Juli 2027 fällig.
+Steuererklärung und Meldungen
 ### 53
-[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis — besonders für Krypto, die vor März 2021 gekauft wurde.
+[1]Österreichische Plattformen behalten die Steuer ein.[/1] Seit 2024 ziehen österreichische Anbieter die 27,5 % selbst ab (KESt). Für die meisten Privatanleger ist die Steuer damit erledigt; Sie müssen sie nicht noch einmal erklären.
 ### 54
-Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
+[1]Ausländische Plattformen: selbst erklären.[/1] Wurde keine österreichische Steuer einbehalten — typisch bei ausländischen Börsen oder der eigenen Wallet —, erklären Sie die Einkünfte in der Beilage E 1kv Ihrer Steuererklärung: auf Papier bis 30. April, über FinanzOnline bis 30. Juni des Folgejahres.
 ### 55
-Quellen
+[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Österreich dem Krypto-Meldepflichtgesetz, melden Plattformen ab 2026 die Transaktionen ihrer Kunden. Die ersten Meldungen, über 2026, sind bis 31. Juli 2027 fällig.
 ### 56
-[1]Bundesministerium für Finanzen – steuerliche Behandlung von Kryptowährungen[/1]
+[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis — besonders für Krypto, die vor März 2021 gekauft wurde.
 ### 57
-[1]FMA – MiCA-Lizenzen und Aufsicht[/1]
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
 ### 58
-[1]FMA – welche Krypto-Produkte reguliert sind[/1]
+Quellen
 ### 59
-[1]USP.gv.at – Einkommensteuererklärung und Beilage E 1kv[/1]
+[1]Bundesministerium für Finanzen – steuerliche Behandlung von Kryptowährungen[/1]
 ### 60
-[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+[1]FMA – MiCA-Lizenzen und Aufsicht[/1]
 ### 61
-Kurz gesagt
+[1]FMA – welche Krypto-Produkte reguliert sind[/1]
 ### 62
-Gewinne mit 27,5 % besteuert, keine steuerfreie Haltefrist.
+[1]USP.gv.at – Einkommensteuererklärung und Beilage E 1kv[/1]
 ### 63
-Tausch Krypto gegen Krypto wird nicht besteuert.
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
 ### 64
-Vor März 2021 gekauft? Alte Regeln, heute in der Regel steuerfrei.
+Kurz gesagt
 ### 65
-Österreichische Plattformen behalten die Steuer ein, ausländische nicht.
+Gewinne mit 27,5 % besteuert, keine steuerfreie Haltefrist.
 ### 66
+Tausch Krypto gegen Krypto wird nicht besteuert.
+### 67
+Vor März 2021 gekauft? Alte Regeln, heute in der Regel steuerfrei.
+### 68
+Österreichische Plattformen behalten die Steuer ein, ausländische nicht.
+### 69
 Wählen Sie eine Plattform mit MiCA-Lizenz.

@@ -85,36 +85,42 @@ Una stima semplificata per il 2026. Inserisci gli importi in euro.
 ### 42
 Verde: quello che ti resta del guadagno. Rosso: le tasse. Importi di esempio già inseriti. È una stima, non una consulenza fiscale.
 ### 43
-Dichiarazione e comunicazioni
+Esempio calcolato
 ### 44
-[1]Quadro RT.[/1] Dichiara plusvalenze e minusvalenze sulle cripto nel quadro RT della dichiarazione dei redditi.
+Supponi di realizzare una plusvalenza in criptovalute di 5.000 € nel 2026. Con l'aliquota del 33 % l'imposta è di 1.650 € e conservi 3.350 € della plusvalenza. Non esiste più un'esenzione annua, quindi anche una piccola plusvalenza è tassata dal primo euro. Sono gli importi di esempio della calcolatrice qui sopra; solo le plusvalenze sui token di moneta elettronica in euro restano al 26 %.
 ### 45
-[1]Quadro RW.[/1] Indica il valore delle tue cripto nel quadro RW, ovunque le tenga. Qui si calcola anche l'imposta dello 0,2% sul valore.
+L'Italia tassa anche il semplice possesso di criptovalute. Se le tue partecipazioni valgono 20.000 € a fine anno, l'imposta annua sul valore dello 0,2 % ammonta a 40 €, in aggiunta a eventuali imposte sulle plusvalenze. Dichiari plusvalenze e minusvalenze nel quadro RT della dichiarazione e il valore delle tue partecipazioni nel quadro RW, ovunque tu le tenga: su una piattaforma o nel tuo portafoglio personale. È un esempio semplificato, non una consulenza fiscale personale.
 ### 46
-[1]Il fisco lo vede.[/1] Con le regole europee DAC8, le piattaforme cripto trasmettono dal 2026 le informazioni sui loro clienti alle autorità fiscali.
+Dichiarazione e comunicazioni
 ### 47
-[1]Staking, prestiti e airdrop[/1] possono essere tassati in modo diverso. Nel dubbio, chiedi a un commercialista.
+[1]Quadro RT.[/1] Dichiara plusvalenze e minusvalenze sulle cripto nel quadro RT della dichiarazione dei redditi.
 ### 48
-Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Per la tua situazione, rivolgiti all'Agenzia delle Entrate o a un consulente fiscale.
+[1]Quadro RW.[/1] Indica il valore delle tue cripto nel quadro RW, ovunque le tenga. Qui si calcola anche l'imposta dello 0,2% sul valore.
 ### 49
-Fonti
+[1]Il fisco lo vede.[/1] Con le regole europee DAC8, le piattaforme cripto trasmettono dal 2026 le informazioni sui loro clienti alle autorità fiscali.
 ### 50
-[1]Agenzia delle Entrate – cripto-attività[/1]
+[1]Staking, prestiti e airdrop[/1] possono essere tassati in modo diverso. Nel dubbio, chiedi a un commercialista.
 ### 51
-[1]CONSOB – cripto-attività, MiCA e avvisi[/1]
+Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Per la tua situazione, rivolgiti all'Agenzia delle Entrate o a un consulente fiscale.
 ### 52
-[1]Banca d'Italia – cripto-attività[/1]
+Fonti
 ### 53
-[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
+[1]Agenzia delle Entrate – cripto-attività[/1]
 ### 54
-In breve
+[1]CONSOB – cripto-attività, MiCA e avvisi[/1]
 ### 55
-33% sulle plusvalenze cripto dal 2026.
+[1]Banca d'Italia – cripto-attività[/1]
 ### 56
-Nessuna franchigia annua.
+[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
 ### 57
-Plusvalenze nel quadro RT, valori nel quadro RW.
+In breve
 ### 58
-Imposta annua dello 0,2% sul valore.
+33% sulle plusvalenze cripto dal 2026.
 ### 59
+Nessuna franchigia annua.
+### 60
+Plusvalenze nel quadro RT, valori nel quadro RW.
+### 61
+Imposta annua dello 0,2% sul valore.
+### 62
 Scegli una piattaforma con autorizzazione MiCA.

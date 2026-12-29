@@ -109,40 +109,46 @@ Une estimation simplifiée pour le régime normal. Saisissez les montants en eur
 ### 54
 Vert : partie exonérée. Rouge : partie imposée. Montants d'exemple pré-remplis. C'est une estimation, pas un conseil fiscal.
 ### 55
-Déclaration et signalement
+Exemple chiffré
 ### 56
-[1]Déclarez vous-même.[/1] Pour les actions, une banque belge peut retenir l'impôt automatiquement. Ce n'est pas le cas pour la crypto : vous déclarez vous-même vos plus-values dans votre déclaration à l'impôt des personnes physiques. La première déclaration selon les nouvelles règles porte sur les revenus 2026, remplie en 2027.
+Supposons que vous ayez acheté de la crypto pour 12 000 € en 2026 et que vous l'ayez vendue plus tard la même année pour 26 500 €. Votre gain est de 14 500 €. La même année, vous avez aussi vendu une autre pièce avec une perte de 1 500 €, si bien que votre gain net est de 13 000 €. Les premiers 10 000 € sont exonérés, ce qui laisse 3 000 € imposables à 10 % : un impôt de 300 €. Essayez-le dans le calculateur ci-dessus avec un bénéfice réalisé de 14 500 et des pertes de 1 500.
 ### 57
-[1]Signalez les plateformes étrangères.[/1] Si vous détenez de la crypto sur une plateforme étrangère, vous devez le mentionner dans votre déclaration et le signaler au Point de contact central (PCC) de la Banque nationale de Belgique.
+Deux détails déterminent si cet exemple correspond à votre situation. D'abord, échanger une pièce contre une autre compte aussi comme une vente en Belgique : un échange peut donc créer un gain imposable même si aucun euro n'a atteint votre compte bancaire. Ensuite, l'exonération de 10 000 € est partagée avec vos autres actifs financiers, comme les actions et les fonds : si vous en avez déjà utilisé une partie là, il en reste moins pour la crypto. Ceci est un exemple simplifié, pas un conseil fiscal personnel.
 ### 58
-[1]Le fisc le voit.[/1] Avec les règles européennes DAC8, les plateformes crypto transmettent automatiquement des informations sur leurs clients au fisc à partir de 2026. Le trading anonyme appartient pratiquement au passé.
+Déclaration et signalement
 ### 59
-[1]Le staking, les prêts et les airdrops[/1] peuvent être imposés autrement que les plus-values ordinaires. En cas de doute, demandez à un comptable ou un conseiller fiscal.
+[1]Déclarez vous-même.[/1] Pour les actions, une banque belge peut retenir l'impôt automatiquement. Ce n'est pas le cas pour la crypto : vous déclarez vous-même vos plus-values dans votre déclaration à l'impôt des personnes physiques. La première déclaration selon les nouvelles règles porte sur les revenus 2026, remplie en 2027.
 ### 60
-Cette explication est une information générale fondée sur la loi telle que connue en décembre 2026. Les règles et les détails peuvent encore changer. Pour votre situation, consultez un conseiller fiscal, ou les informations du SPF Finances et de Wikifin.
+[1]Signalez les plateformes étrangères.[/1] Si vous détenez de la crypto sur une plateforme étrangère, vous devez le mentionner dans votre déclaration et le signaler au Point de contact central (PCC) de la Banque nationale de Belgique.
 ### 61
-Sources
+[1]Le fisc le voit.[/1] Avec les règles européennes DAC8, les plateformes crypto transmettent automatiquement des informations sur leurs clients au fisc à partir de 2026. Le trading anonyme appartient pratiquement au passé.
 ### 62
-[1]Wikifin (FSMA) – La taxe sur les plus-values (en néerlandais)[/1]
+[1]Le staking, les prêts et les airdrops[/1] peuvent être imposés autrement que les plus-values ordinaires. En cas de doute, demandez à un comptable ou un conseiller fiscal.
 ### 63
-[1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
+Cette explication est une information générale fondée sur la loi telle que connue en décembre 2026. Les règles et les détails peuvent encore changer. Pour votre situation, consultez un conseiller fiscal, ou les informations du SPF Finances et de Wikifin.
 ### 64
-[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
+Sources
 ### 65
-[1]ESMA – MiCA et le registre des plateformes agréées[/1]
+[1]Wikifin (FSMA) – La taxe sur les plus-values (en néerlandais)[/1]
 ### 66
-[1]FSMA – Attention à la fraude (en néerlandais)[/1]
+[1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
 ### 67
-[1]Wikifin – Publicité et supervision de la crypto (en néerlandais)[/1]
+[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
 ### 68
-En bref
+[1]ESMA – MiCA et le registre des plateformes agréées[/1]
 ### 69
-Détenir n'est pas taxé ; vendre et échanger, si.
+[1]FSMA – Attention à la fraude (en néerlandais)[/1]
 ### 70
-10 % au-delà d'une exonération annuelle de 10 000 €.
+[1]Wikifin – Publicité et supervision de la crypto (en néerlandais)[/1]
 ### 71
-À déclarer soi-même, rien n'est retenu.
+En bref
 ### 72
-Choisissez une plateforme avec un agrément MiCA.
+Détenir n'est pas taxé ; vendre et échanger, si.
 ### 73
+10 % au-delà d'une exonération annuelle de 10 000 €.
+### 74
+À déclarer soi-même, rien n'est retenu.
+### 75
+Choisissez une plateforme avec un agrément MiCA.
+### 76
 Notez toutes vos transactions.

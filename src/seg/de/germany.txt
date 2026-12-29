@@ -99,40 +99,46 @@ Eine vereinfachte Schätzung für 2026, ohne Kirchensteuer. Beträge in Euro ein
 ### 49
 Grün: steuerfreie Gewinne. Rot: steuerpflichtige Gewinne. Beispielbeträge sind eingetragen. Das ist eine Schätzung, keine Steuerberatung.
 ### 50
-Die geplante Reform
+Rechenbeispiel
 ### 51
-Mit seinen Haushaltsplänen für 2027, vorgestellt im Juli 2026, kündigte die Bundesregierung an, die steuerfreie Haltefrist abschaffen zu wollen. Am 30. September 2026 veröffentlichte das Bundesfinanzministerium einen Referentenentwurf: Krypto, die nach dem 31. Dezember 2026 gekauft wird, würde zu den Einkünften aus Kapitalvermögen zählen und pauschal mit 25 % besteuert, egal wie lange Sie sie halten. Für vorher gekaufte Krypto blieben die alten Regeln.
+Angenommen, Sie verkaufen in einem Jahr zwei Positionen. Coins, die Sie länger als ein Jahr gehalten haben, brachten einen Gewinn von 3.000 €: Dieser Teil ist steuerfrei, gleichgültig wie hoch er ist. Coins, die Sie nur acht Monate gehalten haben, brachten einen Gewinn von 1.500 €. Weil das die Freigrenze von 1.000 € übersteigt, sind die gesamten 1.500 € zu Ihrem persönlichen Satz steuerpflichtig; bei einem angenommenen Satz von 30 % beträgt die Steuer 450 €. Das sind die Beispielbeträge im Rechner oben.
 ### 52
-Das ist kein Gesetz. Der Entwurf wurde bis zur Kabinettssitzung am 16. Dezember 2026 nicht beschlossen, und ob und wie die Reform 2027 wieder aufgegriffen wird, ist offen. Wir berichten in den [1]News der Woche[/1], sobald etwas entschieden ist.
+Die Grenze ist eine Freigrenze, kein Freibetrag. Hätten Ihre Gewinne innerhalb des Jahres insgesamt 900 € statt 1.500 € betragen, wäre gar keine Steuer fällig; ab 1.000 € wird der gesamte Betrag steuerpflichtig, nicht nur der Teil über 1.000 €. Ein Tausch in einen anderen Coin zählt als Verkauf und startet eine neue Jahresfrist für den neuen Coin, bewahren Sie also Kaufdaten und Preise als Nachweis auf. Dies ist ein vereinfachtes Beispiel, keine persönliche Steuerberatung.
 ### 53
-Steuererklärung und Meldungen
+Die geplante Reform
 ### 54
-[1]Selbst erklären.[/1] Steuerpflichtige private Veräußerungsgeschäfte tragen Sie in der Anlage SO Ihrer Steuererklärung ein.
+Mit seinen Haushaltsplänen für 2027, vorgestellt im Juli 2026, kündigte die Bundesregierung an, die steuerfreie Haltefrist abschaffen zu wollen. Am 30. September 2026 veröffentlichte das Bundesfinanzministerium einen Referentenentwurf: Krypto, die nach dem 31. Dezember 2026 gekauft wird, würde zu den Einkünften aus Kapitalvermögen zählen und pauschal mit 25 % besteuert, egal wie lange Sie sie halten. Für vorher gekaufte Krypto blieben die alten Regeln.
 ### 55
-[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Deutschland umgesetzt durch das Kryptowerte-Steuertransparenzgesetz, melden Plattformen die Transaktionen ihrer Kunden. Das Bundeszentralamt für Steuern erhält die Meldungen für 2026 bis zum 31. Juli 2027.
+Das ist kein Gesetz. Der Entwurf wurde bis zur Kabinettssitzung am 16. Dezember 2026 nicht beschlossen, und ob und wie die Reform 2027 wieder aufgegriffen wird, ist offen. Wir berichten in den [1]News der Woche[/1], sobald etwas entschieden ist.
 ### 56
-[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis, dass die Haltefrist abgelaufen ist.
+Steuererklärung und Meldungen
 ### 57
-Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
+[1]Selbst erklären.[/1] Steuerpflichtige private Veräußerungsgeschäfte tragen Sie in der Anlage SO Ihrer Steuererklärung ein.
 ### 58
-Quellen
+[1]Das Finanzamt sieht es.[/1] Nach den EU-Regeln DAC8, in Deutschland umgesetzt durch das Kryptowerte-Steuertransparenzgesetz, melden Plattformen die Transaktionen ihrer Kunden. Das Bundeszentralamt für Steuern erhält die Meldungen für 2026 bis zum 31. Juli 2027.
 ### 59
-[1]Bundesministerium der Finanzen – Besteuerung von Kryptowerten[/1]
+[1]Bewahren Sie Belege auf.[/1] Kaufdaten, Preise und Wallet-Transfers sind Ihr Nachweis, dass die Haltefrist abgelaufen ist.
 ### 60
-[1]BaFin – Kryptowerte, MiCA und Unternehmensdatenbank[/1]
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Für Ihre eigene Situation wenden Sie sich an Ihr Finanzamt oder eine Steuerberatung.
 ### 61
-[1]Bundeszentralamt für Steuern – DAC8-Meldungen[/1]
+Quellen
 ### 62
-[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+[1]Bundesministerium der Finanzen – Besteuerung von Kryptowerten[/1]
 ### 63
-Kurz gesagt
+[1]BaFin – Kryptowerte, MiCA und Unternehmensdatenbank[/1]
 ### 64
-Länger als ein Jahr gehalten: steuerfrei.
+[1]Bundeszentralamt für Steuern – DAC8-Meldungen[/1]
 ### 65
-Innerhalb eines Jahres: persönlicher Steuersatz.
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
 ### 66
-Unter 1.000 € private Veräußerungsgewinne: keine Steuer.
+Kurz gesagt
 ### 67
-Die Reform für 2027 ist noch kein Gesetz.
+Länger als ein Jahr gehalten: steuerfrei.
 ### 68
+Innerhalb eines Jahres: persönlicher Steuersatz.
+### 69
+Unter 1.000 € private Veräußerungsgewinne: keine Steuer.
+### 70
+Die Reform für 2027 ist noch kein Gesetz.
+### 71
 Wählen Sie eine Plattform mit MiCA-Lizenz.
