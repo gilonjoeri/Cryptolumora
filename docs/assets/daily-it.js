@@ -2,92 +2,96 @@
    Riassunto con parole nostre più fonti. Nessun consiglio di acquisto o vendita.
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
- "datum": "lunedì 28 dicembre 2026",
- "iso": "2026-12-28",
- "titel": "Bitcoin scende a circa 48.600 $, registro cripto UE con link difettosi, sito del portafoglio Cashtab offline dopo un attacco",
- "kort": "Bitcoin è sceso dell'1,4% lunedì mattina presto a circa 48.600 $ ed Ether ha perso lo 0,9% a circa 1.560 $, mentre il sentiment è calato a 13, in paura estrema. Un controllo ha trovato link difettosi in quasi una voce di white paper su dieci del registro cripto UE, e il portafoglio web Cashtab è stato messo offline dopo che gli attaccanti lo hanno sostituito con una versione dannosa. Le cripto restano rischiose: i prezzi possono cadere forte e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
+ "datum": "martedì 29 dicembre 2026",
+ "iso": "2026-12-29",
+ "titel": "Bitcoin si riprende verso 48.900 $, Mt. Gox sposta 1,66 miliardi di dollari in bitcoin, le piattaforme olandesi chiedono dati fiscali",
+ "kort": "Bitcoin è salito dell'1,5% martedì mattina, a circa 48.900 $, dopo essere sceso brevemente sotto 48.000 $, ed ether ha guadagnato il 2,0% a circa 1.571 $, mentre il sentiment restava in paura estrema a 12. Portafogli collegati alla piattaforma fallita Mt. Gox hanno spostato circa 34.358 bitcoin, e nei Paesi Bassi le piattaforme chiedono ai clienti dati fiscali secondo le regole europee DAC8. La cripto resta rischiosa: i prezzi possono cadere molto e puoi perdere i tuoi soldi. Questa è un'informazione, non un consiglio di investimento.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 48.600 $",
-   "sub": "28 dic 05:01 CET · −1,4% in 24 ore"
+   "waarde": "≈ 48.900 $",
+   "sub": "29 dic 08:11 CET · +1,5% in 24h"
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.560 $",
-   "sub": "28 dic 05:01 CET · −0,9% in 24 ore"
+   "waarde": "≈ 1.571 $",
+   "sub": "29 dic 08:11 CET · +2,0% in 24h"
   },
   {
    "label": "Mercato cripto totale",
-   "waarde": "≈ 1,77 bilioni $",
-   "sub": "−1,1% in 24 ore"
+   "waarde": "≈ 1,80 bilioni $",
+   "sub": "+1,4% in 24h"
   },
   {
    "label": "Sentiment",
-   "waarde": "13 · paura estrema",
-   "sub": "Indice Fear & Greed, 28 dic"
+   "waarde": "12 · paura estrema",
+   "sub": "Indice Fear & Greed, 29 dic"
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin scende a circa 48.600 $, la paura si approfondisce a 13",
-   "tekst": "Bitcoin valeva circa 48.600 $ lunedì mattina presto, in calo dell'1,4% in 24 ore, anche se resta in rialzo del 6,5% su sette giorni. Ether è sceso dello 0,9% a circa 1.560 $ e il mercato cripto totale era di circa 1,77 bilioni $, in calo dell'1,1%. L'indice Fear & Greed è passato da 16 a 13, più a fondo nella paura estrema.",
-   "waarom": "Durante le feste si scambia poco, quindi i prezzi possono muoversi in fretta con volumi bassi. Usa solo denaro che puoi davvero permetterti di perdere.",
+   "titel": "Bitcoin di nuovo vicino a 48.900 $ dopo la discesa sotto 48.000 $",
+   "tekst": "Bitcoin valeva circa 48.900 $ martedì mattina alle 08:11 CET, in rialzo dell'1,5% in 24 ore, dopo essere sceso fino a 47.647 $ su Kraken durante la sessione. Ether ha guadagnato il 2,0% a circa 1.571 $ e il mercato cripto totale era di circa 1,80 bilioni di dollari, in rialzo dell'1,4%. L'indice Fear & Greed è sceso da 13 a 12, ancora in paura estrema.",
+   "waarom": "A fine anno si negozia poco, quindi i prezzi possono muoversi in fretta con volumi bassi. Usa solo soldi che puoi davvero permetterti di perdere.",
    "bronnen": [
     {
-     "naam": "Blockdeck – daily brief, 28 December 2026",
-     "url": "https://blockdeck.app/daily-brief/2026-12-28"
+     "naam": "Enter The Crypto – daily brief, 29 December 2026",
+     "url": "https://www.enterthecrypto.com/articles/daily-brief-2026-12-29"
+    },
+    {
+     "naam": "AltcoinBuzz – Fear & Greed Index, 29 December 2026",
+     "url": "https://www.altcoinbuzz.io/markets/fear-and-greed-index"
     }
    ]
   },
   {
-   "cat": "Regelgeving",
-   "titel": "Registro cripto UE: quasi un link a white paper su dieci difettoso",
-   "tekst": "Un controllo indipendente ha trovato a metà novembre problemi in 100 delle 1.051 voci di white paper del registro MiCA provvisorio dell'ESMA: 85 link erano rotti o non portavano a un white paper, e 15 puntavano ad altri documenti. Il registro ha anche contenuto fornitori duplicati e omesso temporaneamente un fornitore danese autorizzato in ottobre. L'ESMA, che il 15 dicembre ha di nuovo invitato gli investitori a controllare il registro, dice che un sistema dedicato con controlli dati migliori è atteso verso metà 2027.",
-   "waarom": "Essere in elenco non è un'approvazione: l'ESMA stessa dice che i white paper elencati non sono stati esaminati né approvati. Controlla il nome giuridico esatto di un fornitore nel registro e presso la sua autorità nazionale prima di affidargli denaro.",
+   "cat": "Bedrijven",
+   "titel": "Portafogli Mt. Gox spostano 1,66 miliardi di dollari in bitcoin; Strategy non compra nulla",
+   "tekst": "Portafogli collegati alla piattaforma fallita Mt. Gox hanno spostato circa 34.358 bitcoin, per un valore di circa 1,66 miliardi di dollari, verso indirizzi sconosciuti nella notte tra domenica e lunedì: il primo grande movimento da giugno. Non ci sono segnali che le monete siano state vendute o pagate ai creditori, e il curatore non ha spiegato il trasferimento. Strategy, il più grande detentore aziendale di bitcoin, ha raccolto 300 milioni di dollari vendendo azioni tra il 21 e il 27 dicembre, ma non ha comprato bitcoin, usando 242,6 milioni per riacquistare azioni privilegiate; le sue disponibilità sono rimaste a 855.000 bitcoin.",
+   "waarom": "Un trasferimento non è una vendita. Movimenti così grandi possono innervosire il mercato, ma diventano pressione di vendita solo se le monete arrivano davvero su una piattaforma.",
    "bronnen": [
     {
-     "naam": "TradingView / Cointelegraph – EU MiCA register, 26 December 2026",
-     "url": "https://www.tradingview.com/news/cointelegraph:916be6530094b:0-eu-s-mica-crypto-register-shows-cracks-2-years-after-rollout/"
+     "naam": "FXStreet – Mt. Gox wallets and Strategy, 28 December 2026",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Portafoglio web Cashtab sostituito da una versione dannosa, sito offline",
-   "tekst": "Domenica tra le 15:35 e le 20:15 UTC, attaccanti sono entrati nel sistema che pubblica il portafoglio web Cashtab e hanno messo online una versione dannosa, dice eCash. Il sito è stato messo offline per le indagini; l'app mobile e l'estensione del browser non erano colpite, secondo i controlli finora. Le frasi di recupero di alcuni utenti potrebbero essere state esposte, quindi chi ha aperto il sito in quella finestra dovrebbe spostare i fondi restanti in un nuovo portafoglio e non inviare più nulla al vecchio.",
-   "waarom": "Anche un indirizzo ufficiale può servire codice cattivo per un po'. Non digitare mai la tua frase di recupero su un sito che la chiede in modo inatteso, e chiudi ogni scheda Cashtab ancora aperta.",
+   "titel": "L'attaccante di Coinbase ha testato piattaforme per 19 mesi, dice un rapporto",
+   "tekst": "La società di analisi BitOK ha riferito il 28 dicembre che l'attaccante dietro l'exploit di Coinbase il giorno di Natale ha passato circa 19 mesi a testare piattaforme e ha riutilizzato circa 409.000 $ in stablecoin in falsi depositi per sottrarre circa 87,6 milioni di dollari stimati. Coinbase non ha confermato quella cifra, dice che i fondi dei clienti non sono stati toccati e che la falla è corretta, e il 28 dicembre ha condiviso dettagli con il gruppo Crypto ISAC e altre piattaforme.",
+   "waarom": "Apri tu stesso l'app o il sito della tua piattaforma invece di usare un link in un messaggio, e non condividere mai password, codice di accesso o frase di recupero.",
    "bronnen": [
     {
-     "naam": "TradingView / Binance News – Cashtab attack, 28 December 2026",
-     "url": "https://www.tradingview.com/news/binance_news:10e75bd9c094b:0-ecash-says-cashtab-deployment-infrastructure-was-attacked-some-users-seed-phrases-may-be-exposed/"
+     "naam": "ChainHandbook – Coinbase attacker report, 28 December 2026",
+     "url": "https://chainhandbook.com/news/coinbase-hacker-tested-exchanges-19-months/"
+    }
+   ]
+  },
+  {
+   "cat": "Regelgeving",
+   "land": "NL",
+   "titel": "Paesi Bassi: le piattaforme chiedono il numero di servizio al cittadino per DAC8",
+   "tekst": "Ai clienti olandesi delle piattaforme cripto viene chiesto il numero di servizio al cittadino (BSN) e altri dati fiscali, perché secondo le regole europee DAC8 le piattaforme raccolgono dati su clienti e transazioni dal 1° gennaio 2026. Le piattaforme che dichiarano nei Paesi Bassi devono trasmettere i dati del 2026 all'amministrazione fiscale entro il 31 gennaio 2027. Chi non fornisce i dati in tempo può perdere temporaneamente l'accesso ad alcune funzioni del conto.",
+   "waarom": "I criminali possono sfruttare richieste così per il phishing. Controlla tu stesso la richiesta nell'app o sul sito ufficiale e non usare link dai messaggi.",
+   "bronnen": [
+    {
+     "naam": "CurrentCrypto – BSN-verzoeken voor DAC8, 28 december 2026",
+     "url": "https://currentcrypto.nl/cryptobeurzen-vragen-nederlandse-klanten-om-bsn-voor-dac8-regels/"
     }
    ]
   },
   {
    "cat": "Regelgeving",
    "land": "BE",
-   "titel": "Belgio: guadagni e perdite del 2026 si chiudono il 31 dicembre",
-   "tekst": "In Belgio, una vendita, uno scambio o un pagamento in cripto fino al 31 dicembre compreso conta per l'anno di reddito 2026, primo anno dell'imposta del 10% sulle plusvalenze nella gestione normale del patrimonio privato. Le perdite si possono compensare solo con guadagni dello stesso anno; una perdita netta non passa al 2027. I primi 10.000 € di plusvalenza netta a persona sono esenti, sommando cripto, azioni, ETF e fondi.",
-   "waarom": "Metti ora fianco a fianco i tuoi guadagni e le tue perdite realizzati nel 2026 e conserva documenti e saldi di fine anno, così non dovrai ricostruirli dopo. Questa è informazione generale, non consulenza fiscale personale.",
+   "titel": "Belgio: scambiare una moneta con un'altra può contare per le tasse",
+   "tekst": "In Belgio, scambiare bitcoin con un'altra cripto può realizzare un guadagno imponibile per il 2026, secondo le indicazioni dell'amministrazione fiscale. Dal 1° gennaio 2026 si applica un'imposta del 10% sulle plusvalenze nella gestione normale del patrimonio privato, con un'esenzione di 10.000 € a persona per l'insieme delle plusvalenze interessate; spostare semplicemente le stesse monete tra i tuoi portafogli non crea alcun guadagno. Regole diverse possono valere per il trading speculativo o professionale.",
+   "waarom": "Tieni un registro dei tuoi scambi e delle tue vendite prima della fine dell'anno, così non dovrai ricostruirli dopo. Questa è un'informazione generale, non un consiglio fiscale personale.",
    "bronnen": [
     {
-     "naam": "Cryptotax.be – checklist before 31 December 2026, status 23 December 2026",
-     "url": "https://cryptotax.be/en/blog/crypto-eindejaar-checklist-2026"
-    }
-   ]
-  },
-  {
-   "cat": "Regelgeving",
-   "land": "AT",
-   "titel": "Austria: KuCoin EU ancora in elenco senza nota sul divieto FMA",
-   "tekst": "L'aggiornamento del registro ESMA del 22 dicembre mostra ancora KuCoin EU come autorizzato in Austria, senza nota sull'ordine d'emergenza della FMA di inizio dicembre che gli vietava di operare, secondo un esame del file. Lo stesso file contiene 441 voci di fornitori per 437 imprese, inclusa Bitget EU, autorizzata in Austria il 18 dicembre, il cui sito europeo è segnato come non ancora operativo.",
-   "waarom": "Se sei in Austria, controlla un fornitore anche presso la FMA stessa, non solo l'ESMA: una voce pulita nel registro non prova che un'impresa possa servirti oggi, e un'autorizzazione non è una garanzia di sicurezza.",
-   "bronnen": [
-    {
-     "naam": "Kivorent News – ESMA MiCA register, 26 December 2026",
-     "url": "https://kivorent.news/stories/esma-mica-register-kucoin-bitget-banks"
+     "naam": "Crypto Insiders – ruil van bitcoin en Belgische belasting, december 2026",
+     "url": "https://www.crypto-insiders.nl/nieuws/belastingen/ook-ruil-van-bitcoin-kan-in-belgie-meetellen-voor-de-belasting/"
     }
    ]
   }
