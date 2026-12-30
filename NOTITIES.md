@@ -1,3 +1,10 @@
+# CryptoLumora: stand op 30 december 2026
+- Werkafspraken: AGENTS.md. Alles hieronder is het oude bouwlogboek van 21 december, alleen nog als achtergrond.
+- Nieuws, archieven en woordenlijst staan sinds 30-12-2026 als gewone tekst in de HTML (tools/render.py). Elke week heeft een eigen pagina.
+- Belastingvergelijker voor acht landen toegevoegd (tools/vergelijk.py).
+- Landgidsen en calculators gelden voor 2026. Begin januari 2027 nakijken: NL box 3 (heffingsvrij 60.280, overige bezittingen 6,37% volgens PwC, nog te bevestigen), vrijstelling BE (geindexeerd), DE-hervorming.
+- Groeipunt: dagarchief-<taal>.js wordt elke dag ongeveer 6 kB groter. Rond de zomer van 2027 splitsen per kwartaal.
+
 # CryptoLumora — voortgang (bijgewerkt na elke stap)
 Doel (gebruiker, 21 dec 2026): site cryptolumora.com in 6 talen (en root, nl/, fr/, es/, de/, it/) met landkeuze
 BE NL FR ES DE IT + EU(=ander land). Landspecifieke uitleg alleen voor dat land (data-only). Logo's uit ZIP

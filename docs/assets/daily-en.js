@@ -48,12 +48,12 @@ window.CB_DAG = {
     {
       cat: "Regelgeving",
       titel: "EU platforms must clear non-MiCA stablecoins by 8 January",
-      tekst: "EU crypto platforms must finish clearing remaining exposure to stablecoins that do not comply with MiCA by 8 January 2027 at the latest, according to an ESMA supervisory opinion reported on 29 December. The restriction covers services such as trading, transfers, custody and advice; regulators may still allow limited exit services such as selling, exchanging or withdrawing, but no new purchases. Holding such a token yourself is not banned, and USDT, which has no MiCA authorisation, is reported to be the most affected.",
+      tekst: "EU crypto platforms must finish clearing remaining exposure to stablecoins that do not comply with MiCA by 8 January 2027 at the latest, according to an ESMA opinion of 8 October 2026. The restriction covers services such as trading, transfers, custody and advice; regulators may still allow limited exit services such as selling, exchanging or withdrawing, but no new purchases. Holding such a token yourself is not banned, and USDT, which has no MiCA authorisation, is reported to be the most affected.",
       waarom: "If your platform still offers such a stablecoin, check its messages in the app or on the official website before 8 January, so a forced exit does not surprise you.",
       bronnen: [
         {
-          naam: "Odaily – ESMA stablecoin deadline, 29 December 2026",
-          url: "https://www.odaily.com.cn/en/newsflash/552082"
+          naam: "CoinDesk – ESMA gives EU platforms three months, 8 October 2026",
+          url: "https://www.coindesk.com/policy/2026/10/08/eu-securities-regulator-gives-crypto-platforms-3-months-to-remove-unauthorized-stablecoins"
         },
         {
           naam: "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",

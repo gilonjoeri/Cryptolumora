@@ -77,7 +77,7 @@ payez un produit ou un service en crypto.
 ### 38
 Quelle est votre plus-value ?
 ### 39
-La différence entre ce que vous avez reçu à la vente et ce que vous avez payé. Pour la crypto que vous possédiez déjà avant 2026, la valeur au 31 décembre 2025 sert en principe de point de départ : les plus-values accumulées avant 2026 restent donc non taxées. Les pertes réalisées la même année peuvent être déduites de vos plus-values.
+La différence entre ce que vous avez reçu à la vente et ce que vous avez payé. Pour la crypto que vous possédiez déjà avant 2026, la valeur au 31 décembre 2025 sert en principe de point de départ : les plus-values accumulées avant 2026 restent donc non taxées. Si vous aviez payé plus que cette valeur, vous pouvez, pour une vente jusqu'au 31 décembre 2030, partir de votre prix d'achat plus élevé si vous pouvez le prouver. Les pertes réalisées la même année peuvent être déduites de vos plus-values.
 ### 40
 L'exonération
 ### 41
@@ -131,24 +131,26 @@ Sources
 ### 65
 [1]Wikifin (FSMA) – La taxe sur les plus-values (en néerlandais)[/1]
 ### 66
-[1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
+[1]SPF Finances – La taxe sur les plus-values (en néerlandais)[/1]
 ### 67
-[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
+[1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
 ### 68
-[1]ESMA – MiCA et le registre des plateformes agréées[/1]
+[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
 ### 69
-[1]FSMA – Attention à la fraude (en néerlandais)[/1]
+[1]ESMA – MiCA et le registre des plateformes agréées[/1]
 ### 70
-[1]Wikifin – Publicité et supervision de la crypto (en néerlandais)[/1]
+[1]FSMA – Attention à la fraude (en néerlandais)[/1]
 ### 71
-En bref
+[1]Wikifin – Publicité et supervision de la crypto (en néerlandais)[/1]
 ### 72
-Détenir n'est pas taxé ; vendre et échanger, si.
+En bref
 ### 73
-10 % au-delà d'une exonération annuelle de 10 000 €.
+Détenir n'est pas taxé ; vendre et échanger, si.
 ### 74
-À déclarer soi-même, rien n'est retenu.
+10 % au-delà d'une exonération annuelle de 10 000 €.
 ### 75
-Choisissez une plateforme avec un agrément MiCA.
+À déclarer soi-même, rien n'est retenu.
 ### 76
+Choisissez une plateforme avec un agrément MiCA.
+### 77
 Notez toutes vos transactions.

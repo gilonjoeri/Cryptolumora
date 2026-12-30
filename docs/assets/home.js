@@ -5,10 +5,12 @@
 
   // Weekoverzicht
   const wk = CB.news()[0];
+  // Eigen pagina van deze week; bestaat die nog niet (site nog niet herbouwd), dan de nieuwspagina.
+  const weekPage = wk ? (window.CB_WEEKS || {})[`week-${wk.week}-${wk.jaar}`] || newsPage : newsPage;
   const WK = L('Week', 'Week', 'Semaine', 'Semana', 'Woche', 'Settimana');
   const renderWeek = () => {
     document.getElementById('week-cards').innerHTML = wk.items.filter(CB.forMe).slice(0, 6).map(it =>
-      `<a class="card ncard" href="${newsPage}#${CB.slug(it.titel)}"><span class="tag ${esc(it.cat)}">${esc(CB.cat(it.cat))}</span>${it.land ? `<span class="tag land">${esc(CB.landName(it.land))}</span>` : ''}<h3>${esc(it.titel)}</h3><p>${esc(it.waarom)}</p></a>`).join('');
+      `<a class="card ncard" href="${weekPage}#${CB.slug(it.titel)}"><span class="tag ${esc(it.cat)}">${esc(CB.cat(it.cat))}</span>${it.land ? `<span class="tag land">${esc(CB.landName(it.land))}</span>` : ''}<h3>${esc(it.titel)}</h3><p>${esc(it.waarom)}</p></a>`).join('');
   };
   if (wk) {
     document.querySelector('#hero-pill span').textContent = L(`Week ${wk.week} · ${wk.periode}: het overzicht staat online`, `Week ${wk.week} · ${wk.periode}: the round-up is live`, `Semaine ${wk.week} · ${wk.periode} : le résumé est en ligne`, `Semana ${wk.week} · ${wk.periode}: el resumen ya está publicado`, `Woche ${wk.week} · ${wk.periode}: der Überblick ist online`, `Settimana ${wk.week} · ${wk.periode}: il riepilogo è online`);
@@ -17,6 +19,7 @@
     document.getElementById('week-kort').textContent = wk.kort;
     document.getElementById('week-figs').innerHTML = wk.cijfers.map(c =>
       `<div class="fig"><small>${esc(c.label)}</small><b>${esc(c.waarde)}</b><span>${esc(c.sub)}</span></div>`).join('');
+    document.getElementById('hero-pill').href = weekPage;
     renderWeek();
     document.addEventListener('cb:country', renderWeek);
   }

@@ -13,10 +13,17 @@ Macro's in de pagina's (worden bij het bouwen ingevuld, per land):
   {{in:BE}}           'in België' / 'in Belgium' / 'en Belgique' / 'en Bélgica'
   {{homecards}} {{toolcards}}   landkaarten startpagina (tools/home_country.py)
   {{stat}} {{trade}} {{report}} landzinnen gevarenpagina/strategie (tools/risk_country.py)
+  {{newstop}}         bovenste deel van de nieuwspagina (tools/render.py)
+  {{vertrouwen}}      bronnenbeleid en correcties op 'Over ons' (tools/teksten.py)
+  {{uitgever}}        naam en adres van de uitgever, uit src/uitgever.json (leeg = niets)
+
+Nieuws, archieven en woordenlijst worden uit docs/assets/*.js gelezen en als gewone tekst in de
+pagina's gezet (tools/render.py). Elke week krijgt een eigen pagina. Bouw dus opnieuw na elke
+wijziging van de nieuwsdata: python3 tools/ververs.py (of python3 build.py).
 """
-import json, sys, os, pathlib, html, re, hashlib
+import datetime, json, sys, os, pathlib, html, re, hashlib
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
-import home_country as HC, risk_country as RC
+import home_country as HC, risk_country as RC, render as R, teksten as TK, vergelijk as V
 
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src" / "pages"
@@ -49,14 +56,6 @@ DIRS = {"en": "", "nl": "nl/", "fr": "fr/", "es": "es/", "de": "de/", "it": "it/
 LANGNAME = {"en": "English", "nl": "Nederlands", "fr": "Français", "es": "Español", "de": "Deutsch", "it": "Italiano"}
 OGLOC = {"en": "en_GB", "nl": "nl_BE", "fr": "fr_FR", "es": "es_ES", "de": "de_DE", "it": "it_IT"}
 COUNTRIES = ["BE", "NL", "FR", "ES", "DE", "IT", "AT", "GB", "EU"]
-
-LOGO = ('<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1652f0"/>'
-        '<path d="M18 13 4 8v12l14-5z" fill="#fdda24" opacity=".85"/><path d="M22 13l14-5v12l-14-5z" fill="#fdda24" opacity=".85"/>'
-        '<rect x="16.5" y="11" width="7" height="6" rx="1.2" fill="#fdda24"/><path d="M15.5 11 20 6.5l4.5 4.5z" fill="#fff"/>'
-        '<rect x="15" y="17" width="10" height="2" rx=".8" fill="#fff"/><path d="M16.2 19h7.6l1.8 14H14.4z" fill="#fff"/>'
-        '<path d="M15.43 25h9.14l.31 2.4h-9.76z" fill="#ef3340"/><rect x="19" y="29.5" width="2" height="3.5" rx=".6" fill="#1652f0"/>'
-        '<rect x="12" y="33" width="16" height="2.2" rx="1.1" fill="#fff"/></svg>')
-WORDMARK = '<span>Crypto<b>Lumora</b></span>'
 
 # Landnamen en 'in <land>' per taal
 CN = {
@@ -146,8 +145,8 @@ T = {  # vaste teksten per taal
 NAVLBL = {"en": "Crypto %s", "nl": "Crypto %s", "fr": "Crypto %s", "es": "Cripto %s", "de": "Krypto %s", "it": "Cripto %s"}
 NAVCOUNTRIES = {"en": "Countries", "nl": "Landen", "fr": "Pays", "es": "Países", "de": "Länder", "it": "Paesi"}
 
-def P(key, js=(), hot=False, stack=False, **langs):
-    return dict(key=key, js=list(js), hot=hot, stack=stack, **langs)
+def P(key, js=(), stack=False, **langs):
+    return dict(key=key, js=list(js), stack=stack, **langs)
 
 def M(file, title, desc, search):
     return dict(file=file, title=title, desc=desc, search=search)
@@ -167,10 +166,10 @@ PAGES = [
            "Cada semana lo más importante de la actualidad cripto, precios en euros, guías honestas sobre bitcoin y cripto, la fiscalidad de tu país y los riesgos.",
            "Web europea de información sobre cripto en seis idiomas, con el estilo de un exchange moderno, cabecera verde azulada y modo oscuro. Resumen semanal, precios en euros, guías sobre bitcoin, monederos, impuestos de cada país y riesgos, sin consejos de compra.")),
     P("news", ["nieuws.js"],
-      en=M("news.html", "This week in crypto | CryptoLumora", "The weekly crypto news in plain English: markets, regulation, security and technology, with sources and what it means for you.", "Weekly crypto news round-up with key figures, stories by category, sources, a calendar and an archive."),
-      nl=M("nieuws.html", "Cryptonieuws van de week | CryptoLumora", "Het wekelijkse cryptonieuws: markt, regelgeving, veiligheid en technologie, met bronnen en wat het voor jou betekent.", "Weekoverzicht van het cryptonieuws met kerncijfers, berichten per categorie, bronnen, agenda en archief."),
-      fr=M("actualites.html", "L'actualité crypto de la semaine | CryptoLumora", "L'actualité crypto de la semaine : marchés, réglementation, sécurité et technologie, avec les sources et ce que cela signifie pour vous.", "Résumé hebdomadaire de l'actualité crypto avec chiffres clés, articles par catégorie, sources, agenda et archives."),
-      es=M("noticias.html", "La semana cripto | CryptoLumora", "Las noticias cripto de la semana: mercados, regulación, seguridad y tecnología, con fuentes y qué significan para ti.", "Resumen semanal de noticias cripto con cifras clave, noticias por categoría, fuentes, agenda y archivo.")),
+      en=M("news.html", "Crypto news: today and this week | CryptoLumora", "The weekly crypto news in plain English: markets, regulation, security and technology, with sources and what it means for you.", "Weekly crypto news round-up with key figures, stories by category, sources, a calendar and an archive."),
+      nl=M("nieuws.html", "Cryptonieuws: vandaag en deze week | CryptoLumora", "Het wekelijkse cryptonieuws: markt, regelgeving, veiligheid en technologie, met bronnen en wat het voor jou betekent.", "Weekoverzicht van het cryptonieuws met kerncijfers, berichten per categorie, bronnen, agenda en archief."),
+      fr=M("actualites.html", "Actualité crypto : aujourd'hui et cette semaine | CryptoLumora", "L'actualité crypto de la semaine : marchés, réglementation, sécurité et technologie, avec les sources et ce que cela signifie pour vous.", "Résumé hebdomadaire de l'actualité crypto avec chiffres clés, articles par catégorie, sources, agenda et archives."),
+      es=M("noticias.html", "Noticias cripto: hoy y esta semana | CryptoLumora", "Las noticias cripto de la semana: mercados, regulación, seguridad y tecnología, con fuentes y qué significan para ti.", "Resumen semanal de noticias cripto con cifras clave, noticias por categoría, fuentes, agenda y archivo.")),
     P("archive", ["archief.js"],
       en=M("archive.html", "The 2026 crypto year, month by month | CryptoLumora", "The 2026 crypto year in one overview: the key events of each month, bitcoin's monthly moves, regulation and hacks, with sources.", "Archive of the 2026 crypto news, month by month, with a bar chart of bitcoin's monthly returns."),
       nl=M("archief.html", "Cryptojaar 2026 maand per maand | CryptoLumora", "Het cryptojaar 2026 in één overzicht: per maand de belangrijkste gebeurtenissen, de bitcoinkoers, regelgeving en hacks, met bronnen.", "Archief van het cryptonieuws van 2026, maand per maand, met een staafgrafiek van de maandelijkse bitcoinkoers."),
@@ -181,12 +180,12 @@ PAGES = [
       nl=M("dagarchief.html", "Cryptonieuws dag per dag: het dagarchief | CryptoLumora", "Elke dagelijkse crypto-update sinds 22 december 2026 volledig: cijfers, berichten met bronnen en wat ze betekenden. Doorzoekbaar, met filters op maand, land en onderwerp.", "Dagarchief van dagelijkse crypto-updates sinds 22 december 2026, nieuwste eerst, elke dag volledig met cijfers, berichten, bronnen, zoekfunctie en filters op maand, land en onderwerp."),
       fr=M("archives-quotidiennes.html", "L'actualité crypto jour par jour : les archives quotidiennes | CryptoLumora", "Chaque mise à jour crypto quotidienne depuis le 22 décembre 2026 en intégralité : chiffres, articles avec sources et leur signification. Avec recherche et filtres par mois, pays et thème.", "Archives quotidiennes des mises à jour crypto depuis le 22 décembre 2026, les plus récentes d'abord, chaque jour en intégralité avec chiffres, articles, sources, recherche et filtres par mois, pays et thème."),
       es=M("archivo-diario.html", "Noticias cripto día a día: el archivo diario | CryptoLumora", "Cada actualización cripto diaria desde el 22 de diciembre de 2026 completa: cifras, noticias con fuentes y lo que significaban. Con buscador y filtros por mes, país y tema.", "Archivo diario de actualizaciones cripto desde el 22 de diciembre de 2026, lo más reciente primero, cada día completo con cifras, noticias, fuentes, buscador y filtros por mes, país y tema.")),
-    P("prices", ["koersen.js"], hot=True, stack=True,
+    P("prices", ["koersen.js"], stack=True,
       en=M("prices.html", "Crypto prices in euro and watchlist | CryptoLumora", "Live prices of the 50 largest cryptocurrencies in euro, with search, a watchlist, market sentiment and a converter.", "Table of crypto prices in euro with search, sorting, a star watchlist, market sentiment and a converter."),
       nl=M("koersen.html", "Cryptokoersen in euro en volglijst | CryptoLumora", "Live koersen van de 50 grootste cryptomunten in euro, met zoekfunctie, volglijst, marktsentiment en omrekentool.", "Koersentabel van cryptomunten in euro met zoeken, sorteren, een volglijst met sterren, marktsentiment en een omrekentool."),
       fr=M("cours.html", "Cours des cryptos en euros et liste de suivi | CryptoLumora", "Les cours en direct des 50 plus grandes cryptomonnaies en euros, avec recherche, liste de suivi, sentiment du marché et convertisseur.", "Tableau des cours des cryptos en euros avec recherche, tri, liste de suivi, sentiment du marché et convertisseur."),
       es=M("precios.html", "Precios cripto en euros y lista de seguimiento | CryptoLumora", "Precios en directo de las 50 mayores criptomonedas en euros, con buscador, lista de seguimiento, sentimiento del mercado y conversor.", "Tabla de precios cripto en euros con buscador, orden, lista de seguimiento, sentimiento del mercado y conversor.")),
-    P("portfolio", ["portefeuille.js"], hot=True, stack=True,
+    P("portfolio", ["portefeuille.js"], stack=True,
       en=M("portfolio.html", "Track your portfolio and check your spread | CryptoLumora", "Track your crypto portfolio privately in your own browser: value, profit or loss, allocation and a diversification check.", "Private crypto portfolio tracker in the browser with allocation bars and diversification warnings."),
       nl=M("portefeuille.html", "Portefeuille opvolgen en spreiding checken | CryptoLumora", "Volg je cryptoportefeuille privé in je eigen browser: waarde, winst of verlies, verdeling en een spreidingscheck.", "Privé portefeuilletracker voor crypto in de browser met verdeling in balken en waarschuwingen bij te weinig spreiding."),
       fr=M("portefeuille.html", "Suivre son portefeuille et vérifier sa diversification | CryptoLumora", "Suivez votre portefeuille crypto en privé dans votre navigateur : valeur, gain ou perte, répartition et contrôle de diversification.", "Outil privé de suivi de portefeuille crypto dans le navigateur, avec barres de répartition et alertes de diversification."),
@@ -196,17 +195,17 @@ PAGES = [
       nl=M("leren.html", "Crypto leren: van bitcoin tot wallets | CryptoLumora", "Een complete gids: wat crypto is, hoe blockchain werkt, bitcoin, ethereum, altcoins, stablecoins en hoe je crypto veilig bewaart.", "Lange gids over crypto voor beginners met hoofdstukken over blockchain, bitcoin, ethereum, altcoins, stablecoins en wallets."),
       fr=M("apprendre.html", "Apprendre la crypto : du bitcoin aux portefeuilles | CryptoLumora", "Un guide complet : ce qu'est la crypto, le fonctionnement d'une blockchain, bitcoin, ethereum, altcoins, stablecoins et comment conserver ses cryptos en sécurité.", "Long guide pour débutants avec des chapitres sur la blockchain, le bitcoin, ethereum, les altcoins, les stablecoins et les portefeuilles."),
       es=M("aprender.html", "Aprende cripto: del bitcoin a los monederos | CryptoLumora", "Una guía completa: qué es la cripto, cómo funciona una blockchain, bitcoin, ethereum, altcoins, stablecoins y cómo guardar tus criptomonedas con seguridad.", "Guía larga para principiantes con capítulos sobre blockchain, bitcoin, ethereum, altcoins, stablecoins y monederos.")),
-    P("strategies", ["tools.js"], hot=True,
+    P("strategies", ["tools.js"],
       en=M("strategies.html", "Crypto strategies explained and DCA calculator | CryptoLumora", "Dollar-cost averaging, buy and hold, rebalancing and taking profit with a plan: strategies explained honestly, with a calculator and a checklist.", "Explanation of crypto strategies such as DCA, buy and hold and rebalancing, with a DCA calculator and a checklist. No buy advice."),
       nl=M("strategie.html", "Cryptostrategieën uitgelegd en DCA-calculator | CryptoLumora", "Spreiden in de tijd (DCA), kopen en vasthouden, herbalanceren en winst nemen met een plan: eerlijk uitgelegd, met rekentool en checklist.", "Uitleg van cryptostrategieën zoals DCA, kopen en vasthouden en herbalanceren, met een DCA-calculator en een checklist. Geen koopadvies."),
       fr=M("strategies.html", "Stratégies crypto expliquées et calculateur DCA | CryptoLumora", "Investissement programmé (DCA), acheter et conserver, rééquilibrage et prise de bénéfices planifiée : des stratégies expliquées honnêtement, avec calculateur et checklist.", "Explication des stratégies crypto comme le DCA, l'achat-conservation et le rééquilibrage, avec calculateur DCA et checklist. Aucun conseil d'achat."),
       es=M("estrategias.html", "Estrategias cripto explicadas y calculadora DCA | CryptoLumora", "Inversión periódica (DCA), comprar y mantener, reequilibrar y recoger beneficios con un plan: estrategias explicadas con honestidad, con calculadora y checklist.", "Explicación de estrategias cripto como el DCA, comprar y mantener y reequilibrar, con calculadora DCA y checklist. Sin consejos de compra.")),
-    P("risks", ["tools.js"], hot=True,
+    P("risks", ["tools.js"],
       en=M("risks.html", "Crypto risks and how to spot scams | CryptoLumora", "The real risks of crypto: crashes, everything in one coin, leverage, scams, phishing and hacks. With red flags, a self-test and where to report fraud in your country.", "Page about the risks of crypto and scams with red flags, a self-test quiz and where to report fraud in your country."),
       nl=M("gevaren.html", "Gevaren van crypto en oplichting herkennen | CryptoLumora", "De echte risico's van crypto: koersdalingen, alles op één munt, hefboom, oplichting, phishing en hacks. Met rode vlaggen, een zelftest en waar je fraude meldt in jouw land.", "Pagina over de risico's van crypto en oplichting met rode vlaggen, een zelftest en waar je fraude meldt in jouw land."),
       fr=M("risques.html", "Les risques de la crypto et comment repérer les arnaques | CryptoLumora", "Les vrais risques de la crypto : krachs, tout sur une seule crypto, effet de levier, arnaques, hameçonnage et piratages. Avec signaux d'alerte, auto-test et où signaler une fraude dans votre pays.", "Page sur les risques de la crypto et les arnaques avec signaux d'alerte, un auto-test et où signaler une fraude dans votre pays."),
       es=M("riesgos.html", "Los riesgos de la cripto y cómo detectar estafas | CryptoLumora", "Los riesgos reales de la cripto: desplomes, todo en una moneda, apalancamiento, estafas, phishing y hackeos. Con señales de alerta, un autotest y dónde denunciar un fraude en tu país.", "Página sobre los riesgos de la cripto y las estafas con señales de alerta, un autotest y dónde denunciar un fraude en tu país.")),
-    P("glossary", ["woordenlijst.js"], hot=True,
+    P("glossary", ["woordenlijst.js"],
       en=M("glossary.html", "Crypto glossary from A to Z | CryptoLumora", "More than sixty crypto terms explained in plain English, from airdrop to zero-knowledge proof.", "Searchable glossary of crypto terms sorted from A to Z with short explanations."),
       nl=M("woordenlijst.html", "Crypto-woordenlijst van A tot Z | CryptoLumora", "Meer dan zestig cryptotermen helder uitgelegd, van airdrop tot zero-knowledge proof.", "Doorzoekbare woordenlijst met cryptotermen, gesorteerd van A tot Z met korte uitleg."),
       fr=M("glossaire.html", "Glossaire crypto de A à Z | CryptoLumora", "Plus de soixante termes crypto expliqués simplement, d'airdrop à preuve à divulgation nulle.", "Glossaire consultable de termes crypto, classés de A à Z avec de courtes explications."),
@@ -228,21 +227,21 @@ PAGES = [
       es=M("privacidad.html", "Política de privacidad y cookies | CryptoLumora", "Qué datos trata CryptoLumora, qué cookies usa Google AdSense y cómo gestionar tu consentimiento.", "Política de privacidad de una web con anuncios de Google AdSense, almacenamiento local del navegador y derechos del RGPD.")),
     P("disclaimer",
       en=M("disclaimer.html", "Disclaimer | CryptoLumora", "CryptoLumora provides general information, not investment advice. Read the full disclaimer here.", "Legal disclaimer of a crypto information site: no investment advice, risks, liability and advertising."),
-      nl=M("disclaimer.html", "Disclaimer | CryptoLumora", "CryptoLumora geeft algemene informatie en geen beleggingsadvies. Lees hier de volledige disclaimer.", "Juridische disclaimer van een cryptoinformatiesite: geen beleggingsadvies, risico's, aansprakelijkheid en advertenties."),
+      nl=M("disclaimer.html", "Disclaimer: geen beleggingsadvies | CryptoLumora", "CryptoLumora geeft algemene informatie en geen beleggingsadvies. Lees hier de volledige disclaimer.", "Juridische disclaimer van een cryptoinformatiesite: geen beleggingsadvies, risico's, aansprakelijkheid en advertenties."),
       fr=M("avertissement.html", "Avertissement | CryptoLumora", "CryptoLumora fournit des informations générales, pas de conseil en investissement. Lisez ici l'avertissement complet.", "Avertissement juridique d'un site d'information crypto : pas de conseil en investissement, risques, responsabilité et publicité."),
       es=M("aviso-legal.html", "Aviso legal | CryptoLumora", "CryptoLumora ofrece información general, no asesoramiento de inversión. Lee aquí el aviso legal completo.", "Aviso legal de una web de información cripto: sin asesoramiento de inversión, riesgos, responsabilidad y publicidad.")),
     # ---- landgidsen ----
-    P("g-BE", ["tools.js"], hot=True,
+    P("g-BE", ["tools.js"],
       en=M("belgium.html", "Crypto in Belgium: buying, rules and taxes 2026 | CryptoLumora", "Everything about crypto in Belgium: buying safely, MiCA and the FSMA, the 10% capital gains tax since 2026, the exemption and your tax return.", "Guide to crypto for people in Belgium: buying safely, MiCA licences, FSMA warnings and the 10% capital gains tax with a calculator."),
       nl=M("belgie.html", "Crypto in België: kopen, regels en belastingen 2026 | CryptoLumora", "Alles over crypto in België: veilig kopen, MiCA en de FSMA, de meerwaardebelasting van 10% sinds 2026, de vrijstelling en je aangifte.", "Gids over crypto voor Belgen: veilig kopen, MiCA-vergunningen, FSMA-waarschuwingen en de meerwaardebelasting van 10% met rekentool."),
       fr=M("belgique.html", "La crypto en Belgique : achat, règles et fiscalité 2026 | CryptoLumora", "Tout sur la crypto en Belgique : acheter en sécurité, MiCA et la FSMA, la taxe de 10 % sur les plus-values depuis 2026, l'exonération et votre déclaration.", "Guide de la crypto pour les résidents belges : achat sûr, agréments MiCA, mises en garde de la FSMA et taxe de 10 % sur les plus-values avec calculateur.")),
-    P("g-NL", ["tools.js"], hot=True,
+    P("g-NL", ["tools.js"],
       en=M("netherlands.html", "Crypto in the Netherlands: rules and box 3 tax 2026 | CryptoLumora", "Crypto in the Netherlands: buying safely, MiCA and the AFM, how box 3 taxes crypto in 2026 and what changes from 2029.", "Guide to crypto for people in the Netherlands: AFM supervision, MiCA, the box 3 wealth tax with a calculator and the new system from 2029."),
       nl=M("nederland.html", "Crypto in Nederland: regels en box 3 in 2026 | CryptoLumora", "Crypto in Nederland: veilig kopen, MiCA en de AFM, hoe box 3 crypto belast in 2026 en wat er vanaf 2029 verandert.", "Gids over crypto voor Nederlanders: toezicht door de AFM, MiCA, de box 3-heffing met rekentool en het nieuwe stelsel vanaf 2029.")),
-    P("g-FR", ["tools.js"], hot=True,
+    P("g-FR", ["tools.js"],
       en=M("france.html", "Crypto in France: rules and the 31.4% flat tax 2026 | CryptoLumora", "Crypto in France: buying safely, MiCA and the AMF, the 31.4% flat tax on gains, the €305 threshold and declaring foreign accounts.", "Guide to crypto for people in France: AMF supervision, MiCA, the flat tax with a calculator and the forms 2086 and 3916-bis."),
       fr=M("france.html", "La crypto en France : règles et flat tax de 31,4 % en 2026 | CryptoLumora", "La crypto en France : acheter en sécurité, MiCA et l'AMF, la flat tax de 31,4 % sur les plus-values, le seuil de 305 € et la déclaration des comptes à l'étranger.", "Guide de la crypto pour les résidents français : supervision de l'AMF, MiCA, flat tax avec calculateur et formulaires 2086 et 3916-bis.")),
-    P("g-ES", ["tools.js"], hot=True,
+    P("g-ES", ["tools.js"],
       en=M("spain.html", "Crypto in Spain: rules and tax 2026 | CryptoLumora", "Crypto in Spain: buying safely, MiCA and the CNMV, how crypto gains are taxed at 19 to 30%, form 721 and what Hacienda sees.", "Guide to crypto for people in Spain: CNMV supervision, MiCA, the savings tax brackets with a calculator and form 721."),
       es=M("espana.html", "Cripto en España: normas e impuestos 2026 | CryptoLumora", "Cripto en España: comprar con seguridad, MiCA y la CNMV, cómo tributan las ganancias del 19 al 30 %, el modelo 721 y lo que ve Hacienda.", "Guía de cripto para residentes en España: supervisión de la CNMV, MiCA, tramos de la base del ahorro con calculadora y modelo 721.")),
     P("g-EU",
@@ -258,8 +257,8 @@ EXTRA = {
    de=M("index.html", "CryptoLumora | Krypto-News, Kurse und klare Erklärungen", "Jede Woche die wichtigsten Krypto-News, Kurse in Euro, ehrliche Ratgeber zu Bitcoin und Krypto, die Steuerregeln Ihres Landes und die Risiken.", "Europäische Krypto-Informationsseite auf Deutsch, Englisch, Französisch, Spanisch, Italienisch und Niederländisch im Stil einer modernen Kryptobörse, mit Wochenüberblick, Kursen in Euro, Ratgebern zu Bitcoin, Wallets, Steuern je Land und Risiken, ohne Kaufempfehlungen."),
    it=M("index.html", "CryptoLumora | Notizie cripto, quotazioni e spiegazioni chiare", "Ogni settimana le notizie cripto più importanti, le quotazioni in euro, guide oneste su bitcoin e cripto, le regole fiscali del tuo paese e i rischi.", "Sito europeo di informazione sulle cripto in italiano, inglese, francese, spagnolo, tedesco e olandese, nello stile di un exchange moderno, con riepilogo settimanale, quotazioni in euro, guide su bitcoin, wallet, tasse per paese e rischi, senza consigli di acquisto.")),
  "news": dict(
-   de=M("nachrichten.html", "Krypto-News der Woche | CryptoLumora", "Die Krypto-News der Woche: Märkte, Regulierung, Sicherheit und Technologie, mit Quellen und was es für Sie bedeutet.", "Wöchentlicher Überblick über Krypto-News mit Kennzahlen, Meldungen nach Kategorie, Quellen, Terminen und Archiv."),
-   it=M("notizie.html", "Le notizie cripto della settimana | CryptoLumora", "Le notizie cripto della settimana: mercati, regole, sicurezza e tecnologia, con fonti e cosa significano per te.", "Riepilogo settimanale delle notizie cripto con cifre chiave, notizie per categoria, fonti, agenda e archivio.")),
+   de=M("nachrichten.html", "Krypto-News: heute und diese Woche | CryptoLumora", "Die Krypto-News der Woche: Märkte, Regulierung, Sicherheit und Technologie, mit Quellen und was es für Sie bedeutet.", "Wöchentlicher Überblick über Krypto-News mit Kennzahlen, Meldungen nach Kategorie, Quellen, Terminen und Archiv."),
+   it=M("notizie.html", "Notizie cripto: oggi e questa settimana | CryptoLumora", "Le notizie cripto della settimana: mercati, regole, sicurezza e tecnologia, con fonti e cosa significano per te.", "Riepilogo settimanale delle notizie cripto con cifre chiave, notizie per categoria, fonti, agenda e archivio.")),
  "archive": dict(
    de=M("archiv.html", "Das Krypto-Jahr 2026, Monat für Monat | CryptoLumora", "Das Krypto-Jahr 2026 im Überblick: die wichtigsten Ereignisse jedes Monats, Bitcoin, Regulierung und Hacks, mit Quellen.", "Archiv der Krypto-News 2026 Monat für Monat, mit Balkendiagramm der monatlichen Bitcoin-Entwicklung."),
    it=M("archivio.html", "L'anno cripto 2026, mese per mese | CryptoLumora", "L'anno cripto 2026 in sintesi: i fatti principali di ogni mese, il bitcoin, le regole e gli attacchi hacker, con fonti.", "Archivio delle notizie cripto del 2026 mese per mese, con un grafico a barre dei risultati mensili del bitcoin.")),
@@ -301,22 +300,37 @@ EXTRA = {
    it=M("europa.html", "Cripto in Europa: MiCA, DAC8 e i tuoi diritti | CryptoLumora", "Le regole europee che ogni utente di cripto dovrebbe conoscere: autorizzazioni MiCA, comunicazioni DAC8, travel rule e come verificare una piattaforma.", "Guida alle regole UE sulle cripto: MiCA, DAC8, travel rule e link a fisco e autorità per paese.")),
 }
 NEWGUIDES = [
-    P("g-DE", ["tools.js"], hot=True,
+    P("g-DE", ["tools.js"],
       en=M("germany.html", "Crypto in Germany: rules and tax 2026 | CryptoLumora", "Crypto in Germany: buying safely, MiCA and BaFin, the one-year holding period, the €1,000 exemption limit and the planned reform.", "Guide to crypto for people in Germany: BaFin supervision, MiCA, the holding period and exemption limit with a calculator."),
       de=M("deutschland.html", "Krypto in Deutschland: Regeln und Steuern 2026 | CryptoLumora", "Krypto in Deutschland: sicher kaufen, MiCA und BaFin, die einjährige Haltefrist, die Freigrenze von 1.000 € und die geplante Reform.", "Ratgeber zu Krypto für Menschen in Deutschland: BaFin-Aufsicht, MiCA, Haltefrist und Freigrenze mit Rechner.")),
-    P("g-IT", ["tools.js"], hot=True,
+    P("g-IT", ["tools.js"],
       en=M("italy.html", "Crypto in Italy: rules and the 33% tax 2026 | CryptoLumora", "Crypto in Italy: buying safely, MiCA, CONSOB and the Bank of Italy, the 33% tax on crypto gains since 2026 and what to declare.", "Guide to crypto for people in Italy: CONSOB supervision, MiCA, the 33% substitute tax with a calculator and the RW and RT sections."),
       it=M("italia.html", "Cripto in Italia: regole e tassa del 33% nel 2026 | CryptoLumora", "Cripto in Italia: comprare in sicurezza, MiCA, CONSOB e Banca d'Italia, l'imposta del 33% sulle plusvalenze dal 2026 e cosa dichiarare.", "Guida alle cripto per chi vive in Italia: vigilanza CONSOB, MiCA, imposta sostitutiva del 33% con calcolatore e quadri RW e RT.")),
-    P("g-AT", ["tools.js"], hot=True,
+    P("g-AT", ["tools.js"],
       en=M("austria.html", "Crypto in Austria: rules and the 27.5% tax 2026 | CryptoLumora", "Crypto in Austria: buying safely, MiCA and the FMA, the flat 27.5% tax on gains with no tax-free holding period, and what to declare.", "Guide to crypto for people in Austria: FMA supervision, MiCA, the 27.5% special tax rate with a calculator and annex E 1kv."),
       de=M("oesterreich.html", "Krypto in Österreich: Regeln und 27,5 % Steuer 2026 | CryptoLumora", "Krypto in Österreich: sicher kaufen, MiCA und FMA, die pauschale Steuer von 27,5 % auf Gewinne ohne steuerfreie Haltefrist und was Sie erklären müssen.", "Ratgeber zu Krypto für Menschen in Österreich: FMA-Aufsicht, MiCA, der besondere Steuersatz von 27,5 % mit Rechner und Beilage E 1kv.")),
-    P("g-GB", ["tools.js"], hot=True,
+    P("g-GB", ["tools.js"],
       en=M("united-kingdom.html", "Crypto in the United Kingdom: FCA rules and tax 2026 | CryptoLumora", "Crypto in the United Kingdom: no MiCA, FCA registration and advert rules, no FSCS protection, Capital Gains Tax at 18%/24% above a £3,000 allowance, and the new regime from 25 October 2027.", "Guide to crypto for people in the United Kingdom: FCA registration and financial promotion rules, no FSCS cover, Capital Gains Tax with a calculator, Self Assessment and CARF reporting."))
 ]
 for _p in PAGES:
     _p.update(EXTRA.get(_p["key"], {}))
 _i = [i for i, _p in enumerate(PAGES) if _p["key"] == "g-EU"][0]
 PAGES[_i:_i] = NEWGUIDES
+
+PAGES.append(P("g-cmp", ["vergelijk.js"], **{l: M(V.FILES[l], V.X[l]["title"], V.X[l]["desc"], "") for l in LANGS}))
+
+def week_pages():
+    """Eén vaste pagina per weekoverzicht, in elke taal waarin die week bestaat."""
+    out = []
+    for w in R.weeks("en"):
+        wid = R.week_id(w)
+        per = {}
+        for l in LANGS:
+            x = next((x for x in R.weeks(l) if R.week_id(x) == wid), None)
+            if x:
+                per[l] = M(R.week_file(x, l), f"{x['titel']} | {BRAND}", R.kort_desc(x["kort"]), "")
+        out.append(P("week", ["week.js"], week=wid, iso=R.week_iso(w), **per))
+    return out
 
 BY = {p["key"]: p for p in PAGES}
 GUIDE = {c: BY["g-" + c] for c in COUNTRIES}
@@ -349,10 +363,58 @@ FOOT = {
            [("learn", "Cripto per principianti"), ("GUIDE", "Regole e tasse %s"), ("strategies", "Strategie e PAC"), ("risks", "Rischi e truffe"), ("tips", "Consigli pratici")],
            [("about", "Chi siamo e contatti"), ("privacy", "Privacy e cookie"), ("disclaimer", "Note legali")]],
 }
-DATA = lambda lang: [f"news-{lang}.js", f"archive-{lang}.js", "markt-data.js"]
+for _l in LANGS:
+    FOOT[_l][1].insert(2, ("g-cmp", V.X[_l]["foot"]))
 
-HOT = """<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>"""
+def data_files(p, lang):
+    """Alleen de databestanden die deze pagina echt gebruikt (scheelt ongeveer 60 kB per pagina)."""
+    return {"home": [f"news-{lang}.js", f"archive-{lang}.js", "markt-data.js"],
+            "news": [f"news-{lang}.js", f"daily-{lang}.js"],
+            "archive": [f"archive-{lang}.js"],
+            "dayarchive": [f"dagarchief-{lang}.js"],
+            "prices": ["markt-data.js"], "portfolio": ["markt-data.js"]}.get(p["key"], [])
+
+def ad_slots_actief():
+    """Advertentievakken pas in de HTML zetten als er in app.js een advertentieblok-ID is ingevuld."""
+    m = re.search(r"adSlots:\s*\{([^}]*)\}", (OUT / "assets/app.js").read_text(encoding="utf-8"))
+    return bool(m and re.search(r"'\d+'", m.group(1)))
+
+def uitgever():
+    f = ROOT / "src" / "uitgever.json"
+    d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    return {k: str(v).strip() for k, v in d.items() if not k.startswith("_") and str(v).strip()}
+
+def uitgever_html(lang):
+    u = uitgever()
+    if not u.get("naam"):
+        return ""
+    wie, nr = TK.UITGEVER[lang]
+    naam = html.escape(u["naam"])
+    if u.get("profiel", "").startswith("https://"):
+        naam = f'<a href="{html.escape(u["profiel"], quote=True)}" rel="me noopener">{naam}</a>'
+    r = [f"<strong>{wie}:</strong> {naam}"] + ([html.escape(u["adres"])] if u.get("adres") else [])
+    if u.get("ondernemingsnummer"):
+        r.append(f'{nr}: {html.escape(u["ondernemingsnummer"])}')
+    return "<p>" + "<br>".join(r) + "</p>"
+
+def auteur_html(lang):
+    return html.escape(uitgever().get("naam") or BRAND)
+
+def auteur_ld(lang):
+    u = uitgever()
+    over = url_of(BY["about"], lang)
+    if u.get("naam"):
+        a = {"@type": "Person", "name": u["naam"], "url": over}
+        if u.get("profiel", "").startswith("https://"):
+            a["sameAs"] = [u["profiel"]]
+        return a
+    return {"@type": "Organization", "name": BRAND, "url": over}
+
 STACK = """<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"""
+
+# Tussen landvarianten staat een verborgen streepje: bezoekers zien het niet, maar voor programma's
+# die alleen de tekst lezen, plakken de namen dan niet aan elkaar ("FSMAAFMAMF").
+SEP = '<span class="sep"> / </span>'
 
 # ---------- adressen ----------
 def langs_of(p):
@@ -384,7 +446,7 @@ def guide_links(lang, text, anchor="", cls="", current_key=None):
         label = html.escape(text % IN[lang][c])
         cur = ' aria-current="page"' if current_key == "g-" + c else ""
         out.append(f'<a data-only="{c}" href="{href}{anchor}"{cls}{cur}>{label}</a>')
-    return "".join(out)
+    return SEP.join(out)
 
 def guide_menu(lang, current_key=None):
     """Alle landgidsen onder één uitklapknop in het hoofdmenu.
@@ -400,6 +462,8 @@ def guide_menu(lang, current_key=None):
         label = html.escape(CN[lang][c] if c == "EU" else CN_SHORT[lang][c])
         cur = ' aria-current="page"' if current_key == "g-" + c else ""
         links.append(f'<a href="{href}"{cur}>{label}</a>')
+    f = BY["g-cmp"][lang]["file"]
+    links.append(f'<a class="cmp" href="{f}"{" aria-current=page" if current_key == "g-cmp" else ""}>{html.escape(V.X[lang]["foot"])}</a>')
     cur = " cur" if (current_key or "").startswith("g-") else ""
     chev = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>')
@@ -407,15 +471,55 @@ def guide_menu(lang, current_key=None):
             f'aria-expanded="false" aria-controls="countries-menu">{NAVCOUNTRIES[lang]}{chev}</button>'
             f'<div class="nav-drop-p" id="countries-menu">{"".join(links)}</div></div>')
 
+def vergelijk_kaart(lang):
+    x = V.X[lang]
+    return f'<a class="card" href="{V.FILES[lang]}"><b>{html.escape(x["card"])}</b><span>{html.escape(x["cardp"])}</span></a>'
+
+def paginas(lang):
+    """Bestandsnamen van de vaste pagina's in deze taal (ook gebruikt door de scripts, als CB_PAGES)."""
+    return {k: BY[k][lang]["file"] for k in ("news", "archive", "dayarchive", "risks", "prices", "about")}
+
+def inhoud(p, lang):
+    """De inhoud van één pagina, met alle tekst al in de HTML."""
+    if p["key"] == "week":
+        w = next(x for x in R.weeks(lang) if R.week_id(x) == p["week"])
+        return R.week_body(w, lang, paginas(lang), EMAIL, auteur_html(lang))
+    if p["key"] == "g-cmp":
+        return V.body(lang, {c: CN_SHORT[lang][c] for c in V.ORDER}, lambda c: guide_href(c, lang)[0])
+    src = SRC / lang / p[lang]["file"]
+    if not src.exists():
+        return None
+    body = expand(src.read_text(encoding="utf-8"), lang, p["key"])
+    if p["key"] == "home":
+        body = R.home(body, lang, paginas(lang))
+    elif p["key"] == "archive":
+        body = R.archive(body, lang, paginas(lang))
+    elif p["key"] == "dayarchive":
+        body = R.dayarchive(body, lang)
+    elif p["key"] == "glossary":
+        body = R.glossary(body, lang)
+    elif p["key"].startswith("g-") and p["key"] != "g-EU":
+        knop = f'<p><a class="btn ghost" href="{V.FILES[lang]}">{html.escape(V.X[lang]["card"])} &rarr;</a></p>\n\n'
+        body, n = re.subn(r'(?=<h2 id="(?:sources|bronnen)">)', lambda m: knop, body, count=1)
+        assert n == 1, (lang, p["key"], "kop 'bronnen' niet gevonden")
+    if not ad_slots_actief():
+        body = re.sub(r'<div class="wrap">\s*<div class="ad"[^>]*></div>\s*</div>\n?', "", body)
+        body = re.sub(r'<div class="ad"[^>]*></div>\n?', "", body)
+    return body
+
 def expand(body, lang, key):
     def reg(_):
-        return "".join(f'<span data-only="{c}">{REG[c] if c != "EU" else REG["EU"][lang]}</span>' for c in COUNTRIES)
+        return SEP.join(f'<span data-only="{c}">{REG[c] if c != "EU" else REG["EU"][lang]}</span>' for c in COUNTRIES)
     body = body.replace("{{reg}}", reg(None))
     body = re.sub(r"\{\{ghref:(\w\w)\}\}", lambda m: guide_href(m.group(1), lang)[0], body)
     body = re.sub(r"\{\{in:(\w\w)\}\}", lambda m: IN[lang][m.group(1)], body)
     body = re.sub(r"\{\{guide(#[\w-]+)?:([^}]*)\}\}", lambda m: guide_links(lang, m.group(2), m.group(1) or ""), body)
+    if "{{newstop}}" in body:
+        body = body.replace("{{newstop}}", R.news_top(lang, paginas(lang)))
+    body = body.replace("{{vertrouwen}}", TK.vertrouwen(lang, R.esc) if "{{vertrouwen}}" in body else "")
+    body = body.replace("{{uitgever}}", uitgever_html(lang))
     body = body.replace("{{email}}", EMAIL)
-    body = body.replace("{{homecards}}", HC.country_cards(lang)).replace("{{toolcards}}", HC.tool_cards(lang))
+    body = body.replace("{{homecards}}", HC.country_cards(lang)).replace("{{toolcards}}", vergelijk_kaart(lang) + "\n" + HC.tool_cards(lang))
     body = body.replace("{{stat}}", RC.spans(RC.STAT, lang)).replace("{{trade}}", RC.spans(RC.TRADE, lang))
     body = body.replace("{{report}}", RC.report_html(lang))
     body = re.sub(r"\{\{(?:ghref|guide|in|reg)[^}]*\}\}", lambda m: expand(m.group(0), lang, key), body) if "{{" in body else body
@@ -424,20 +528,67 @@ def expand(body, lang, key):
 
 # ---------- vroege script in de kop: thema, land en taal ----------
 def early_script(p, lang):
-    alts = {l: rel(lang, l, p[l]["file"]) for l in langs_of(p) if l != lang}
-    return ("<script>(function(){var d=document.documentElement,ls=null;try{ls=localStorage}catch(e){}"
-            "try{var t=ls&&(ls.getItem('cb-theme')||sessionStorage.getItem('cb-theme'));if(t){d.setAttribute('data-cb',t);d.style.setProperty('color-scheme',t,'important')}}catch(e){}"
-            # land: eigen keuze > tijdzone > regio van de browsertaal > EU
-            "var C=null;try{C=ls&&ls.getItem('cb-country')}catch(e){}"
-            "if(!/^(BE|NL|FR|ES|DE|IT|AT|GB|EU)$/.test(C||'')){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}"
-            "C={'Europe/Brussels':'BE','Europe/Amsterdam':'NL','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Rome':'IT','Europe/Vienna':'AT','Europe/London':'GB'}[z]||'';"
-            "if(!C){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!C;i++){var r=(String(L[i]).split('-')[1]||'').toUpperCase();if(/^(BE|NL|FR|ES|DE|IT|AT|GB)$/.test(r))C=r}}"
-            "C=C||'EU'}d.setAttribute('data-country',C);"
-            # taal: eigen keuze > browsertaal; zoekrobots worden niet doorgestuurd
-            "var ua=navigator.userAgent||'';if(/bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|headless|preview/i.test(ua))return;"
-            f"var A={json.dumps(alts)},s=null;try{{s=ls&&ls.getItem('cb-lang')}}catch(e){{}}"
-            "var want=s;if(!want){var N=navigator.languages||[navigator.language||''];for(var j=0;j<N.length&&!want;j++){var x=String(N[j]).slice(0,2).toLowerCase();if(/^(nl|en|fr|es|de|it)$/.test(x))want=x}}"
-            f"if(want&&want!=='{lang}'&&A[want])location.replace(A[want]+location.hash)}})()</script>")
+    """Thema en land instellen voor de pagina zichtbaar wordt.
+
+    Taal: alleen wie op de hoofdpagina (www.cryptolumora.com/) binnenkomt, wordt naar de eigen taal
+    gestuurd. Op alle andere pagina's toont app.js een voorstel dat de bezoeker kan wegklikken. Google
+    raadt automatisch doorsturen op taal af, en zoekrobots krijgen nu precies hetzelfde als bezoekers.
+    """
+    js = ("(function(){var d=document.documentElement,ls=null;try{ls=localStorage}catch(e){}"
+          "try{var t=ls&&(ls.getItem('cb-theme')||sessionStorage.getItem('cb-theme'));if(t){d.setAttribute('data-cb',t);d.style.setProperty('color-scheme',t,'important')}}catch(e){}"
+          # land: eigen keuze > tijdzone > regio van de browsertaal > EU
+          "var C=null;try{C=ls&&ls.getItem('cb-country')}catch(e){}"
+          "if(!/^(BE|NL|FR|ES|DE|IT|AT|GB|EU)$/.test(C||'')){var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}"
+          "C={'Europe/Brussels':'BE','Europe/Amsterdam':'NL','Europe/Paris':'FR','Europe/Madrid':'ES','Atlantic/Canary':'ES','Africa/Ceuta':'ES','Europe/Berlin':'DE','Europe/Busingen':'DE','Europe/Rome':'IT','Europe/Vienna':'AT','Europe/London':'GB'}[z]||'';"
+          "if(!C){var L=navigator.languages||[navigator.language||''];for(var i=0;i<L.length&&!C;i++){var r=(String(L[i]).split('-')[1]||'').toUpperCase();if(/^(BE|NL|FR|ES|DE|IT|AT|GB)$/.test(r))C=r}}"
+          "C=C||'EU'}d.setAttribute('data-country',C);"
+          # taal: eigen keuze > browsertaal
+          "var w=null;try{w=ls&&ls.getItem('cb-lang')}catch(e){}"
+          "if(!w){var N=navigator.languages||[navigator.language||''];for(var j=0;j<N.length&&!w;j++){var x=String(N[j]).slice(0,2).toLowerCase();if(/^(nl|en|fr|es|de|it)$/.test(x))w=x}}"
+          "window.CB_WANT=w;")
+    if p["key"] == "home" and lang == "en":
+        alts = {l: rel(lang, l, p[l]["file"]) for l in langs_of(p) if l != lang}
+        js += f"var A={json.dumps(alts)};if(w&&A[w])location.replace(A[w]+location.hash);"
+    return "<script>" + js + "})()</script>"
+
+ARTIKEL = {"learn", "strategies", "risks", "tips", "g-cmp"}
+
+def structured(p, lang):
+    """Gegevens voor zoekmachines (schema.org): wat voor pagina dit is, wie ze maakt en van wanneer ze is."""
+    m = p[lang]
+    org = {"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "assets/icon-512.png"}}
+    if p["key"] == "home":
+        return [{"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": url_of(p, lang), "inLanguage": lang, "description": m["desc"], "publisher": org}]
+    titel = m["title"].rsplit(" | ", 1)[0]
+    kruimel = [{"@type": "ListItem", "position": 1, "name": BRAND, "item": url_of(BY["home"], lang)}]
+    if p["key"] == "week":
+        kruimel.append({"@type": "ListItem", "position": 2, "name": BY["news"][lang]["title"].rsplit(" | ", 1)[0], "item": url_of(BY["news"], lang)})
+    kruimel.append({"@type": "ListItem", "position": len(kruimel) + 1, "name": titel, "item": url_of(p, lang)})
+    out = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": kruimel}]
+    if p["key"] == "week" or p["key"] in ARTIKEL or p["key"].startswith("g-"):
+        gemaakt = p.get("iso") or {"g-AT": "2026-12-25", "g-GB": "2026-12-30", "g-cmp": "2026-12-30", "tips": "2026-12-22"}.get(p["key"], "2026-12-21")
+        out.append({"@context": "https://schema.org", "@type": "NewsArticle" if p["key"] == "week" else "Article", "headline": titel[:110], "description": m["desc"],
+                    "inLanguage": lang, "datePublished": gemaakt, "dateModified": max(gemaakt, lastmod(p, lang) or gemaakt), "author": auteur_ld(lang), "publisher": org,
+                    "publishingPrinciples": url_of(BY["about"], lang) + "#werkwijze", "image": f"{SITE}assets/og-image-{lang}.jpg", "mainEntityOfPage": url_of(p, lang), "isAccessibleForFree": True})
+    return out
+
+# ---------- datum van de laatste echte wijziging per pagina ----------
+LASTMOD_FILE = ROOT / "src" / "lastmod.json"
+LASTMOD = json.loads(LASTMOD_FILE.read_text(encoding="utf-8")) if LASTMOD_FILE.exists() else {}
+
+def lastmod(p, lang):
+    v = LASTMOD.get(DIRS[lang] + p[lang]["file"])
+    return v[1] if v else None
+
+def tekst_hash(titel, body):
+    """Vingerafdruk van de leesbare tekst: een nieuwe datum krijgt een pagina alleen als de inhoud echt wijzigt."""
+    t = re.sub(r"<(script|style|svg)\b.*?</\1>|<[^>]+>", " ", body, flags=re.S)
+    return hashlib.sha256((titel + " " + re.sub(r"\s+", " ", html.unescape(t))).encode()).hexdigest()[:16]
+
+def noteer_wijziging(p, lang, body):
+    key, h = DIRS[lang] + p[lang]["file"], tekst_hash(p[lang]["title"], body)
+    if LASTMOD.get(key, [None])[0] != h:
+        LASTMOD[key] = [h, datetime.date.today().isoformat()]
 
 def head(p, lang):
     m = p[lang]
@@ -445,27 +596,24 @@ def head(p, lang):
     pre = "" if lang == "en" else "../"
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{url_of(p, l)}">\n' for l in langs_of(p))
     xdef = url_of(p, "en" if "en" in p else langs_of(p)[0])
-    ld = ""
-    if p["key"] == "home":
-        ld = '<script type="application/ld+json">' + json.dumps({
-            "@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": url_of(p, lang),
-            "inLanguage": lang, "description": m["desc"],
-            "publisher": {"@type": "Organization", "name": BRAND, "url": SITE, "logo": SITE + "assets/icon-512.png"}
-        }, ensure_ascii=False) + '</script>\n'
-    pages = {k: rel(lang, lang, BY[k][lang]["file"]) for k in ("news", "archive", "dayarchive", "risks", "prices")}
+    ld = "".join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for x in structured(p, lang))
+    pages = {k: v for k, v in paginas(lang).items() if k != "about"}
+    vars_ = f"window.CB_PAGES={json.dumps(pages)}"
+    if p["key"] in ("home", "news"):  # weekoverzichten die een eigen pagina hebben
+        vars_ += f";window.CB_WEEKS={json.dumps({R.week_id(w): R.week_file(w, lang) for w in R.weeks(lang)})}"
+    ogtype = "article" if p["key"] == "week" else "website"
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t}</title>
-<meta name="claude:search" content="{html.escape(m['search'])}">
 {early_script(p, lang)}
 <meta name="description" content="{d}">
 <link rel="canonical" href="{url_of(p, lang)}">
 {alts}<link rel="alternate" hreflang="x-default" href="{xdef}">
 <meta name="google-adsense-account" content="{PUB}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{ogtype}">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:locale" content="{OGLOC[lang]}">
 <meta property="og:title" content="{t}">
@@ -481,7 +629,7 @@ def head(p, lang):
 <link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{pre}assets/{asset_v('site.css')}">
 <link rel="stylesheet" href="{pre}assets/{asset_v('pages.css')}">
-<script>window.CB_PAGES={json.dumps(pages)}</script>
+<script>{vars_}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB}" crossorigin="anonymous"></script>
 {ld}{STACK if p.get('stack') else ''}
 </head>
@@ -517,7 +665,7 @@ def header(p, lang):
         if k == "GUIDE":
             nav.append(guide_menu(lang, current_key=p["key"]))
         else:
-            cur = " aria-current=page" if k == p["key"] else ""
+            cur = " aria-current=page" if k == p["key"] or (k == "news" and p["key"] == "week") else ""
             nav.append(f'<a href="{BY[k][lang]["file"]}"{cur}>{n}</a>')
     risks = BY["risks"][lang]["file"] if p["key"] in BY and lang in p else BY["risks"][lang]["file"]
     return f"""<a class="sr" href="#main">{tx['skip']}</a>
@@ -547,8 +695,7 @@ def footer(p, lang):
         if i == 2:
             items.append(f'<li><button class="linkish" type="button" data-consent>{tx["consent"]}</button></li>')
         cols.append(f'<div><h4>{h}</h4><ul>{"".join(items)}</ul></div>')
-    data_files = DATA(lang) + ([f"daily-{lang}.js"] if p["key"] == "news" else []) + ([f"dagarchief-{lang}.js"] if p["key"] == "dayarchive" else [])
-    data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in data_files)
+    data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in data_files(p, lang))
     scripts = "".join(f'<script src="{pre}assets/{asset_v(j)}"></script>\n' for j in p["js"])
     return f"""</main>
 <footer class="foot"><div class="wrap">
@@ -560,48 +707,68 @@ def footer(p, lang):
 <div class="legal">
 <p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span> <span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
 <p>{tx['l3']}</p>
-<p>&copy; 2026 {BRAND} &middot; {DOMAIN}</p>
+<p>&copy; {datetime.date.today().year if datetime.date.today().year > 2026 else 2026} {BRAND} &middot; {DOMAIN}</p>
 </div>
 </div></footer>
 {data}<script src="{pre}assets/{asset_v('app.js')}"></script>
-{scripts}{HOT + chr(10) if p.get('hot') else ''}</body>
+{scripts}</body>
+</html>
+"""
+
+def pagina_404():
+    """404-pagina in zes talen. GitHub Pages toont ze op elk onbekend adres, dus alle links zijn absoluut. Zonder advertentiecode."""
+    blok = "".join(f'<div class="card" lang="{l}"><h2>{html.escape(a)}</h2><p><a href="/{DIRS[l]}">{html.escape(b)}</a></p></div>' for l, (a, b) in TK.NIET_GEVONDEN.items())
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 | {BRAND}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="stylesheet" href="/assets/{asset_v('site.css')}">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="/" aria-label="{BRAND}"><img class="lg-l" src="/assets/logo-light.png" alt="" width="218" height="34"><img class="lg-d" src="/assets/logo-dark.png" alt="" width="218" height="34"></a></div></header>
+<main id="main"><section class="band"><div class="wrap"><h1>404</h1><div class="grid">{blok}</div></div></section></main>
+</body>
 </html>
 """
 
 def build():
+    R._CACHE.clear()
     for l in LANGS:
         if DIRS[l]:
             (OUT / DIRS[l]).mkdir(exist_ok=True)
-    urls, count, missing = [], 0, []
-    for p in PAGES:
+    urls, missing = [], []
+    for p in PAGES + week_pages():
         for lang in langs_of(p):
-            src = SRC / lang / p[lang]["file"]
-            if not src.exists():
+            body = inhoud(p, lang)
+            if body is None:
                 missing.append(f"{lang}/{p[lang]['file']}")
                 continue
-            body = expand(src.read_text(encoding="utf-8"), lang, p["key"])
+            noteer_wijziging(p, lang, body)
             doc = head(p, lang) + header(p, lang) + body + footer(p, lang)
             (OUT / DIRS[lang] / p[lang]["file"]).write_text(doc, encoding="utf-8")
             urls.append((p, lang))
-            count += 1
+    # alleen pagina's die nog bestaan in het datumbestand houden
+    actief = {DIRS[lang] + p[lang]["file"] for p, lang in urls}
+    LASTMOD_FILE.write_text("{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(LASTMOD[k])}" for k in sorted(LASTMOD) if k in actief) + "\n}\n", encoding="utf-8")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    # nieuwspagina's: lastmod = datum van de dagupdate (iso-veld in daily-en.js),
-    # zodat een rebuild de dagelijkse sitemap-verversing niet terugdraait
-    daily = OUT / "assets/daily-en.js"
-    m = re.search(r'\biso:\s*"(\d{4}-\d{2}-\d{2})"', daily.read_text(encoding="utf-8")) if daily.exists() else None
-    news_lastmod = m.group(1) if m else "2026-12-22"
     for p, lang in urls:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url_of(p, l)}"/>' for l in langs_of(p))
-        lastmod = news_lastmod if p["key"] in ("news", "dayarchive") else ("2026-12-30" if p["key"] == "g-GB" else ("2026-12-25" if p["key"] in ("g-AT", "g-EU") else "2026-12-22"))
-        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>{lastmod}</lastmod>{alts}</url>")
+        sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>{lastmod(p, lang)}</lastmod>{alts}</url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+    (OUT / "404.html").write_text(pagina_404(), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
     (OUT / "ads.txt").write_text(f"google.com, {PUB.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     (OUT / "CNAME").write_text(f"www.{DOMAIN}\n", encoding="utf-8")
     (OUT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
-    print("gebouwd:", count, "pagina's", ("| ONTBREEKT: " + " ".join(missing)) if missing else "")
+    print("gebouwd:", len(urls), "pagina's", ("| ONTBREEKT: " + " ".join(missing)) if missing else "")
+    if missing:
+        sys.exit(1)
 
 if __name__ == "__main__":
     build()

@@ -174,7 +174,6 @@ a.card:hover{transform:translateY(-2px);border-color:var(--brand2)}
 .ad{margin-block:28px;text-align:center}
 .ad::before{content:"Advertisement";display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
 html[lang=nl] .ad::before{content:"Advertentie"}html[lang=fr] .ad::before{content:"Publicité"}html[lang=es] .ad::before{content:"Publicidad"}html[lang=de] .ad::before{content:"Anzeige"}html[lang=it] .ad::before{content:"Pubblicità"}
-.ad.preview .ph{display:grid;place-items:center;min-height:110px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:14px;background:var(--bg2)}
 .ad.empty{display:none}
 
 /* Delen */
@@ -231,4 +230,16 @@ input:focus,select:focus{border-color:var(--brand2)}
 .foot button.linkish:hover{text-decoration:underline}
 
 body[data-page^="g-"] .res b#de-status,body[data-page^="g-"] .res b#fr-exo{font-size:18px;line-height:1.3}
-h1,h2,h3{overflow-wrap:break-word;hyphens:auto}td,th{overflow-wrap:anywhere}
+h1,h2,h3{overflow-wrap:break-word}
+/* woorden alleen op smalle schermen afbreken: 'ko-pen' in een grote titel leest slecht */
+@media(max-width:420px){h1,h2,h3{hyphens:auto;hyphenate-limit-chars:12 5 5}}
+td,th{overflow-wrap:anywhere}
+
+.sep{display:none}
+.nav-drop-p a.cmp{border-top:1px solid var(--line);border-radius:0 0 10px 10px;margin-top:4px;color:var(--brand2)}
+/* Taalvoorstel boven de kop */
+.langhint{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;padding:6px 16px;background:var(--brand);color:#fff;font-size:15px}
+.langhint a{color:#fff;font-weight:700}
+.langhint button{background:none;border:0;color:#fff;font:700 20px Arial,Helvetica,sans-serif;min-width:36px;min-height:36px;cursor:pointer}
+/* Deelknoppen op een donkere kop: tekst leesbaar houden */
+.bhead .share span,.nhead .share span{color:rgb(255 255 255/.85)}

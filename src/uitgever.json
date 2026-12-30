@@ -1,0 +1,7 @@
+{
+  "_uitleg": "Vul hier in wie de site uitgeeft. Leeg laten = niets tonen. Na het invullen: python3 build.py. De gegevens verschijnen dan op 'Over ons', in het privacybeleid, bij elk weekoverzicht en in de gegevens voor Google.",
+  "naam": "",
+  "adres": "",
+  "ondernemingsnummer": "",
+  "profiel": ""
+}

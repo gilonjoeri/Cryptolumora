@@ -2,7 +2,7 @@ CRYPTOLUMORA - WEBSITE IN ZES TALEN
 ===================================
 
 Wat zit er in dit pakket?
-- docs/        De volledige website (91 pagina's). Dit is wat bezoekers zien.
+- docs/        De volledige website (meer dan 120 pagina's). Dit is wat bezoekers zien.
                Engels in de hoofdmap, Nederlands in nl/, Frans in fr/, Spaans in es/,
                Duits in de/ en Italiaans in it/.
 - docs/assets/ Opmaak, logo's, rekentools en het nieuws (news-xx.js) en archief (archive-xx.js).
@@ -51,25 +51,24 @@ Het duurt meestal 1 tot 4 uur voor de wijziging overal werkt.
 
 
 STAP 4 - Google AdSense
-1. Ga naar adsense.google.com > Sites > "Nieuwe site" en voeg cryptolumora.com toe.
-2. De code en het bestand ads.txt staan al op de site (publisher-ID pub-3975623197483325).
-3. Ga in AdSense naar "Privacy en berichten" en maak een toestemmingsbericht (GDPR) aan voor
-   Europa. Kies de talen Nederlands, Engels, Frans, Spaans, Duits en Italiaans.
-4. Wacht op de goedkeuring van Google (meestal enkele dagen tot een paar weken).
+1. De site staat al in AdSense en het eigendom is bevestigd. De code en ads.txt staan op de site.
+2. De eerste aanvraag is in december 2026 afgewezen met "Content van weinig waarde".
+   Vraag pas een nieuwe beoordeling aan als:
+   - stap 5 klaar is (naam en contactgegevens staan op de site);
+   - Google Search Console toont dat de belangrijkste pagina's geindexeerd zijn;
+   - er bezoekers komen via Google. Reken op enkele weken tot maanden.
+3. Zet in AdSense bij "Privacy en berichten" het Europese toestemmingsbericht (GDPR) klaar.
 
 
-STAP 5 - E-mailadres en colofon
-- Zorg dat info@cryptolumora.com werkt: in Easyhost via "Mijn producten" > "E-mailhosting" >
-  "Beheer e-mail" > "Aliassen" > "Toevoegen", met als bestemming je eigen e-mailadres.
-- De colofon (pagina "Over ons") vermeldt nu alleen "CryptoLumora - Belgie - info@cryptolumora.com".
-  Wil of moet je er je naam, adres of KBO-nummer bij? Laat het me weten, dan pas ik het aan in
-  alle zes talen.
+STAP 5 - Wie zit er achter de site?
+1. Open src/uitgever.json op github.com en klik op het potlood.
+2. Vul tussen de aanhalingstekens je naam in, en je adres en ondernemingsnummer als je die hebt.
+3. Klik op "Commit changes". Bij de volgende update staan de gegevens op de site.
 
 
-WEKELIJKS NIEUWS
-Elke maandag om 06:35 maakt een geplande taak het nieuwe weekoverzicht in zes talen,
-zet het in je GitHub-repository en werkt de voorbeeldversie op claude.ai bij.
-Je krijgt telkens een bericht in het Nederlands.
+NIEUWS
+De dagelijkse en wekelijkse updates volgen de afspraken in AGENTS.md. Na elke update moet
+"python3 tools/ververs.py" draaien, anders zien zoekmachines de oude tekst.
 
 
 GOED OM TE WETEN

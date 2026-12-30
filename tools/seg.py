@@ -15,11 +15,11 @@ INLINE = {"a", "strong", "em", "b", "i", "span", "br", "code", "small", "sup", "
 VOID = {"br", "input", "wbr", "img"}
 ATTRS = ("data-share", "placeholder", "aria-label", "title", "alt")
 TOK = re.compile(r"(<!--.*?-->|<script\b.*?</script>|<svg\b.*?</svg>|<[^>]+>)", re.S)
-MACRO_ONLY = re.compile(r"^(\s*\{\{(?:reg|email|homecards|toolcards|stat|trade|report|ghref:\w\w|in:\w\w)\}\}\s*)+$")
+MACRO_ONLY = re.compile(r"^(\s*\{\{(?:newstop|vertrouwen|uitgever|reg|email|homecards|toolcards|stat|trade|report|ghref:\w\w|in:\w\w)\}\}\s*)+$")
 
 def has_text(t):
     t = re.sub(r"\[\d+/?\]|\[/\d+\]", "", t)
-    t = re.sub(r"\{\{(?:reg|email|homecards|toolcards|stat|trade|report|ghref:\w\w|in:\w\w)\}\}", "", t)
+    t = re.sub(r"\{\{(?:newstop|vertrouwen|uitgever|reg|email|homecards|toolcards|stat|trade|report|ghref:\w\w|in:\w\w)\}\}", "", t)
     return bool(re.search(r"[A-Za-zÀ-ÿ]", t)) or bool(re.search(r"€|\d[.,]\d", t))
 
 def tagname(tag):

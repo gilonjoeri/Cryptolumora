@@ -12,7 +12,7 @@ hij hoort openbaar te zijn. De sleutel staat ook als INDEXNOW_KEY in build.py,
 zodat het bestand elke herbouw overleeft.
 
 Gebruik:
-  python3 tools/indexnow.py                 # standaard: zes nieuws- en zes dagarchiefpagina's + sitemap
+  python3 tools/indexnow.py                 # standaard: alle pagina's die op de laatste wijzigingsdag veranderd zijn
   python3 tools/indexnow.py URL [URL ...]   # opgegeven URL's (alleen www.cryptolumora.com)
   python3 tools/indexnow.py --sitemap       # alle URL's uit docs/sitemap.xml
   python3 tools/indexnow.py --droog         # toon alleen wat er verstuurd zou worden
@@ -39,23 +39,6 @@ SITE = f"https://{HOST}/"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 MAX_URLS = 10000  # grens van het protocol per melding
 
-STANDAARD = [
-    SITE + "news.html",
-    SITE + "nl/nieuws.html",
-    SITE + "fr/actualites.html",
-    SITE + "es/noticias.html",
-    SITE + "de/nachrichten.html",
-    SITE + "it/notizie.html",
-    SITE + "day-archive.html",
-    SITE + "nl/dagarchief.html",
-    SITE + "fr/archives-quotidiennes.html",
-    SITE + "es/archivo-diario.html",
-    SITE + "de/tagesarchiv.html",
-    SITE + "it/archivio-giornaliero.html",
-    SITE + "sitemap.xml",
-]
-
-
 def lees_sleutel():
     """Haal de sleutel uit build.py (INDEXNOW_KEY) en controleer het sleutelbestand."""
     m = re.search(r'INDEXNOW_KEY\s*=\s*"([A-Za-z0-9-]{8,128})"',
@@ -73,6 +56,14 @@ def lees_sleutel():
 def sitemap_urls():
     tekst = (ROOT / "docs" / "sitemap.xml").read_text(encoding="utf-8")
     return re.findall(r"<loc>([^<]+)</loc>", tekst)
+
+
+def laatst_gewijzigd():
+    """URL's met de nieuwste lastmod-datum in de sitemap: precies wat er bij de laatste update veranderde."""
+    tekst = (ROOT / "docs" / "sitemap.xml").read_text(encoding="utf-8")
+    paren = re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", tekst)
+    nieuwste = max(d for _, d in paren)
+    return [u for u, d in paren if d == nieuwste]
 
 
 def meld(urls, droog=False):
@@ -134,7 +125,7 @@ def main(argv):
     elif args:
         urls = args
     else:
-        urls = STANDAARD
+        urls = laatst_gewijzigd()
     return meld(urls, droog=droog)
 
 
