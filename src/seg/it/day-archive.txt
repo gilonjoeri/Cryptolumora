@@ -1,0 +1,40 @@
+### 0
+Archivio giornaliero
+### 1
+Notizie cripto, giorno per giorno
+### 2
+Ogni aggiornamento quotidiano che pubblichiamo resta qui per intero: le cifre di quella mattina, le notizie con le loro fonti e cosa significavano per i lettori in Europa. Il giorno più recente è in cima.
+### 3
+Notizie cripto giorno per giorno: l'archivio giornaliero di CryptoLumora
+### 4
+Questo archivio cresce ogni mattina, appena il nuovo aggiornamento quotidiano compare sulla pagina delle notizie. Inizia onestamente il 22 dicembre 2026, il primo giorno in cui l'aggiornamento quotidiano è stato pubblicato; i giorni precedenti non esistono e non vengono ricostruiti. Le notizie su un paese specifico portano un'etichetta con il paese e compaiono tutte qui, anche per gli altri paesi: questa è storia, e un cambiamento fiscale o un avviso altrove in Europa spesso anticipa ciò che accadrà a casa tua. Queste sono informazioni, non consigli di acquisto o vendita.
+### 5
+Per esempio MiCA, attacco hacker o Belgio
+### 6
+[1]Cerca nell'archivio[/1][2/]
+### 7
+[1]Mese[/1]
+### 8
+Tutti i mesi
+### 9
+[1]Paese[/1]
+### 10
+Tutti i paesi
+### 11
+[1]Argomento[/1]
+### 12
+Tutti gli argomenti
+### 13
+[1]Mostra altri giorni[/1]
+### 14
+Perché un archivio giornaliero?
+### 15
+Sulla pagina delle notizie, l'aggiornamento di oggi sostituisce quello di ieri. Così le notizie restano fresche, ma scompaiono anche le cifre e le notizie di ieri. Questo archivio le conserva. Per ogni giorno trovi esattamente ciò che è stato pubblicato quella mattina: le quotazioni di bitcoin ed ether con l'ora in cui sono state misurate, il valore totale del mercato, l'indice di sentiment Fear &amp; Greed e le notizie che abbiamo scelto per i lettori europei, ciascuna con le sue fonti e una breve spiegazione del perché contava.
+### 16
+Per questo l'archivio può fare cose che le notizie di un singolo giorno non possono. Puoi verificare com'era il sentiment la mattina in cui bitcoin è sceso, seguire come una storia di regolamentazione si è evoluta dall'annuncio alla scadenza, o rileggere tutti gli incidenti di sicurezza degli ultimi mesi prima di decidere come custodire le tue cripto. Usa il campo di ricerca per una parola, oppure filtra per mese, paese o argomento: per esempio solo notizie fiscali belghe, o solo avvisi sulle truffe.
+### 17
+Leggere i vecchi aggiornamenti con spirito critico
+### 18
+Un aggiornamento archiviato è un'istantanea di ciò che si sapeva quella mattina, scritta con parole nostre a partire dalle fonti collegate sotto ogni notizia. Da allora le quotazioni si sono mosse, le scadenze possono essere state prorogate e alcune proposte forse non sono mai diventate legge. Tratta quindi l'archivio come storia, non come una guida attuale: verifica le regole in vigore oggi nella guida del tuo paese e non comprare né vendere mai sulla base di un vecchio titolo. Se una storia in seguito si è rivelata diversa, l'aggiornamento più recente è quello di cui fidarti.
+### 19
+L'archivio mostra anche il nostro lavoro. Puoi vedere che l'aggiornamento quotidiano compare davvero ogni mattina, in sei lingue, con la stessa cura per fonti e rischi nei giorni tranquilli come in quelli turbolenti. Questa regolarità è voluta: le cripto si muovono in fretta e le emozioni ancora più in fretta, e un registro quotidiano sereno ti aiuta a distinguere una tendenza da una singola giornata rumorosa.

@@ -12,7 +12,7 @@ hij hoort openbaar te zijn. De sleutel staat ook als INDEXNOW_KEY in build.py,
 zodat het bestand elke herbouw overleeft.
 
 Gebruik:
-  python3 tools/indexnow.py                 # standaard: zes nieuwspagina's + sitemap
+  python3 tools/indexnow.py                 # standaard: zes nieuws- en zes dagarchiefpagina's + sitemap
   python3 tools/indexnow.py URL [URL ...]   # opgegeven URL's (alleen www.cryptolumora.com)
   python3 tools/indexnow.py --sitemap       # alle URL's uit docs/sitemap.xml
   python3 tools/indexnow.py --droog         # toon alleen wat er verstuurd zou worden
@@ -46,6 +46,12 @@ STANDAARD = [
     SITE + "es/noticias.html",
     SITE + "de/nachrichten.html",
     SITE + "it/notizie.html",
+    SITE + "day-archive.html",
+    SITE + "nl/dagarchief.html",
+    SITE + "fr/archives-quotidiennes.html",
+    SITE + "es/archivo-diario.html",
+    SITE + "de/tagesarchiv.html",
+    SITE + "it/archivio-giornaliero.html",
     SITE + "sitemap.xml",
 ]
 

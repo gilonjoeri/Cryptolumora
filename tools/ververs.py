@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Laat de sitemap-datum van de nieuwspagina's meebewegen met de dagupdate.
+"""Laat de sitemap-datum van nieuws- en dagarchiefpagina's meebewegen met de dagupdate.
 
 Leest het iso-veld uit docs/assets/daily-en.js en zet <lastmod> van de zes
-nieuwspagina-URL's in docs/sitemap.xml op die datum. Zo ziet Google in de
-sitemap dat de nieuwspagina's vandaag zijn bijgewerkt. Alle andere URL's
-blijven ongemoeid. Wordt dagelijks gedraaid door de dagupdate-routine,
-direct na het vervangen van de daily-*.js-bestanden.
+nieuwspagina-URL's en de zes dagarchiefpagina-URL's in docs/sitemap.xml op
+die datum. Zo ziet Google in de sitemap dat beide vandaag zijn bijgewerkt.
+Alle andere URL's blijven ongemoeid. Wordt dagelijks gedraaid door de
+dagupdate-routine, direct na het vervangen van de daily-*.js-bestanden en
+het vooraan zetten van het nieuwe dagobject in de dagarchief-*.js-bestanden.
 """
 import pathlib
 import re
@@ -19,6 +20,12 @@ NEWS_URLS = [
     "https://www.cryptolumora.com/es/noticias.html",
     "https://www.cryptolumora.com/de/nachrichten.html",
     "https://www.cryptolumora.com/it/notizie.html",
+    "https://www.cryptolumora.com/day-archive.html",
+    "https://www.cryptolumora.com/nl/dagarchief.html",
+    "https://www.cryptolumora.com/fr/archives-quotidiennes.html",
+    "https://www.cryptolumora.com/es/archivo-diario.html",
+    "https://www.cryptolumora.com/de/tagesarchiv.html",
+    "https://www.cryptolumora.com/it/archivio-giornaliero.html",
 ]
 
 
@@ -40,9 +47,9 @@ def main():
         sm, n = pattern.subn(r"\g<1>" + iso + r"\g<2>", sm, count=1)
         changed += n
     if changed != len(NEWS_URLS):
-        sys.exit(f"Slechts {changed} van {len(NEWS_URLS)} nieuwspagina-URL's gevonden in sitemap.xml")
+        sys.exit(f"Slechts {changed} van {len(NEWS_URLS)} nieuws-/dagarchief-URL's gevonden in sitemap.xml")
     sm_path.write_text(sm, encoding="utf-8")
-    print(f"sitemap.xml: lastmod van 6 nieuwspagina's -> {iso}")
+    print(f"sitemap.xml: lastmod van 6 nieuws- en 6 dagarchiefpagina's -> {iso}")
 
 
 if __name__ == "__main__":
