@@ -14,7 +14,7 @@ Macro's in de pagina's (worden bij het bouwen ingevuld, per land):
   {{homecards}} {{toolcards}}   landkaarten startpagina (tools/home_country.py)
   {{stat}} {{trade}} {{report}} landzinnen gevarenpagina/strategie (tools/risk_country.py)
 """
-import json, sys, os, pathlib, html, re
+import json, sys, os, pathlib, html, re, hashlib
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
 import home_country as HC, risk_country as RC
 
@@ -30,6 +30,19 @@ EMAIL = "info@cryptolumora.com"
 # docs/<sleutel>.txt hoort openbaar op de site te staan; tools/indexnow.py meldt
 # gewijzigde URL's aan. Zie https://www.indexnow.org/documentation
 INDEXNOW_KEY = "3306e16ba340858689d68e03c2a2c8f0"
+
+# Cache-busting voor statische CSS/JS: de URL krijgt een korte inhoudshash
+# (site.css?v=abcd1234). Zo haalt de browser na een wijziging meteen de nieuwe
+# versie op in plaats van een oude uit de cache bij nieuwe HTML te plakken —
+# dat gaf op 30-12-2026 een kapotte navigatie (nieuwe HTML, oude CSS).
+# Nieuwsdata (daily/news/archive/dagarchief/markt-data) krijgt bewust GEEN
+# versie: die bestanden veranderen dagelijks zonder herbouw van de HTML.
+_ASSET_V = {}
+def asset_v(name):
+    if name not in _ASSET_V:
+        f = OUT / "assets" / name
+        _ASSET_V[name] = hashlib.sha256(f.read_bytes()).hexdigest()[:8] if f.exists() else "0"
+    return f"{name}?v={_ASSET_V[name]}"
 
 LANGS = ["en", "nl", "fr", "es", "de", "it"]
 DIRS = {"en": "", "nl": "nl/", "fr": "fr/", "es": "es/", "de": "de/", "it": "it/"}
@@ -466,8 +479,8 @@ def head(p, lang):
 <link rel="icon" href="{pre}assets/favicon.png" type="image/png" sizes="64x64">
 <link rel="icon" href="{pre}assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{pre}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="{pre}assets/site.css">
-<link rel="stylesheet" href="{pre}assets/pages.css">
+<link rel="stylesheet" href="{pre}assets/{asset_v('site.css')}">
+<link rel="stylesheet" href="{pre}assets/{asset_v('pages.css')}">
 <script>window.CB_PAGES={json.dumps(pages)}</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB}" crossorigin="anonymous"></script>
 {ld}{STACK if p.get('stack') else ''}
@@ -536,7 +549,7 @@ def footer(p, lang):
         cols.append(f'<div><h4>{h}</h4><ul>{"".join(items)}</ul></div>')
     data_files = DATA(lang) + ([f"daily-{lang}.js"] if p["key"] == "news" else []) + ([f"dagarchief-{lang}.js"] if p["key"] == "dayarchive" else [])
     data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in data_files)
-    scripts = "".join(f'<script src="{pre}assets/{j}"></script>\n' for j in p["js"])
+    scripts = "".join(f'<script src="{pre}assets/{asset_v(j)}"></script>\n' for j in p["js"])
     return f"""</main>
 <footer class="foot"><div class="wrap">
 <div class="cols">
@@ -550,7 +563,7 @@ def footer(p, lang):
 <p>&copy; 2026 {BRAND} &middot; {DOMAIN}</p>
 </div>
 </div></footer>
-{data}<script src="{pre}assets/app.js"></script>
+{data}<script src="{pre}assets/{asset_v('app.js')}"></script>
 {scripts}{HOT + chr(10) if p.get('hot') else ''}</body>
 </html>
 """
