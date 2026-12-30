@@ -1,11 +1,11 @@
 ### 0
 Guide belge · mis à jour en décembre 2026
 ### 1
-La crypto en Belgique : acheter, règles et impôts
+Fiscalité crypto en Belgique : taux, exonération et règles
 ### 2
 Depuis le 1er janvier 2026, la Belgique taxe les plus-values sur la crypto à 10 %, au-delà d'une exonération annuelle. Voici comment cela fonctionne, comment acheter en sécurité et quelles règles vous protègent.
 ### 3
-La crypto en Belgique : acheter, règles et impôts
+Fiscalité crypto en Belgique : taux, exonération et règles
 ### 4
 Chiffres clés de la taxe sur les plus-values
 ### 5
@@ -119,7 +119,7 @@ Déclaration et signalement
 ### 59
 [1]Déclarez vous-même.[/1] Pour les actions, une banque belge peut retenir l'impôt automatiquement. Ce n'est pas le cas pour la crypto : vous déclarez vous-même vos plus-values dans votre déclaration à l'impôt des personnes physiques. La première déclaration selon les nouvelles règles porte sur les revenus 2026, remplie en 2027.
 ### 60
-[1]Signalez les plateformes étrangères.[/1] Si vous détenez de la crypto sur une plateforme étrangère, vous devez le mentionner dans votre déclaration et le signaler au Point de contact central (PCC) de la Banque nationale de Belgique.
+[1]Signalez les plateformes étrangères.[/1] L'obligation dépend du type de plateforme. Un compte auprès d'un établissement étranger de banque, de change, de crédit ou d'épargne doit être mentionné dans votre déclaration et signalé au Point de contact central (PCC) de la Banque nationale de Belgique. Pour les autres plateformes crypto, les avis divergent. En cas de doute, le signalement est le choix le plus sûr.
 ### 61
 [1]Le fisc le voit.[/1] Avec les règles européennes DAC8, les plateformes crypto transmettent automatiquement des informations sur leurs clients au fisc à partir de 2026. Le trading anonyme appartient pratiquement au passé.
 ### 62
@@ -129,13 +129,13 @@ Cette explication est une information générale fondée sur la loi telle que co
 ### 64
 Sources
 ### 65
-[1]Wikifin (FSMA) – La taxe sur les plus-values (en néerlandais)[/1]
+[1]Wikifin (FSMA) – La taxe sur les plus-values[/1]
 ### 66
-[1]SPF Finances – La taxe sur les plus-values (en néerlandais)[/1]
+[1]SPF Finances – La taxe sur les plus-values[/1]
 ### 67
 [1]Belfius – La taxe sur les plus-values expliquée (en néerlandais)[/1]
 ### 68
-[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ? (en néerlandais)[/1]
+[1]Test-Achats – Combien d'impôt payez-vous sur la crypto ?[/1]
 ### 69
 [1]ESMA – MiCA et le registre des plateformes agréées[/1]
 ### 70
