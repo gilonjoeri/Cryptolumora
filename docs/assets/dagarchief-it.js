@@ -50,12 +50,12 @@ window.CB_DAGARCHIEF = [
    {
     "cat": "Regelgeving",
     "titel": "Le piattaforme UE devono liquidare le stablecoin non MiCA entro l'8 gennaio",
-    "tekst": "Le piattaforme cripto dell'UE devono aver liquidato la loro esposizione residua a stablecoin non conformi a MiCA entro l'8 gennaio 2027 al più tardi, secondo un parere di vigilanza dell'ESMA riportato il 29 dicembre. La restrizione copre servizi come negoziazione, trasferimenti, custodia e consulenza; le autorità possono ancora consentire servizi di uscita limitati, come vendere, scambiare o prelevare, ma nessun nuovo acquisto. Detenere tu stesso quel token non è vietato, e USDT, che non ha un'autorizzazione MiCA, sarebbe il più colpito.",
+    "tekst": "Le piattaforme cripto dell'UE devono aver liquidato la loro esposizione residua a stablecoin non conformi a MiCA entro l'8 gennaio 2027 al più tardi, secondo un parere dell'ESMA dell'8 ottobre 2026. La restrizione copre servizi come negoziazione, trasferimenti, custodia e consulenza; le autorità possono ancora consentire servizi di uscita limitati, come vendere, scambiare o prelevare, ma nessun nuovo acquisto. Detenere tu stesso quel token non è vietato, e USDT, che non ha un'autorizzazione MiCA, sarebbe il più colpito.",
     "waarom": "Se la tua piattaforma offre ancora una stablecoin del genere, controlla i suoi messaggi nell'app o sul sito ufficiale prima dell'8 gennaio, così un'uscita forzata non ti sorprende.",
     "bronnen": [
      {
-      "naam": "Odaily – ESMA stablecoin deadline, 29 December 2026",
-      "url": "https://www.odaily.com.cn/en/newsflash/552082"
+      "naam": "CoinDesk – ESMA gives EU platforms three months, 8 October 2026",
+      "url": "https://www.coindesk.com/policy/2026/10/08/eu-securities-regulator-gives-crypto-platforms-3-months-to-remove-unauthorized-stablecoins"
      },
      {
       "naam": "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",

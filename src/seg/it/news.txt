@@ -1,32 +1,12 @@
 ### 0
-Oggi
-### 1
-Riepilogo settimanale
-### 2
-Questa settimana nelle cripto
-### 3
-Ogni lunedì le notizie cripto più importanti, con le fonti e cosa significano per te.
-### 4
-Questa pagina viene aggiornata ogni mattina con le notizie cripto del giorno; il riepilogo settimanale arriva il lunedì. Riassumiamo le notizie con parole nostre e rimandiamo alle fonti. Non è un consiglio di acquisto o vendita. Gli importi in dollari sono quelli riportati dalle fonti. Cerchi un giorno precedente? Sfoglia l'[1]archivio giornaliero[/1].
-### 5
-Filtra per tema
-### 6
-Questa settimana nelle cripto su CryptoLumora
-### 7
-Agenda
-### 8
-Archivio
-### 9
-Qui compaiono i riepiloghi precedenti.
-### 10
 Come leggere questa pagina di notizie
-### 11
+### 1
 In alto trovi l'aggiornamento di oggi: un breve riassunto delle ultime 24 ore, quattro cifre chiave e alcune notizie importanti per i lettori europei. Sotto c'è il riepilogo settimanale, pubblicato ogni lunedì, che mette gli eventi della settimana in contesto. Se hai solo due minuti, leggi il blocco giornaliero; se vuoi capire perché qualcosa è successo, e non solo che è successo, leggi il riepilogo settimanale.
-### 12
-Ogni notizia è scritta con parole nostre e rimanda alla sua fonte, così puoi verificare tu stesso l'articolo originale. Con i filtri per argomento puoi vedere solo notizie di mercato, regolamentazione o avvisi di sicurezza. Le notizie su un paese specifico — un cambiamento fiscale in Belgio, un avviso dell'autorità tedesca — vengono mostrate ai lettori di quel paese, perché le regole in Europa differiscono e una regola valida in Francia potrebbe non valere per te.
-### 13
+### 2
+Ogni notizia è scritta con parole nostre e rimanda alla sua fonte, così puoi verificare tu stesso l'articolo originale. Ogni riepilogo settimanale ha una pagina propria con filtri per argomento, per vedere solo notizie di mercato, regolamentazione o avvisi di sicurezza. Le notizie su un paese specifico — un cambiamento fiscale in Belgio, un avviso dell'autorità tedesca — qui vengono mostrate solo ai lettori di quel paese, perché le regole in Europa differiscono. La pagina della settimana le riporta tutte, per paese.
+### 3
 Cosa significano le cifre
-### 14
+### 4
 I quattro riquadri mostrano il prezzo di bitcoin ed ether, il valore totale del mercato crypto e l'indice di sentiment Fear & Greed, che va da 0 (paura estrema) a 100 (avidità estrema). La percentuale sotto ogni prezzo è la variazione in 24 ore nell'aggiornamento giornaliero e nella settimana nel riepilogo, misurata all'ora indicata. Il sentiment descrive l'umore, non il valore: un punteggio basso ha spesso coinciso con prezzi in calo, ma non prevede nulla.
-### 15
+### 5
 Infine, un avviso che ripetiamo perché conta: le notizie non sono un consiglio. Un titolo su un prezzo che sale non è una ragione per comprare, e un avviso su un attacco hacker non è una ragione per vendere in panico. Fai particolare attenzione ai messaggi che usano le notizie come esca: i falsi servizi di «recupero» e le offerte urgenti di investimento dopo un attacco o un salto di prezzo sono truffe classiche. Controlla la fonte, prenditi il tuo tempo e non condividere mai la tua frase di recupero.

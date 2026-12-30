@@ -34,7 +34,7 @@
       <td class="num">${CB.pct(c.ch24)}</td>
       <td class="num">${CB.pct(c.ch7)}</td>
       <td class="num">${CB.big(c.cap)}</td>
-      <td>${CB.spark(c.spark, (c.ch7 ?? 0) >= 0) || `<span class="muted small">${L('live op je eigen domein', 'live on your own domain', 'en direct sur votre propre domaine', 'en directo en tu propio dominio', 'live auf Ihrer eigenen Domain', 'in tempo reale sul tuo dominio')}</span>`}</td>
+      <td>${CB.spark(c.spark, (c.ch7 ?? 0) >= 0) || `<span class="muted small">${L('tijdelijk niet beschikbaar', 'temporarily unavailable', 'momentanément indisponible', 'no disponible por ahora', 'vorübergehend nicht verfügbar', 'momentaneamente non disponibile')}</span>`}</td>
     </tr>`).join('');
     $('k-body').querySelectorAll('.star').forEach(b => b.onclick = () => {
       const id = b.dataset.id;
@@ -64,7 +64,7 @@
     $('k-src').innerHTML = CB.sourceNote(m);
     $('c-munt').innerHTML = m.coins.map(c => `<option value="${esc(c.id)}">${esc(c.name)} (${esc(c.sym)})</option>`).join('');
     draw(); conv();
-    if (!m.live) $('s-cap2').textContent = L('live op je eigen domein', 'live on your own domain', 'en direct sur votre propre domaine', 'en directo en tu propio dominio', 'live auf Ihrer eigenen Domain', 'in tempo reale sul tuo dominio');
+    if (!m.live) $('s-cap2').textContent = L('tijdelijk niet beschikbaar', 'temporarily unavailable', 'momentanément indisponible', 'no disponible por ahora', 'vorübergehend nicht verfügbar', 'momentaneamente non disponibile');
   });
   CB.global().then(g => {
     if (!g) return;

@@ -48,12 +48,12 @@ window.CB_DAG = {
   {
    "cat": "Regelgeving",
    "titel": "EU-Plattformen müssen Nicht-MiCA-Stablecoins bis 8. Januar abbauen",
-   "tekst": "Kryptoplattformen in der EU müssen ihre restliche Exponierung gegenüber Stablecoins, die MiCA nicht erfüllen, spätestens bis zum 8. Januar 2027 abgebaut haben, laut einer am 29. Dezember berichteten Aufsichtsmeinung der ESMA. Die Beschränkung gilt für Dienste wie Handel, Überweisungen, Verwahrung und Beratung; Aufsichtsbehörden dürfen noch begrenzte Ausstiegsdienste erlauben, etwa Verkaufen, Tauschen oder Abheben, aber keine neuen Käufe. Solch einen Token selbst zu halten ist nicht verboten, und USDT, das keine MiCA-Zulassung hat, soll am stärksten betroffen sein.",
+   "tekst": "Kryptoplattformen in der EU müssen ihre restliche Exponierung gegenüber Stablecoins, die MiCA nicht erfüllen, spätestens bis zum 8. Januar 2027 abgebaut haben, laut einer Stellungnahme der ESMA vom 8. Oktober 2026. Die Beschränkung gilt für Dienste wie Handel, Überweisungen, Verwahrung und Beratung; Aufsichtsbehörden dürfen noch begrenzte Ausstiegsdienste erlauben, etwa Verkaufen, Tauschen oder Abheben, aber keine neuen Käufe. Solch einen Token selbst zu halten ist nicht verboten, und USDT, das keine MiCA-Zulassung hat, soll am stärksten betroffen sein.",
    "waarom": "Bietet Ihre Plattform noch solch einen Stablecoin an, prüfen Sie vor dem 8. Januar ihre Nachrichten in der App oder auf der offiziellen Website, damit ein erzwungener Ausstieg Sie nicht überrascht.",
    "bronnen": [
     {
-     "naam": "Odaily – ESMA stablecoin deadline, 29 December 2026",
-     "url": "https://www.odaily.com.cn/en/newsflash/552082"
+     "naam": "CoinDesk – ESMA gives EU platforms three months, 8 October 2026",
+     "url": "https://www.coindesk.com/policy/2026/10/08/eu-securities-regulator-gives-crypto-platforms-3-months-to-remove-unauthorized-stablecoins"
     },
     {
      "naam": "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",

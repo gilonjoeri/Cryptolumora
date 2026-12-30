@@ -23,6 +23,31 @@ window.CB = window.CB || {};
     try { localStorage.setItem('cb-lang', a.dataset.setlang); } catch (e) {}
   }));
 
+  /* Voorstel als de browser een andere taal gebruikt (alleen de hoofdpagina stuurt automatisch door).
+     Wegklikken wordt onthouden; wie een taal kiest, ziet het voorstel niet meer. */
+  const HINT = {
+    nl: ['Deze pagina bestaat ook in het Nederlands.', 'Lees in het Nederlands', 'Sluiten'],
+    en: ['This page is also available in English.', 'Read in English', 'Close'],
+    fr: ['Cette page existe aussi en français.', 'Lire en français', 'Fermer'],
+    es: ['Esta página también está en español.', 'Leer en español', 'Cerrar'],
+    de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Schließen'],
+    it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano', 'Chiudi']
+  };
+  const want = window.CB_WANT;
+  let hintOff = false;
+  try { hintOff = sessionStorage.getItem('cb-hint') === '0'; } catch (e) {}
+  if (want && want !== CB.lang && HINT[want] && !hintOff && document.querySelector(`link[rel=alternate][hreflang=${want}]`)) {
+    const [txt, go, dicht] = HINT[want], bar = document.createElement('div');
+    bar.className = 'langhint'; bar.lang = want; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', go);
+    const a = document.createElement('a'), x = document.createElement('button');
+    a.href = document.querySelector(`[data-setlang=${want}]`).getAttribute('href') + location.hash; a.textContent = go;
+    a.addEventListener('click', () => { try { localStorage.setItem('cb-lang', want); } catch (e) {} });
+    x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', dicht);
+    x.addEventListener('click', () => { bar.remove(); try { sessionStorage.setItem('cb-hint', '0'); } catch (e) {} });
+    bar.append(txt + ' ', a, x);
+    document.querySelector('.top')?.before(bar);
+  }
+
   /* ====== Land (BE, NL, FR, ES, DE, IT, AT, GB of EU = ander land) ======
      Het land wordt in de kop van elke pagina gekozen (eigen keuze > tijdzone > taalregio).
      CSS toont of verbergt blokken met data-only="BE NL ..." op basis van html[data-country]. */
@@ -145,12 +170,7 @@ window.CB = window.CB || {};
     if (CB.onOwnDomain && id) {
       el.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${CB.esc(CB.config.adClient)}" data-ad-slot="${CB.esc(id)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
-    } else if (CB.onOwnDomain) {
-      el.classList.add('empty');
-    } else {
-      el.classList.add('preview');
-      el.innerHTML = `<div class="ph">${CB.L('Advertentieruimte — Google AdSense verschijnt hier op je eigen domein', 'Ad space — Google AdSense appears here on your own domain', 'Espace publicitaire — Google AdSense apparaît ici sur votre propre domaine', 'Espacio publicitario — Google AdSense aparece aquí en tu propio dominio', 'Werbefläche — Google AdSense erscheint hier auf Ihrer eigenen Domain', 'Spazio pubblicitario — Google AdSense appare qui sul tuo dominio')}</div>`;
-    }
+    } else el.classList.add('empty'); // geen advertentieblok ingesteld: niets tonen, ook geen leeg vak
   });
   CB.fillAds();
 

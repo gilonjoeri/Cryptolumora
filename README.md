@@ -11,8 +11,8 @@ Europese informatiesite over crypto in zes talen: www.cryptolumora.com
 | Duits | `docs/de/` |
 | Italiaans | `docs/it/` |
 
-Bezoekers krijgen automatisch hun taal (browserinstelling) en hun land (tijdzone en browsertaal, nooit hun IP-adres).
-Landspecifieke uitleg is er voor België, Nederland, Frankrijk, Spanje, Duitsland en Italië; alle andere bezoekers zien de Europese regels.
+Bezoekers van de hoofdpagina gaan automatisch naar hun taal (browserinstelling); op andere pagina's krijgen ze een voorstel. Hun land volgt uit tijdzone en browsertaal, nooit uit hun IP-adres.
+Landspecifieke uitleg is er voor België, Nederland, Frankrijk, Spanje, Duitsland, Italië, Oostenrijk en het Verenigd Koninkrijk; alle andere bezoekers zien de Europese regels.
 Taal en land kunnen bovenaan elke pagina gewijzigd worden.
 
 ## Mappen
@@ -24,17 +24,20 @@ Taal en land kunnen bovenaan elke pagina gewijzigd worden.
 - `tools/` – hulpscripts (vertalen, landblokken, rekentools).
 - `build.py` – bouwt alle pagina's in `docs/`.
 
-## Pagina's opnieuw bouwen
+## Site bijwerken
 
 ```
-python3 tools/gen_pages.py   # Franse, Spaanse, Duitse en Italiaanse pagina's uit de Engelse bron + vertalingen
-python3 build.py             # alle 91 pagina's, sitemap, robots.txt, ads.txt en CNAME
+python3 tools/gen_pages.py   # alleen nodig na een wijziging in src/pages/en of src/seg
+python3 tools/ververs.py     # bouwt alle pagina's, controleert ze en zet ze klaar voor de commit
 ```
 
-## Wekelijks nieuws
+De volledige werkafspraken, ook voor de dagelijkse en wekelijkse updates, staan in [AGENTS.md](AGENTS.md).
 
-Elke week komt er een nieuw weekoverzicht bij in `docs/assets/news-<taal>.js` (zes talen). Een bericht met `land: "DE"` (of BE, NL, FR, ES, IT) is alleen zichtbaar voor bezoekers uit dat land.
-Het archief staat in `docs/assets/archive-<taal>.js`.
+## Nieuws
+
+De nieuwsdata staat in `docs/assets/` (`daily-`, `dagarchief-`, `news-` en `archive-<taal>.js`). `build.py` zet die
+teksten in de HTML-pagina's en maakt per week een eigen pagina. Een bericht met `land: "DE"` (of BE, NL, FR, ES, IT, AT, GB)
+is op de nieuwspagina alleen zichtbaar voor bezoekers uit dat land; op de weekpagina staan alle landen.
 
 ## GitHub Pages
 
