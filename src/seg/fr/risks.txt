@@ -119,7 +119,7 @@ Envoyer de l'argent à une personne au lieu d'une plateforme.
 ### 59
 Un retrait seulement après un paiement supplémentaire.
 ### 60
-La plateforme ne figure pas dans le registre MiCA de l'ESMA.
+La plateforme n'est ni agréée ni enregistrée pour votre pays.
 ### 61
 La plateforme figure sur la liste noire de {{reg}}.
 ### 62

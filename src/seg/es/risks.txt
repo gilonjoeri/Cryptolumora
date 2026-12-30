@@ -119,7 +119,7 @@ Enviar dinero a una persona en lugar de a una plataforma.
 ### 59
 Solo poder retirar tras un pago extra.
 ### 60
-La plataforma no está en el registro MiCA de ESMA.
+La plataforma no está autorizada ni registrada para tu país.
 ### 61
 La plataforma está en la lista de advertencias de {{reg}}.
 ### 62

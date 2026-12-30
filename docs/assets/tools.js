@@ -108,6 +108,25 @@
     bars(Math.max(0, winst + ander - taks), taks);
   });
 
+
+  /* Verenigd Koninkrijk 2026/27: Capital Gains Tax 18% binnen de basisschijf, 24% daarboven;
+     jaarlijkse vrijstelling £3.000 voor alle kapitaalwinsten samen. Bedragen in pond. */
+  if ($('gb-winst')) {
+    const gbp = (v, dec) => '£' + Number(v).toLocaleString('en-GB', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+    live(['gb-winst', 'gb-verlies', 'gb-ander', 'gb-tarief'], () => {
+      const winst = Math.max(0, num('gb-winst')), verlies = Math.max(0, num('gb-verlies')), ander = Math.max(0, num('gb-ander'));
+      const rate = (parseFloat($('gb-tarief').value) || 18) / 100;
+      const netto = Math.max(0, winst + ander - verlies);
+      const bel = Math.max(0, netto - 3000);
+      const taks = bel * rate;
+      $('gb-belastbaar').textContent = gbp(bel, 0);
+      $('gb-rate').textContent = Math.round(rate * 100) + '%';
+      $('gb-taks').textContent = gbp(taks, 2);
+      $('gb-netto').textContent = gbp(Math.max(0, winst + ander - taks), 0);
+      bars(Math.max(0, winst + ander - taks), taks);
+    });
+  }
+
   /* ---------- DCA-calculator ---------- */
   if ($('d-bedrag')) {
     const paths = {

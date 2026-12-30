@@ -79,7 +79,7 @@ Ningún servicio de ayuda, monedero o plataforma de verdad te pedirá nunca tus 
 ### 39
 Comprueba la plataforma
 ### 40
-Elige una plataforma con licencia europea MiCA y consulta la lista de advertencias de {{reg}}.
+Elige una plataforma autorizada o registrada para tu país y consulta la lista de advertencias de {{reg}}.
 ### 41
 Gratis y privadas
 ### 42

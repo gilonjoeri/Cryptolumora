@@ -115,26 +115,32 @@ Autriche
 ### 57
 [1]En savoir plus (en anglais)[/1]
 ### 58
-Vous vivez dans un autre pays ? Renseignez-vous auprès de votre administration fiscale ou demandez à un conseiller fiscal. Vous pouvez choisir votre pays en haut de chaque page.
+Royaume-Uni
 ### 59
-Cette explication est une information générale fondée sur les règles connues en décembre 2026. Les règles et les dates peuvent encore changer.
+18 %/24 % sur les plus-values au-delà d'un abattement annuel de 3 000 £ ; pas de MiCA, pas de protection FSCS
 ### 60
-Sources
+[1]En savoir plus (en anglais)[/1]
 ### 61
-[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
+Vous vivez dans un autre pays ? Renseignez-vous auprès de votre administration fiscale ou demandez à un conseiller fiscal. Vous pouvez choisir votre pays en haut de chaque page.
 ### 62
-[1]EUR-Lex – Règlement (UE) 2023/1114 (MiCA)[/1]
+Cette explication est une information générale fondée sur les règles connues en décembre 2026. Les règles et les dates peuvent encore changer.
 ### 63
-[1]Commission européenne – DAC8 et transparence fiscale[/1]
+Sources
 ### 64
-En bref
+[1]ESMA – MiCA et le registre des plateformes agréées (en anglais)[/1]
 ### 65
-MiCA s'applique dans toute l'UE.
+[1]EUR-Lex – Règlement (UE) 2023/1114 (MiCA)[/1]
 ### 66
-N'utilisez que des plateformes agréées.
+[1]Commission européenne – DAC8 et transparence fiscale[/1]
 ### 67
-Consultez le registre de l'ESMA.
+En bref
 ### 68
-Le fisc reçoit vos données.
+MiCA s'applique dans toute l'UE.
 ### 69
+N'utilisez que des plateformes agréées.
+### 70
+Consultez le registre de l'ESMA.
+### 71
+Le fisc reçoit vos données.
+### 72
 La fiscalité varie selon les pays.

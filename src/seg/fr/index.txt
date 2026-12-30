@@ -79,7 +79,7 @@ Aucun vrai service d'assistance, portefeuille ou plateforme ne vous demandera ja
 ### 39
 Vérifiez la plateforme
 ### 40
-Choisissez une plateforme avec un agrément européen MiCA et consultez la liste noire de {{reg}}.
+Choisissez une plateforme agréée ou enregistrée pour votre pays et consultez la liste noire de {{reg}}.
 ### 41
 Gratuits et privés
 ### 42

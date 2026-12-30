@@ -189,7 +189,7 @@ Marca con sinceridad. Si no puedes marcarlo todo, espera un poco más. Esta list
 ### 94
 [1][2/]Nadie me presiona: ni «ahora o nunca», ni influencers, ni desconocidos que me hayan contactado.[/1]
 ### 95
-[1][2/]La plataforma tiene licencia MiCA y no está en la lista de advertencias de {{reg}}.[/1]
+[1][2/]La plataforma está autorizada o registrada para mi país y no está en la lista de advertencias de {{reg}}.[/1]
 ### 96
 [1][2/]Después de esta compra, la mayor parte de mi dinero no está en una sola moneda.[/1]
 ### 97

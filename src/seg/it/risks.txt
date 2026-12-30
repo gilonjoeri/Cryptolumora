@@ -119,7 +119,7 @@ Mandare soldi a una persona invece che a una piattaforma.
 ### 59
 Prelievo solo dopo un pagamento extra.
 ### 60
-La piattaforma non è nel registro MiCA dell'ESMA.
+La piattaforma non è autorizzata né registrata per il tuo paese.
 ### 61
 La piattaforma è nella lista degli avvisi dell'autorità di vigilanza ({{reg}}).
 ### 62

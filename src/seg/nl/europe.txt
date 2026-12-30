@@ -115,26 +115,32 @@ Oostenrijk
 ### 57
 [1]Lees meer (Engels)[/1]
 ### 58
-Woon je in een ander land? Zoek de regels op bij je belastingdienst of vraag het een belastingadviseur. Je kiest je land bovenaan elke pagina.
+Verenigd Koninkrijk
 ### 59
-Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Regels en data kunnen nog veranderen.
+18%/24% op winsten boven een jaarlijkse vrijstelling van £3.000; geen MiCA, geen FSCS-bescherming
 ### 60
-Bronnen
+[1]Lees meer (Engels)[/1]
 ### 61
-[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
+Woon je in een ander land? Zoek de regels op bij je belastingdienst of vraag het een belastingadviseur. Je kiest je land bovenaan elke pagina.
 ### 62
-[1]EUR-Lex – Verordening (EU) 2023/1114 (MiCA)[/1]
+Deze uitleg is algemene informatie op basis van de regels zoals bekend in december 2026. Regels en data kunnen nog veranderen.
 ### 63
-[1]Europese Commissie – DAC8 en fiscale transparantie[/1]
+Bronnen
 ### 64
-In het kort
+[1]ESMA – MiCA en het register van vergunde platformen (Engels)[/1]
 ### 65
-MiCA geldt in de hele EU.
+[1]EUR-Lex – Verordening (EU) 2023/1114 (MiCA)[/1]
 ### 66
-Gebruik alleen platformen met een vergunning.
+[1]Europese Commissie – DAC8 en fiscale transparantie[/1]
 ### 67
-Controleer het ESMA-register.
+In het kort
 ### 68
-De fiscus krijgt je gegevens.
+MiCA geldt in de hele EU.
 ### 69
+Gebruik alleen platformen met een vergunning.
+### 70
+Controleer het ESMA-register.
+### 71
+De fiscus krijgt je gegevens.
+### 72
 Belastingen verschillen per land.

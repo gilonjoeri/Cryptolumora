@@ -39,7 +39,7 @@ Betrüger kopieren bekannte Plattformen und Wallet-Apps fast perfekt und erzeuge
 ### 19
 [1][2/] Denken Sie daran: Echter Support meldet sich nie zuerst, fragt nie nach Ihrer Wiederherstellungsphrase und nie nach Bildschirmfreigabe.[/1]
 ### 20
-[1][2/] Prüfen Sie, ob eine Plattform eine MiCA-Zulassung hat und ob sie auf der Warnliste von {{reg}} steht.[/1]
+[1][2/] Prüfen Sie, ob eine Plattform für Ihr Land zugelassen oder registriert ist und ob sie auf der Warnliste von {{reg}} steht.[/1]
 ### 21
 Mehr Tricks und Warnsignale finden Sie auf der [1]Seite zu Risiken und Betrug[/1].
 ### 22

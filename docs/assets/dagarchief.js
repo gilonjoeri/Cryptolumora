@@ -45,7 +45,7 @@
     $('da-maand').insertAdjacentHTML('beforeend',
       months.map(m => `<option value="${esc(m)}">${esc(monthLabel(m))}</option>`).join(''));
     const lands = [...new Set(days.flatMap(d => (d.items || []).map(i => i.land).filter(Boolean)))];
-    const order = ['BE', 'NL', 'FR', 'ES', 'DE', 'IT', 'AT', 'EU'];
+    const order = ['BE', 'NL', 'FR', 'ES', 'DE', 'IT', 'AT', 'GB', 'EU'];
     lands.sort((a, b) => order.indexOf(a) - order.indexOf(b));
     $('da-land').insertAdjacentHTML('beforeend',
       lands.map(c => `<option value="${esc(c)}">${esc(CB.landName(c))}</option>`).join(''));
