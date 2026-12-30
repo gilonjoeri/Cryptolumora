@@ -397,18 +397,18 @@ def uitgever_html(lang):
         r.append(f'{nr}: {html.escape(u["ondernemingsnummer"])}')
     return "<p>" + "<br>".join(r) + "</p>"
 
-def auteur_html(lang):
-    return html.escape(uitgever().get("naam") or BRAND)
+def uitgever_kort(lang, over):
+    """'Verantwoordelijke uitgever: naam' met link naar het colofon, voor voettekst en weekoverzichten (zonder adres)."""
+    naam = uitgever().get("naam")
+    return f'{TK.UITGEVER[lang][0]}: <a href="{over}#colofon">{html.escape(naam)}</a>' if naam else ""
 
-def auteur_ld(lang):
-    u = uitgever()
-    over = url_of(BY["about"], lang)
-    if u.get("naam"):
-        a = {"@type": "Person", "name": u["naam"], "url": over}
-        if u.get("profiel", "").startswith("https://"):
-            a["sameAs"] = [u["profiel"]]
-        return a
-    return {"@type": "Organization", "name": BRAND, "url": over}
+def organisatie():
+    """CryptoLumora als maker en uitgever voor zoekmachines. De nieuwsteksten worden met AI samengesteld,
+    dus we noemen de uitgever niet als persoonlijke schrijver van elk bericht."""
+    o = {"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "assets/icon-512.png"}, "email": EMAIL}
+    if uitgever().get("naam"):
+        o["founder"] = {"@type": "Person", "name": uitgever()["naam"]}
+    return o
 
 STACK = """<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>"""
 
@@ -417,6 +417,7 @@ STACK = """<script>new MutationObserver(()=>{for(const c of document.querySelect
 SEP = '<span class="sep"> / </span>'
 
 # ---------- adressen ----------
+
 def langs_of(p):
     return [l for l in LANGS if l in p]
 
@@ -483,7 +484,7 @@ def inhoud(p, lang):
     """De inhoud van één pagina, met alle tekst al in de HTML."""
     if p["key"] == "week":
         w = next(x for x in R.weeks(lang) if R.week_id(x) == p["week"])
-        return R.week_body(w, lang, paginas(lang), EMAIL, auteur_html(lang))
+        return R.week_body(w, lang, paginas(lang), EMAIL, BRAND, uitgever_kort(lang, paginas(lang)["about"]))
     if p["key"] == "g-cmp":
         return V.body(lang, {c: CN_SHORT[lang][c] for c in V.ORDER}, lambda c: guide_href(c, lang)[0])
     src = SRC / lang / p[lang]["file"]
@@ -556,7 +557,7 @@ ARTIKEL = {"learn", "strategies", "risks", "tips", "g-cmp"}
 def structured(p, lang):
     """Gegevens voor zoekmachines (schema.org): wat voor pagina dit is, wie ze maakt en van wanneer ze is."""
     m = p[lang]
-    org = {"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "assets/icon-512.png"}}
+    org = organisatie()
     if p["key"] == "home":
         return [{"@context": "https://schema.org", "@type": "WebSite", "name": BRAND, "url": url_of(p, lang), "inLanguage": lang, "description": m["desc"], "publisher": org}]
     titel = m["title"].rsplit(" | ", 1)[0]
@@ -568,7 +569,7 @@ def structured(p, lang):
     if p["key"] == "week" or p["key"] in ARTIKEL or p["key"].startswith("g-"):
         gemaakt = p.get("iso") or {"g-AT": "2026-12-25", "g-GB": "2026-12-30", "g-cmp": "2026-12-30", "tips": "2026-12-22"}.get(p["key"], "2026-12-21")
         out.append({"@context": "https://schema.org", "@type": "NewsArticle" if p["key"] == "week" else "Article", "headline": titel[:110], "description": m["desc"],
-                    "inLanguage": lang, "datePublished": gemaakt, "dateModified": max(gemaakt, lastmod(p, lang) or gemaakt), "author": auteur_ld(lang), "publisher": org,
+                    "inLanguage": lang, "datePublished": gemaakt, "dateModified": max(gemaakt, lastmod(p, lang) or gemaakt), "author": {"@type": "Organization", "name": BRAND, "url": url_of(BY["about"], lang)}, "publisher": org,
                     "publishingPrinciples": url_of(BY["about"], lang) + "#werkwijze", "image": f"{SITE}assets/og-image-{lang}.jpg", "mainEntityOfPage": url_of(p, lang), "isAccessibleForFree": True})
     return out
 
@@ -707,7 +708,7 @@ def footer(p, lang):
 <div class="legal">
 <p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span> <span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
 <p>{tx['l3']}</p>
-<p>&copy; {datetime.date.today().year if datetime.date.today().year > 2026 else 2026} {BRAND} &middot; {DOMAIN}</p>
+<p>&copy; {datetime.date.today().year if datetime.date.today().year > 2026 else 2026} {BRAND} &middot; {DOMAIN}{' &middot; ' + uitgever_kort(lang, BY['about'][lang]['file']) if uitgever().get('naam') else ''}</p>
 </div>
 </div></footer>
 {data}<script src="{pre}assets/{asset_v('app.js')}"></script>

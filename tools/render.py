@@ -276,7 +276,7 @@ def kort_desc(t, n=158):
     return t[:n].rsplit(" ", 1)[0].rstrip(",;:–—") + "…"
 
 
-def week_body(w, lang, pages, email, auteur):
+def week_body(w, lang, pages, email, auteur, uitgever=""):
     ws, u = weeks(lang), U[lang]
     i = [week_id(x) for x in ws].index(week_id(w))
     nieuwer, ouder = (ws[i - 1] if i else None), (ws[i + 1] if i + 1 < len(ws) else None)
@@ -294,7 +294,7 @@ def week_body(w, lang, pages, email, auteur):
 <div class="kicker">{esc(u['week'])} {w['week']} · {esc(w['periode'])}</div>
 <h1>{esc(w['titel'])}</h1>
 <p class="lead">{esc(w['kort'])}</p>
-<p class="byline">{esc(u['by'])} {auteur}, {esc(u['ai'])} (<a href="{pages['about']}#werkwijze">{esc(u['how'])}</a>) · {esc(u['pub'])} <time datetime="{week_iso(w)}">{esc(w['gepubliceerd'])}</time></p>
+<p class="byline">{esc(u['by'])} {auteur}, {esc(u['ai'])} (<a href="{pages['about']}#werkwijze">{esc(u['how'])}</a>) · {esc(u['pub'])} <time datetime="{week_iso(w)}">{esc(w['gepubliceerd'])}</time>{" · " + uitgever if uitgever else ""}</p>
 <div class="nfigs">{figs(w.get('cijfers'))}</div>
 </div>
 </header>

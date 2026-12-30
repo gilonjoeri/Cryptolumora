@@ -60,10 +60,12 @@ STAP 4 - Google AdSense
 3. Zet in AdSense bij "Privacy en berichten" het Europese toestemmingsbericht (GDPR) klaar.
 
 
-STAP 5 - Wie zit er achter de site?
+STAP 5 - Wie zit er achter de site? (KLAAR op 30 december 2026)
+Je naam en adres staan op "Over ons" en in het privacybeleid. Wil je iets wijzigen, of krijg je
+een ondernemingsnummer?
 1. Open src/uitgever.json op github.com en klik op het potlood.
-2. Vul tussen de aanhalingstekens je naam in, en je adres en ondernemingsnummer als je die hebt.
-3. Klik op "Commit changes". Bij de volgende update staan de gegevens op de site.
+2. Pas de tekst tussen de aanhalingstekens aan.
+3. Klik op "Commit changes". Bij de volgende dagupdate staat het op de site.
 
 
 NIEUWS
