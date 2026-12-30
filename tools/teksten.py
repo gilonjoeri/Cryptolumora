@@ -39,7 +39,7 @@ CORRECTIES = {
         ("30 dicembre 2026", "Aggiornamento quotidiano: il parere dell'ESMA sulle stablecoin è dell'8 ottobre 2026. Citavamo solo il 29 dicembre, il giorno in cui un giornale ne ha scritto.")]),
 }
 
-UITGEVER = {"nl": ("Verantwoordelijke uitgever", "Ondernemingsnummer"), "en": ("Publisher", "Company number"), "fr": ("Éditeur responsable", "Numéro d'entreprise"),
+UITGEVER = {"nl": ("Verantwoordelijke uitgever", "Ondernemingsnummer"), "en": ("Publisher", "Company number"), "fr": ("Éditeur responsable ", "Numéro d'entreprise "),
             "es": ("Editor responsable", "Número de empresa"), "de": ("Verantwortlich für den Inhalt", "Unternehmensnummer"), "it": ("Editore responsabile", "Numero d'impresa")}
 
 NIET_GEVONDEN = {"en": ("Page not found", "This page does not exist (any more). Go to the home page"), "nl": ("Pagina niet gevonden", "Deze pagina bestaat niet (meer). Ga naar de startpagina"),
