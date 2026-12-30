@@ -162,6 +162,11 @@ PAGES = [
       nl=M("archief.html", "Cryptojaar 2026 maand per maand | CryptoLumora", "Het cryptojaar 2026 in één overzicht: per maand de belangrijkste gebeurtenissen, de bitcoinkoers, regelgeving en hacks, met bronnen.", "Archief van het cryptonieuws van 2026, maand per maand, met een staafgrafiek van de maandelijkse bitcoinkoers."),
       fr=M("archives.html", "L'année crypto 2026, mois par mois | CryptoLumora", "L'année crypto 2026 en un coup d'œil : les faits marquants de chaque mois, le bitcoin, la réglementation et les piratages, avec sources.", "Archives de l'actualité crypto 2026 mois par mois, avec un graphique en barres des résultats mensuels du bitcoin."),
       es=M("archivo.html", "El año cripto 2026, mes a mes | CryptoLumora", "El año cripto 2026 de un vistazo: lo más importante de cada mes, el bitcoin, la regulación y los hackeos, con fuentes.", "Archivo de noticias cripto de 2026 mes a mes, con un gráfico de barras de los resultados mensuales del bitcoin.")),
+    P("dayarchive", ["dagarchief.js"],
+      en=M("day-archive.html", "Crypto news day by day: the day archive | CryptoLumora", "Every daily crypto update since 22 December 2026 in full: figures, stories with sources and what they meant. Searchable, with filters by month, country and topic.", "Day archive of daily crypto news updates since 22 December 2026, newest first, each day in full with figures, stories, sources, search and filters by month, country and topic."),
+      nl=M("dagarchief.html", "Cryptonieuws dag per dag: het dagarchief | CryptoLumora", "Elke dagelijkse crypto-update sinds 22 december 2026 volledig: cijfers, berichten met bronnen en wat ze betekenden. Doorzoekbaar, met filters op maand, land en onderwerp.", "Dagarchief van dagelijkse crypto-updates sinds 22 december 2026, nieuwste eerst, elke dag volledig met cijfers, berichten, bronnen, zoekfunctie en filters op maand, land en onderwerp."),
+      fr=M("archives-quotidiennes.html", "L'actualité crypto jour par jour : les archives quotidiennes | CryptoLumora", "Chaque mise à jour crypto quotidienne depuis le 22 décembre 2026 en intégralité : chiffres, articles avec sources et leur signification. Avec recherche et filtres par mois, pays et thème.", "Archives quotidiennes des mises à jour crypto depuis le 22 décembre 2026, les plus récentes d'abord, chaque jour en intégralité avec chiffres, articles, sources, recherche et filtres par mois, pays et thème."),
+      es=M("archivo-diario.html", "Noticias cripto día a día: el archivo diario | CryptoLumora", "Cada actualización cripto diaria desde el 22 de diciembre de 2026 completa: cifras, noticias con fuentes y lo que significaban. Con buscador y filtros por mes, país y tema.", "Archivo diario de actualizaciones cripto desde el 22 de diciembre de 2026, lo más reciente primero, cada día completo con cifras, noticias, fuentes, buscador y filtros por mes, país y tema.")),
     P("prices", ["koersen.js"], hot=True, stack=True,
       en=M("prices.html", "Crypto prices in euro and watchlist | CryptoLumora", "Live prices of the 50 largest cryptocurrencies in euro, with search, a watchlist, market sentiment and a converter.", "Table of crypto prices in euro with search, sorting, a star watchlist, market sentiment and a converter."),
       nl=M("koersen.html", "Cryptokoersen in euro en volglijst | CryptoLumora", "Live koersen van de 50 grootste cryptomunten in euro, met zoekfunctie, volglijst, marktsentiment en omrekentool.", "Koersentabel van cryptomunten in euro met zoeken, sorteren, een volglijst met sterren, marktsentiment en een omrekentool."),
@@ -244,6 +249,9 @@ EXTRA = {
  "archive": dict(
    de=M("archiv.html", "Das Krypto-Jahr 2026, Monat für Monat | CryptoLumora", "Das Krypto-Jahr 2026 im Überblick: die wichtigsten Ereignisse jedes Monats, Bitcoin, Regulierung und Hacks, mit Quellen.", "Archiv der Krypto-News 2026 Monat für Monat, mit Balkendiagramm der monatlichen Bitcoin-Entwicklung."),
    it=M("archivio.html", "L'anno cripto 2026, mese per mese | CryptoLumora", "L'anno cripto 2026 in sintesi: i fatti principali di ogni mese, il bitcoin, le regole e gli attacchi hacker, con fonti.", "Archivio delle notizie cripto del 2026 mese per mese, con un grafico a barre dei risultati mensili del bitcoin.")),
+ "dayarchive": dict(
+   de=M("tagesarchiv.html", "Krypto-News Tag für Tag: das Tagesarchiv | CryptoLumora", "Jede tägliche Krypto-Aktualisierung seit dem 22. Dezember 2026 vollständig: Zahlen, Meldungen mit Quellen und was sie bedeuteten. Mit Suche und Filtern nach Monat, Land und Thema.", "Tagesarchiv der täglichen Krypto-Aktualisierungen seit dem 22. Dezember 2026, neueste zuerst, jeder Tag vollständig mit Zahlen, Meldungen, Quellen, Suche und Filtern nach Monat, Land und Thema."),
+   it=M("archivio-giornaliero.html", "Notizie cripto giorno per giorno: l'archivio giornaliero | CryptoLumora", "Ogni aggiornamento cripto quotidiano dal 22 dicembre 2026 per intero: cifre, notizie con fonti e cosa significavano. Con ricerca e filtri per mese, paese e argomento.", "Archivio giornaliero degli aggiornamenti cripto dal 22 dicembre 2026, i più recenti prima, ogni giorno per intero con cifre, notizie, fonti, ricerca e filtri per mese, paese e argomento.")),
  "prices": dict(
    de=M("kurse.html", "Kryptokurse in Euro und Merkliste | CryptoLumora", "Live-Kurse der 50 größten Kryptowährungen in Euro, mit Suche, Merkliste, Marktstimmung und Umrechner.", "Tabelle mit Kryptokursen in Euro, Suche, Sortierung, Merkliste, Marktstimmung und Umrechner."),
    it=M("quotazioni.html", "Quotazioni cripto in euro e lista preferiti | CryptoLumora", "Quotazioni in tempo reale delle 50 maggiori criptovalute in euro, con ricerca, lista preferiti, sentiment di mercato e convertitore.", "Tabella delle quotazioni cripto in euro con ricerca, ordinamento, preferiti, sentiment e convertitore.")),
@@ -306,22 +314,22 @@ NAV = {
     "it": [("news", "Notizie"), ("prices", "Quotazioni"), ("portfolio", "Portafoglio"), ("learn", "Impara"), ("GUIDE", ""), ("strategies", "Strategie"), ("risks", "Rischi")],
 }
 FOOT = {
-    "en": [[("news", "This week's news"), ("archive", "2026 archive"), ("prices", "Prices and watchlist"), ("portfolio", "Portfolio tracker"), ("glossary", "Glossary")],
+    "en": [[("news", "This week's news"), ("archive", "2026 archive"), ("dayarchive", "Day archive"), ("prices", "Prices and watchlist"), ("portfolio", "Portfolio tracker"), ("glossary", "Glossary")],
            [("learn", "Crypto for beginners"), ("GUIDE", "Rules and taxes %s"), ("strategies", "Strategies and DCA"), ("risks", "Risks and scams"), ("tips", "Tips & tricks")],
            [("about", "About and contact"), ("privacy", "Privacy and cookies"), ("disclaimer", "Disclaimer")]],
-    "nl": [[("news", "Nieuws van de week"), ("archive", "Archief 2026"), ("prices", "Koersen en volglijst"), ("portfolio", "Portefeuille opvolgen"), ("glossary", "Woordenlijst")],
+    "nl": [[("news", "Nieuws van de week"), ("archive", "Archief 2026"), ("dayarchive", "Dagarchief"), ("prices", "Koersen en volglijst"), ("portfolio", "Portefeuille opvolgen"), ("glossary", "Woordenlijst")],
            [("learn", "Crypto voor beginners"), ("GUIDE", "Regels en belastingen %s"), ("strategies", "Strategieën en DCA"), ("risks", "Gevaren en oplichting"), ("tips", "Tips en trucs")],
            [("about", "Over ons en contact"), ("privacy", "Privacy en cookies"), ("disclaimer", "Disclaimer")]],
-    "fr": [[("news", "L'actualité de la semaine"), ("archive", "Archives 2026"), ("prices", "Cours et liste de suivi"), ("portfolio", "Suivi de portefeuille"), ("glossary", "Glossaire")],
+    "fr": [[("news", "L'actualité de la semaine"), ("archive", "Archives 2026"), ("dayarchive", "Archives quotidiennes"), ("prices", "Cours et liste de suivi"), ("portfolio", "Suivi de portefeuille"), ("glossary", "Glossaire")],
            [("learn", "La crypto pour débutants"), ("GUIDE", "Règles et fiscalité %s"), ("strategies", "Stratégies et DCA"), ("risks", "Risques et arnaques"), ("tips", "Conseils pratiques")],
            [("about", "À propos et contact"), ("privacy", "Confidentialité et cookies"), ("disclaimer", "Avertissement")]],
-    "es": [[("news", "Noticias de la semana"), ("archive", "Archivo 2026"), ("prices", "Precios y lista"), ("portfolio", "Seguimiento de cartera"), ("glossary", "Glosario")],
+    "es": [[("news", "Noticias de la semana"), ("archive", "Archivo 2026"), ("dayarchive", "Archivo diario"), ("prices", "Precios y lista"), ("portfolio", "Seguimiento de cartera"), ("glossary", "Glosario")],
            [("learn", "Cripto para principiantes"), ("GUIDE", "Normas e impuestos %s"), ("strategies", "Estrategias y DCA"), ("risks", "Riesgos y estafas"), ("tips", "Consejos prácticos")],
            [("about", "Sobre nosotros y contacto"), ("privacy", "Privacidad y cookies"), ("disclaimer", "Aviso legal")]],
-    "de": [[("news", "News der Woche"), ("archive", "Archiv 2026"), ("prices", "Kurse und Merkliste"), ("portfolio", "Portfolio-Tracker"), ("glossary", "Glossar")],
+    "de": [[("news", "News der Woche"), ("archive", "Archiv 2026"), ("dayarchive", "Tagesarchiv"), ("prices", "Kurse und Merkliste"), ("portfolio", "Portfolio-Tracker"), ("glossary", "Glossar")],
            [("learn", "Krypto für Einsteiger"), ("GUIDE", "Regeln und Steuern %s"), ("strategies", "Strategien und Sparplan"), ("risks", "Risiken und Betrug"), ("tips", "Tipps und Tricks")],
            [("about", "Über uns und Kontakt"), ("privacy", "Datenschutz und Cookies"), ("disclaimer", "Haftungsausschluss")]],
-    "it": [[("news", "Notizie della settimana"), ("archive", "Archivio 2026"), ("prices", "Quotazioni e lista"), ("portfolio", "Monitora il portafoglio"), ("glossary", "Glossario")],
+    "it": [[("news", "Notizie della settimana"), ("archive", "Archivio 2026"), ("dayarchive", "Archivio giornaliero"), ("prices", "Quotazioni e lista"), ("portfolio", "Monitora il portafoglio"), ("glossary", "Glossario")],
            [("learn", "Cripto per principianti"), ("GUIDE", "Regole e tasse %s"), ("strategies", "Strategie e PAC"), ("risks", "Rischi e truffe"), ("tips", "Consigli pratici")],
            [("about", "Chi siamo e contatti"), ("privacy", "Privacy e cookie"), ("disclaimer", "Note legali")]],
 }
@@ -407,7 +415,7 @@ def head(p, lang):
             "inLanguage": lang, "description": m["desc"],
             "publisher": {"@type": "Organization", "name": BRAND, "url": SITE, "logo": SITE + "assets/icon-512.png"}
         }, ensure_ascii=False) + '</script>\n'
-    pages = {k: rel(lang, lang, BY[k][lang]["file"]) for k in ("news", "archive", "risks", "prices")}
+    pages = {k: rel(lang, lang, BY[k][lang]["file"]) for k in ("news", "archive", "dayarchive", "risks", "prices")}
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -502,7 +510,7 @@ def footer(p, lang):
         if i == 2:
             items.append(f'<li><button class="linkish" type="button" data-consent>{tx["consent"]}</button></li>')
         cols.append(f'<div><h4>{h}</h4><ul>{"".join(items)}</ul></div>')
-    data_files = DATA(lang) + ([f"daily-{lang}.js"] if p["key"] == "news" else [])
+    data_files = DATA(lang) + ([f"daily-{lang}.js"] if p["key"] == "news" else []) + ([f"dagarchief-{lang}.js"] if p["key"] == "dayarchive" else [])
     data = "".join(f'<script src="{pre}assets/{f}"></script>\n' for f in data_files)
     scripts = "".join(f'<script src="{pre}assets/{j}"></script>\n' for j in p["js"])
     return f"""</main>
@@ -548,7 +556,7 @@ def build():
     news_lastmod = m.group(1) if m else "2026-12-22"
     for p, lang in urls:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{url_of(p, l)}"/>' for l in langs_of(p))
-        lastmod = news_lastmod if p["key"] == "news" else ("2026-12-25" if p["key"] in ("g-AT", "g-EU") else "2026-12-22")
+        lastmod = news_lastmod if p["key"] in ("news", "dayarchive") else ("2026-12-25" if p["key"] in ("g-AT", "g-EU") else "2026-12-22")
         sm.append(f"<url><loc>{url_of(p, lang)}</loc><lastmod>{lastmod}</lastmod>{alts}</url>")
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
