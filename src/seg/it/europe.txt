@@ -115,26 +115,32 @@ Austria
 ### 57
 [1]Approfondisci (in inglese)[/1]
 ### 58
-Vivi in un altro paese? Informati presso la tua amministrazione fiscale o chiedi a un consulente fiscale. Puoi scegliere il tuo paese in cima a ogni pagina.
+Regno Unito
 ### 59
-Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Regole e date possono ancora cambiare.
+18%/24% sulle plusvalenze oltre una franchigia annua di 3.000 £; niente MiCA, niente protezione FSCS
 ### 60
-Fonti
+[1]Approfondisci (in inglese)[/1]
 ### 61
-[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
+Vivi in un altro paese? Informati presso la tua amministrazione fiscale o chiedi a un consulente fiscale. Puoi scegliere il tuo paese in cima a ogni pagina.
 ### 62
-[1]EUR-Lex – Regolamento (UE) 2023/1114 (MiCA)[/1]
+Questa spiegazione è un'informazione generale basata sulle regole note a dicembre 2026. Regole e date possono ancora cambiare.
 ### 63
-[1]Commissione europea – DAC8 e trasparenza fiscale[/1]
+Fonti
 ### 64
-In breve
+[1]ESMA – MiCA e il registro delle piattaforme autorizzate (in inglese)[/1]
 ### 65
-MiCA vale in tutta l'UE.
+[1]EUR-Lex – Regolamento (UE) 2023/1114 (MiCA)[/1]
 ### 66
-Usa solo piattaforme autorizzate.
+[1]Commissione europea – DAC8 e trasparenza fiscale[/1]
 ### 67
-Controlla il registro dell'ESMA.
+In breve
 ### 68
-Il fisco riceve i tuoi dati.
+MiCA vale in tutta l'UE.
 ### 69
+Usa solo piattaforme autorizzate.
+### 70
+Controlla il registro dell'ESMA.
+### 71
+Il fisco riceve i tuoi dati.
+### 72
 Le tasse cambiano da paese a paese.

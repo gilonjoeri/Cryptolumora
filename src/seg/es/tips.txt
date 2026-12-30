@@ -39,7 +39,7 @@ Los estafadores copian casi a la perfección plataformas y apps de monedero cono
 ### 19
 [1][2/] Recuerda que el soporte real nunca te contacta primero, nunca pide tu frase de recuperación y nunca te pide compartir tu pantalla.[/1]
 ### 20
-[1][2/] Comprueba si una plataforma tiene licencia MiCA y si aparece en la lista de avisos de {{reg}}.[/1]
+[1][2/] Comprueba si una plataforma está autorizada o registrada para tu país y si aparece en la lista de avisos de {{reg}}.[/1]
 ### 21
 Encontrarás más trucos y señales de alerta en la [1]página de riesgos y estafas[/1].
 ### 22

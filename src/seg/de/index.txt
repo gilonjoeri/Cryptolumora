@@ -79,7 +79,7 @@ Kein echter Kundendienst, keine Wallet und keine Börse wird Sie je nach Ihren 1
 ### 39
 Prüfen Sie die Plattform
 ### 40
-Wählen Sie eine Plattform mit europäischer MiCA-Lizenz und prüfen Sie die Warnliste von {{reg}}.
+Wählen Sie eine Plattform, die für Ihr Land zugelassen oder registriert ist, und prüfen Sie die Warnliste von {{reg}}.
 ### 41
 Kostenlos und privat
 ### 42

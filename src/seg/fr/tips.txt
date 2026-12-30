@@ -39,7 +39,7 @@ Les escrocs copient presque parfaitement les plateformes et applications de port
 ### 19
 [1][2/] Rappelez-vous que la vraie assistance ne vous contacte jamais en premier, ne demande jamais votre phrase de récupération et ne vous demande jamais de partager votre écran.[/1]
 ### 20
-[1][2/] Vérifiez si une plateforme possède un agrément MiCA et si elle figure sur la liste d'alerte de {{reg}}.[/1]
+[1][2/] Vérifiez si une plateforme est agréée ou enregistrée pour votre pays et si elle figure sur la liste d'alerte de {{reg}}.[/1]
 ### 21
 Vous trouverez d'autres techniques et signaux d'alerte sur la [1]page des risques et arnaques[/1].
 ### 22

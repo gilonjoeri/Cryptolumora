@@ -189,7 +189,7 @@ Haken Sie ehrlich ab. Wenn Sie nicht alles abhaken können, warten Sie noch etwa
 ### 94
 [1][2/]Niemand setzt mich unter Druck: kein „jetzt oder nie“, kein Influencer, kein Fremder, der mich kontaktiert hat.[/1]
 ### 95
-[1][2/]Die Plattform hat eine MiCA-Lizenz und steht nicht auf der Warnliste von {{reg}}.[/1]
+[1][2/]Die Plattform ist für mein Land zugelassen oder registriert und steht nicht auf der Warnliste von {{reg}}.[/1]
 ### 96
 [1][2/]Nach diesem Kauf liegt der Großteil meines Geldes nicht in einer einzigen Coin.[/1]
 ### 97

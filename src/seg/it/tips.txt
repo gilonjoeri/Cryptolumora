@@ -39,7 +39,7 @@ I truffatori copiano quasi alla perfezione piattaforme e app wallet conosciute e
 ### 19
 [1][2/] Ricorda che la vera assistenza non ti contatta mai per prima, non chiede mai la tua frase di recupero e non ti chiede mai di condividere lo schermo.[/1]
 ### 20
-[1][2/] Controlla se una piattaforma ha un'autorizzazione MiCA e se figura nell'elenco di avvisi di {{reg}}.[/1]
+[1][2/] Controlla se una piattaforma è autorizzata o registrata per il tuo paese e se figura nell'elenco di avvisi di {{reg}}.[/1]
 ### 21
 Altri trucchi e segnali d'allarme sono nella [1]pagina su rischi e truffe[/1].
 ### 22

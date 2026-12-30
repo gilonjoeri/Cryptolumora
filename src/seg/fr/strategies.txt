@@ -189,7 +189,7 @@ Cochez honnêtement. Si vous ne pouvez pas tout cocher, attendez encore un peu. 
 ### 94
 [1][2/]Personne ne me met la pression : pas de « maintenant ou jamais », pas d'influenceur, pas d'inconnu qui m'a contacté.[/1]
 ### 95
-[1][2/]La plateforme a un agrément MiCA et ne figure pas sur la liste noire de {{reg}}.[/1]
+[1][2/]La plateforme est agréée ou enregistrée pour mon pays et ne figure pas sur la liste noire de {{reg}}.[/1]
 ### 96
 [1][2/]Après cet achat, la majeure partie de mon argent n'est pas sur une seule crypto.[/1]
 ### 97

@@ -79,7 +79,7 @@ Nessun vero servizio clienti, wallet o exchange ti chiederà mai le tue 12 o 24 
 ### 39
 Controlla la piattaforma
 ### 40
-Scegli una piattaforma con autorizzazione europea MiCA e verifica che non sia nella lista degli avvisi dell'autorità di vigilanza ({{reg}}).
+Scegli una piattaforma autorizzata o registrata per il tuo paese e verifica che non sia nella lista degli avvisi dell'autorità di vigilanza ({{reg}}).
 ### 41
 Gratuiti e privati
 ### 42

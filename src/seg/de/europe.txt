@@ -115,26 +115,32 @@ Italien
 ### 57
 [1]Mehr lesen[/1]
 ### 58
-Wohnen Sie in einem anderen Land? Informieren Sie sich bei Ihrer Steuerbehörde oder fragen Sie eine Steuerberatung. Ihr Land können Sie oben auf jeder Seite wählen.
+Vereinigtes Königreich
 ### 59
-Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Regeln und Termine können sich noch ändern.
+18 %/24 % auf Gewinne über einem jährlichen Freibetrag von 3.000 £; kein MiCA, kein FSCS-Schutz
 ### 60
-Quellen
+[1]Mehr lesen (auf Englisch)[/1]
 ### 61
-[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
+Wohnen Sie in einem anderen Land? Informieren Sie sich bei Ihrer Steuerbehörde oder fragen Sie eine Steuerberatung. Ihr Land können Sie oben auf jeder Seite wählen.
 ### 62
-[1]EUR-Lex – Verordnung (EU) 2023/1114 (MiCA)[/1]
+Diese Erklärung ist eine allgemeine Information auf Grundlage der Regeln, die im Dezember 2026 bekannt waren. Regeln und Termine können sich noch ändern.
 ### 63
-[1]Europäische Kommission – DAC8 und Steuertransparenz[/1]
+Quellen
 ### 64
-Kurz gesagt
+[1]ESMA – MiCA und das Register zugelassener Plattformen (auf Englisch)[/1]
 ### 65
-MiCA gilt in der ganzen EU.
+[1]EUR-Lex – Verordnung (EU) 2023/1114 (MiCA)[/1]
 ### 66
-Nutzen Sie nur Plattformen mit Lizenz.
+[1]Europäische Kommission – DAC8 und Steuertransparenz[/1]
 ### 67
-Prüfen Sie das ESMA-Register.
+Kurz gesagt
 ### 68
-Das Finanzamt erhält Ihre Daten.
+MiCA gilt in der ganzen EU.
 ### 69
+Nutzen Sie nur Plattformen mit Lizenz.
+### 70
+Prüfen Sie das ESMA-Register.
+### 71
+Das Finanzamt erhält Ihre Daten.
+### 72
 Die Steuern unterscheiden sich je Land.

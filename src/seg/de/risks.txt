@@ -119,7 +119,7 @@ Geld an eine Person statt an eine Plattform schicken.
 ### 59
 Auszahlung nur nach einer zusätzlichen Zahlung.
 ### 60
-Die Plattform steht nicht im MiCA-Register der ESMA.
+Die Plattform ist für Ihr Land weder zugelassen noch registriert.
 ### 61
 Die Plattform steht auf der Warnliste von {{reg}}.
 ### 62
