@@ -66,11 +66,11 @@ code{overflow-wrap:anywhere}
 :root[data-cb=light] .logo .lg-l{display:block}:root[data-cb=light] .logo .lg-d{display:none}
 .foot .logo img{height:36px}
 .logo span b{color:var(--brand2)}
-.nav{display:flex;gap:2px;margin-inline-start:auto;align-items:center}
-.nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:10px;font-size:15.5px;font-weight:600;white-space:nowrap}
+.nav{display:flex;gap:2px;margin-inline-start:auto;align-items:center;flex:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:10px;font-size:15.5px;font-weight:600;white-space:nowrap}
 .nav a:hover{background:var(--brand-soft)}
 .nav a[aria-current=page]{color:var(--brand2);background:var(--brand-soft)}
-.nav-drop{position:relative}
+.nav-drop{position:relative;flex:none}
 .nav-drop-btn{display:flex;align-items:center;gap:5px;color:var(--ink);background:none;border:0;padding:10px 12px;border-radius:10px;font:600 15.5px Arial,Helvetica,sans-serif;white-space:nowrap;cursor:pointer}
 .nav-drop-btn svg{width:15px;height:15px;flex:none;transition:transform .15s}
 .nav-drop-btn:hover{background:var(--brand-soft)}
