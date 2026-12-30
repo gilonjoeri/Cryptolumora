@@ -1,96 +1,99 @@
 /* CryptoLumora — dagupdate (Nederlands). Eén dagobject, wordt dagelijks vervangen.
    Eigen samenvatting + bronnen. Geen koop- of verkoopadvies. */
 window.CB_DAG = {
-  datum: "dinsdag 29 december 2026",
-  iso: "2026-12-29",
-  titel: "Bitcoin herstelt richting 48.900 $, Mt. Gox verplaatst 1,66 miljard $ aan bitcoin, Nederlandse beurzen vragen klanten om belastinggegevens",
-  kort: "Bitcoin steeg dinsdagochtend 1,5% naar ongeveer 48.900 $ na een korte dip onder 48.000 $, en ether won 2,0% tot ongeveer 1.571 $, terwijl de stemming met 12 in extreme angst bleef. Wallets die aan de ingestorte beurs Mt. Gox worden gelinkt, verplaatsten ongeveer 34.358 bitcoin, en in Nederland vragen beurzen klanten om belastinggegevens onder de Europese DAC8-regels. Crypto blijft riskant: koersen kunnen sterk dalen en je kunt je geld verliezen. Dit is informatie, geen beleggingsadvies.",
+  datum: "woensdag 30 december 2026",
+  iso: "2026-12-30",
+  titel: "Bitcoin rond 48.600 $ in extreme angst, EU-platforms hebben deadline van 8 januari voor stablecoins, Brasil Bitcoin gehackt",
+  kort: "Bitcoin noteerde woensdagochtend rond 48.577 $, 0,4% lager in 24 uur, terwijl Ether 0,5% steeg naar ongeveer 1.572 $ en het sentiment zakte naar 10, in extreme angst. In de EU moeten cryptoplatforms hun resterende blootstelling aan stablecoins die niet aan MiCA voldoen tegen 8 januari afbouwen, en de Braziliaanse beurs Brasil Bitcoin schortte de toegang op na een vermoedelijke diefstal van 6,7 miljoen $. Crypto blijft riskant: koersen kunnen sterk dalen en je kunt je geld verliezen. Dit is informatie, geen beleggingsadvies.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ 48.900 $",
-      sub: "29 dec 08:11 CET · +1,5% in 24u"
+      waarde: "≈ 48.577 $",
+      sub: "30 dec 08:45 CET · −0,4% in 24u"
     },
     {
       label: "Ether",
-      waarde: "≈ 1.571 $",
-      sub: "29 dec 08:11 CET · +2,0% in 24u"
+      waarde: "≈ 1.572 $",
+      sub: "30 dec 08:45 CET · +0,5% in 24u"
     },
     {
       label: "Totale cryptomarkt",
-      waarde: "≈ 1,80 biljoen $",
-      sub: "+1,4% in 24u"
+      waarde: "≈ 1,78 biljoen $",
+      sub: "vroeg op 30 dec · −3,8% in 24u"
     },
     {
-      label: "Stemming",
-      waarde: "12 · extreme angst",
-      sub: "Fear & Greed-index, 29 dec"
+      label: "Sentiment",
+      waarde: "10 · extreme angst",
+      sub: "Fear & Greed-index, 30 dec"
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin terug nabij 48.900 $ na dip onder 48.000 $",
-      tekst: "Bitcoin noteerde dinsdagochtend om 08:11 CET ongeveer 48.900 $, 1,5% hoger in 24 uur, na een dip tot 47.647 $ op Kraken tijdens de sessie. Ether won 2,0% tot ongeveer 1.571 $ en de totale cryptomarkt bedroeg ongeveer 1,80 biljoen $, 1,4% meer. De Fear & Greed-index zakte van 13 naar 12, nog altijd in extreme angst.",
-      waarom: "Aan het einde van het jaar wordt er weinig gehandeld, dus koersen kunnen snel bewegen bij weinig volume. Gebruik alleen geld dat je echt kunt missen.",
+      titel: "Bitcoin rond 48.600 $ na dip onder 48.000 $, sentiment op 10",
+      tekst: "Bitcoin noteerde woensdagochtend om 08:45 CET rond 48.577 $, 0,4% lager in 24 uur, na een dagbereik tussen 47.678 $ en 48.797 $. Ether steeg 0,5% naar ongeveer 1.572 $. De Fear & Greed-index zakte van 12 naar 10, nog steeds in extreme angst, en de totale cryptomarkt was vroeg op woensdag ongeveer 1,78 biljoen $ waard.",
+      waarom: "Bij dunne handel aan het jaareinde kunnen koersen bij weinig volume snel bewegen. Gebruik alleen geld dat je echt kunt missen.",
       bronnen: [
         {
-          naam: "Enter The Crypto – daily brief, 29 December 2026",
-          url: "https://www.enterthecrypto.com/articles/daily-brief-2026-12-29"
+          naam: "AltVerdict – crypto market, 30 December 2026",
+          url: "https://altverdict.com/wrap/2026-12-30/"
         },
         {
-          naam: "AltcoinBuzz – Fear & Greed Index, 29 December 2026",
-          url: "https://www.altcoinbuzz.io/markets/fear-and-greed-index"
+          naam: "Coinbell – crypto market brief, 30 December 2026",
+          url: "https://coinbell.org/news/2026-12-30"
         }
       ]
     },
     {
-      cat: "Bedrijven",
-      titel: "Mt. Gox-wallets verplaatsen 1,66 miljard $ aan bitcoin; Strategy koopt niets",
-      tekst: "Wallets die aan de ingestorte beurs Mt. Gox worden gelinkt, verplaatsten in de nacht van zondag op maandag ongeveer 34.358 bitcoin, goed voor ruwweg 1,66 miljard $, naar onbekende adressen: de eerste grote verplaatsing sinds juni. Er is geen teken dat de munten verkocht of aan schuldeisers uitbetaald zijn, en de curator heeft de overdracht niet uitgelegd. Strategy, de grootste bedrijfsbezitter van bitcoin, haalde tussen 21 en 27 december 300 miljoen $ op met de verkoop van aandelen, maar kocht geen bitcoin en gebruikte 242,6 miljoen $ om preferente aandelen terug te kopen; zijn bezit bleef 855.000 bitcoin.",
-      waarom: "Een verplaatsing is geen verkoop. Zulke grote bewegingen kunnen de markt onrustig maken, maar worden pas verkoopdruk als de munten echt op een beurs belanden.",
+      cat: "Regelgeving",
+      titel: "EU-platforms moeten niet-MiCA-stablecoins tegen 8 januari afbouwen",
+      tekst: "Cryptoplatforms in de EU moeten hun resterende blootstelling aan stablecoins die niet aan MiCA voldoen uiterlijk op 8 januari 2027 hebben afgebouwd, volgens een toezichtsadvies van ESMA dat op 29 december werd gemeld. De beperking geldt voor diensten zoals handel, overboekingen, bewaring en advies; toezichthouders mogen nog beperkte uitstapdiensten toestaan, zoals verkopen, omwisselen of opnemen, maar geen nieuwe aankopen. Zelf zo'n munt bezitten is niet verboden, en USDT, dat geen MiCA-vergunning heeft, zou het meest getroffen zijn.",
+      waarom: "Biedt je platform nog zo'n stablecoin aan, controleer dan vóór 8 januari de berichten in de app of op de officiële website, zodat een gedwongen uitstap je niet verrast.",
       bronnen: [
         {
-          naam: "FXStreet – Mt. Gox wallets and Strategy, 28 December 2026",
-          url: "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
+          naam: "Odaily – ESMA stablecoin deadline, 29 December 2026",
+          url: "https://www.odaily.com.cn/en/newsflash/552082"
+        },
+        {
+          naam: "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",
+          url: "https://turbo.gadgets360.com/en/cryptocurrency/esma-orders-crypto-firms-to-exit-non-compliant-stablecoins-within-three-months-crypto-regulations-law-european-union-news-12157079"
         }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Coinbase-aanvaller testte beurzen 19 maanden lang, zegt rapport",
-      tekst: "Analysebedrijf BitOK meldde op 28 december dat de aanvaller achter de Coinbase-aanval op kerstdag ongeveer 19 maanden beurzen testte en ruwweg 409.000 $ aan stablecoins hergebruikte in valse stortingen om naar schatting 87,6 miljoen $ buit te maken. Coinbase heeft dat bedrag niet bevestigd, zegt dat klantengeld niet geraakt is en het lek gedicht is, en deelde op 28 december details met de groep Crypto ISAC en andere beurzen.",
-      waarom: "Open je beursapp of -website zelf in plaats van een link in een bericht te gebruiken, en deel nooit je wachtwoord, inlogcode of herstelzin.",
+      titel: "Brasil Bitcoin schort toegang op na vermoedelijke diefstal van 6,7 miljoen $",
+      tekst: "De Braziliaanse beurs Brasil Bitcoin schortte op 29 december de toegang tot het platform op na een beveiligingsincident met haar cryptowallets. Beveiligingsfirma Scam Sniffer schat dat ongeveer 6,7 miljoen $ uit gecompromitteerde wallets verdween over 15 blockchains, en dat ongeveer 3,9 miljoen $ aan nieuwe stortingen die wallets nog bereikte nadat de diefstal al was begonnen. De beurs zegt met partners en autoriteiten samen te werken om het geld te traceren, en op 29 december was nog geen terugvordering gemeld.",
+      waarom: "Geld op een beurs hangt af van de beveiliging van dat bedrijf. Stort nooit extra tijdens een incident en controleer officiële kanalen voordat je een bericht erover vertrouwt.",
       bronnen: [
         {
-          naam: "ChainHandbook – Coinbase attacker report, 28 December 2026",
-          url: "https://chainhandbook.com/news/coinbase-hacker-tested-exchanges-19-months/"
+          naam: "CryptoNews – Brasil Bitcoin hack, 30 December 2026",
+          url: "https://cryptonews.net/news/security/33963481/"
+        }
+      ]
+    },
+    {
+      cat: "Veiligheid",
+      titel: "Coinbase schat verlies op kerstdag op 87,5 miljoen $ eigen geld",
+      tekst: "Coinbase zei op 29 december dat de aanval van 25 december op zijn Solana-stortingscontroles naar schatting 87,5 miljoen $ eigen bedrijfsgeld kostte, zonder dat klantengeld werd geraakt. Een aanvaller deed tussen 07:45 en 08:19 UTC 298 valse stortingen over 54 accounts, en Coinbase zegt de valse bijschrijvingen binnen 34 minuten te hebben gestopt en de fout dezelfde ochtend te hebben hersteld. Het bedrijf zegt met de politie samen te werken om het geld te traceren en terug te halen.",
+      waarom: "Ook grote platforms kunnen softwarefouten hebben. Een vergunning of bekende naam neemt het risico van crypto bij een bedrijf niet weg.",
+      bronnen: [
+        {
+          naam: "Coinbase – update on the 25 December 2026 incident, 29 December 2026",
+          url: "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "NL",
-      titel: "Nederland: beurzen vragen klanten om hun burgerservicenummer voor DAC8",
-      tekst: "Nederlandse klanten van cryptobeurzen krijgen het verzoek hun burgerservicenummer (BSN) en andere belastinggegevens door te geven, omdat platforms onder de Europese DAC8-regels sinds 1 januari 2026 klant- en transactiegegevens verzamelen. Platforms die in Nederland rapporteren, moeten de gegevens over 2026 uiterlijk op 31 januari 2027 aan de Belastingdienst aanleveren. Wie de gegevens niet op tijd aanlevert, kan tijdelijk beperkt worden in het gebruik van zijn account.",
-      waarom: "Criminelen kunnen zulke verzoeken misbruiken voor phishing. Controleer het verzoek zelf in de app of op de officiële website en gebruik geen links uit berichten.",
+      land: "DE",
+      titel: "Duitsland: aanhoudtermijn van één jaar geldt nog op 1 januari",
+      tekst: "In Duitsland geldt de aanhoudtermijn van één jaar voor private cryptowinsten nog aan het begin van 2027, omdat het kabinet het wetsontwerp om ze af te schaffen in 2026 niet heeft aangenomen. Het ontwerp van het ministerie van Financiën zou winsten op nieuwe aankopen belasten tegen 25% plus de solidariteitstoeslag, met 31 december 2026 als grens voor de oude regels, maar of het in die vorm wordt aangenomen, is open. Tot een nieuwe wet ingaat, blijven winsten na meer dan één jaar belastingvrij en vallen eerdere verkopen onder je persoonlijke tarief, met een vrijstelling van 1.000 € per jaar voor private verkoopwinsten.",
+      waarom: "Koop niet alleen vanwege een wetsontwerp dat nog kan veranderen of sneuvelen. Dit is algemene informatie, geen persoonlijk belastingadvies.",
       bronnen: [
         {
-          naam: "CurrentCrypto – BSN-verzoeken voor DAC8, 28 december 2026",
-          url: "https://currentcrypto.nl/cryptobeurzen-vragen-nederlandse-klanten-om-bsn-voor-dac8-regels/"
-        }
-      ]
-    },
-    {
-      cat: "Regelgeving",
-      land: "BE",
-      titel: "België: de ene munt ruilen voor een andere kan meetellen voor de belasting",
-      tekst: "In België kan het omwisselen van bitcoin voor een andere cryptomunt een belastbare winst voor 2026 realiseren, blijkt uit een circulaire van de belastingdienst. Sinds 1 januari 2026 geldt bij normaal beheer van privévermogen een meerwaardebelasting van 10%, met een vrijstelling van 10.000 € per persoon voor de betrokken meerwaarden samen; dezelfde munten tussen je eigen wallets verplaatsen levert geen winst op. Voor speculatieve of beroepsmatige handel kunnen andere regels gelden.",
-      waarom: "Houd je ruiltransacties en verkopen bij vóór het jaar eindigt, zodat je ze later niet hoeft te reconstrueren. Dit is algemene informatie, geen persoonlijk belastingadvies.",
-      bronnen: [
-        {
-          naam: "Crypto Insiders – ruil van bitcoin en Belgische belasting, december 2026",
-          url: "https://www.crypto-insiders.nl/nieuws/belastingen/ook-ruil-van-bitcoin-kan-in-belgie-meetellen-voor-de-belasting/"
+          naam: "Mitrade – German crypto holding period, 30 December 2026",
+          url: "https://www.mitradeglobal.com/de/insights/news/live-news/article-3-2340351-20261230"
         }
       ]
     }

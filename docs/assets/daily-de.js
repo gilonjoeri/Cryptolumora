@@ -2,96 +2,99 @@
    Eigene Zusammenfassung plus Quellen. Keine Kauf- oder Verkaufsempfehlung.
    Das Feld "cat" behält den niederländischen Kategorieschlüssel; "land" begrenzt eine Meldung auf ein Land. */
 window.CB_DAG = {
- "datum": "Dienstag, 29. Dezember 2026",
- "iso": "2026-12-29",
- "titel": "Bitcoin erholt sich Richtung 48.900 $, Mt. Gox bewegt 1,66 Milliarden $ in Bitcoin, niederländische Börsen fragen Kunden nach Steuerdaten",
- "kort": "Bitcoin stieg am Dienstagmorgen um 1,5 % auf etwa 48.900 $, nachdem er kurz unter 48.000 $ gefallen war, und Ether gewann 2,0 % auf etwa 1.571 $, während die Stimmung mit 12 in extremer Angst blieb. Wallets, die mit der zusammengebrochenen Börse Mt. Gox verbunden werden, bewegten etwa 34.358 Bitcoin, und in den Niederlanden fragen Börsen ihre Kunden nach Steuerdaten gemäß den europäischen DAC8-Regeln. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist eine Information, keine Anlageberatung.",
+ "datum": "Mittwoch, 30. Dezember 2026",
+ "iso": "2026-12-30",
+ "titel": "Bitcoin nahe 48.600 $ in extremer Angst, EU-Plattformen vor Frist am 8. Januar für Stablecoins, Brasil Bitcoin gehackt",
+ "kort": "Bitcoin notierte am Mittwochmorgen bei etwa 48.577 $, 0,4 % niedriger in 24 Stunden, während Ether um 0,5 % auf etwa 1.572 $ stieg und die Stimmung auf 10 fiel, in extremer Angst. In der EU müssen Kryptoplattformen ihre restliche Exponierung gegenüber Stablecoins, die MiCA nicht erfüllen, bis zum 8. Januar abbauen, und die brasilianische Börse Brasil Bitcoin setzte den Zugang nach einem vermuteten Diebstahl von 6,7 Millionen $ aus. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist eine Information, keine Anlageberatung.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 48.900 $",
-   "sub": "29. Dez. 08:11 CET · +1,5 % in 24 Std."
+   "waarde": "≈ 48.577 $",
+   "sub": "30. Dez. 08:45 CET · −0,4 % in 24 Std."
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.571 $",
-   "sub": "29. Dez. 08:11 CET · +2,0 % in 24 Std."
+   "waarde": "≈ 1.572 $",
+   "sub": "30. Dez. 08:45 CET · +0,5 % in 24 Std."
   },
   {
    "label": "Gesamter Kryptomarkt",
-   "waarde": "≈ 1,80 Billionen $",
-   "sub": "+1,4 % in 24 Std."
+   "waarde": "≈ 1,78 Billionen $",
+   "sub": "früh am 30. Dez. · −3,8 % in 24 Std."
   },
   {
    "label": "Stimmung",
-   "waarde": "12 · extreme Angst",
-   "sub": "Fear-&-Greed-Index, 29. Dez."
+   "waarde": "10 · extreme Angst",
+   "sub": "Fear-&-Greed-Index, 30. Dez."
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin zurück nahe 48.900 $ nach Rutsch unter 48.000 $",
-   "tekst": "Bitcoin notierte am Dienstagmorgen um 08:11 CET bei etwa 48.900 $, 1,5 % höher in 24 Stunden, nachdem er während der Sitzung auf Kraken bis auf 47.647 $ gefallen war. Ether gewann 2,0 % auf etwa 1.571 $ und der gesamte Kryptomarkt betrug etwa 1,80 Billionen $, 1,4 % mehr. Der Fear-&-Greed-Index sank von 13 auf 12, weiterhin in extremer Angst.",
-   "waarom": "Zum Jahresende wird wenig gehandelt, Kurse können sich daher bei geringem Volumen schnell bewegen. Nutzen Sie nur Geld, dessen Verlust Sie wirklich verkraften können.",
+   "titel": "Bitcoin nahe 48.600 $ nach Rutsch unter 48.000 $, Stimmung bei 10",
+   "tekst": "Bitcoin notierte am Mittwochmorgen um 08:45 CET bei etwa 48.577 $, 0,4 % niedriger in 24 Stunden, nach einer Tagesspanne zwischen 47.678 $ und 48.797 $. Ether stieg um 0,5 % auf etwa 1.572 $. Der Fear-&-Greed-Index sank von 12 auf 10, weiterhin in extremer Angst, und der gesamte Kryptomarkt war am frühen Mittwoch etwa 1,78 Billionen $ wert.",
+   "waarom": "Bei dünnem Handel zum Jahresende können Kurse bei geringem Volumen schnell springen. Nutzen Sie nur Geld, dessen Verlust Sie wirklich verkraften können.",
    "bronnen": [
     {
-     "naam": "Enter The Crypto – daily brief, 29 December 2026",
-     "url": "https://www.enterthecrypto.com/articles/daily-brief-2026-12-29"
+     "naam": "AltVerdict – crypto market, 30 December 2026",
+     "url": "https://altverdict.com/wrap/2026-12-30/"
     },
     {
-     "naam": "AltcoinBuzz – Fear & Greed Index, 29 December 2026",
-     "url": "https://www.altcoinbuzz.io/markets/fear-and-greed-index"
+     "naam": "Coinbell – crypto market brief, 30 December 2026",
+     "url": "https://coinbell.org/news/2026-12-30"
     }
    ]
   },
   {
-   "cat": "Bedrijven",
-   "titel": "Mt.-Gox-Wallets bewegen 1,66 Milliarden $ in Bitcoin; Strategy kauft nichts",
-   "tekst": "Wallets, die mit der zusammengebrochenen Börse Mt. Gox verbunden werden, bewegten in der Nacht von Sonntag auf Montag etwa 34.358 Bitcoin im Wert von rund 1,66 Milliarden $ an unbekannte Adressen: die erste große Bewegung seit Juni. Es gibt kein Zeichen, dass die Münzen verkauft oder an Gläubiger ausgezahlt wurden, und der Verwalter hat die Übertragung nicht erklärt. Strategy, der größte Unternehmensinhaber von Bitcoin, nahm zwischen dem 21. und 27. Dezember 300 Millionen $ durch Aktienverkäufe ein, kaufte aber keinen Bitcoin und nutzte 242,6 Millionen $ für den Rückkauf von Vorzugsaktien; seine Bestände blieben bei 855.000 Bitcoin.",
-   "waarom": "Eine Übertragung ist kein Verkauf. Solche großen Bewegungen können den Markt beunruhigen, werden aber erst zu Verkaufsdruck, wenn die Münzen tatsächlich auf einer Börse landen.",
+   "cat": "Regelgeving",
+   "titel": "EU-Plattformen müssen Nicht-MiCA-Stablecoins bis 8. Januar abbauen",
+   "tekst": "Kryptoplattformen in der EU müssen ihre restliche Exponierung gegenüber Stablecoins, die MiCA nicht erfüllen, spätestens bis zum 8. Januar 2027 abgebaut haben, laut einer am 29. Dezember berichteten Aufsichtsmeinung der ESMA. Die Beschränkung gilt für Dienste wie Handel, Überweisungen, Verwahrung und Beratung; Aufsichtsbehörden dürfen noch begrenzte Ausstiegsdienste erlauben, etwa Verkaufen, Tauschen oder Abheben, aber keine neuen Käufe. Solch einen Token selbst zu halten ist nicht verboten, und USDT, das keine MiCA-Zulassung hat, soll am stärksten betroffen sein.",
+   "waarom": "Bietet Ihre Plattform noch solch einen Stablecoin an, prüfen Sie vor dem 8. Januar ihre Nachrichten in der App oder auf der offiziellen Website, damit ein erzwungener Ausstieg Sie nicht überrascht.",
    "bronnen": [
     {
-     "naam": "FXStreet – Mt. Gox wallets and Strategy, 28 December 2026",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
+     "naam": "Odaily – ESMA stablecoin deadline, 29 December 2026",
+     "url": "https://www.odaily.com.cn/en/newsflash/552082"
+    },
+    {
+     "naam": "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",
+     "url": "https://turbo.gadgets360.com/en/cryptocurrency/esma-orders-crypto-firms-to-exit-non-compliant-stablecoins-within-three-months-crypto-regulations-law-european-union-news-12157079"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Coinbase-Angreifer testete Börsen 19 Monate lang, sagt Bericht",
-   "tekst": "Die Analysefirma BitOK berichtete am 28. Dezember, dass der Angreifer hinter dem Coinbase-Angriff am Weihnachtstag etwa 19 Monate Börsen testete und rund 409.000 $ in Stablecoins in gefälschten Einzahlungen wiederverwendete, um schätzungsweise 87,6 Millionen $ zu erbeuten. Coinbase hat diese Zahl nicht bestätigt, sagt, Kundengelder seien nicht betroffen und die Lücke sei geschlossen, und teilte am 28. Dezember Details mit der Gruppe Crypto ISAC und anderen Börsen.",
-   "waarom": "Öffnen Sie die App oder Website Ihrer Börse selbst, statt einen Link in einer Nachricht zu nutzen, und teilen Sie niemals Ihr Passwort, Ihren Anmeldecode oder Ihre Wiederherstellungsphrase.",
+   "titel": "Brasil Bitcoin setzt Zugang nach vermutetem Diebstahl von 6,7 Millionen $ aus",
+   "tekst": "Die brasilianische Börse Brasil Bitcoin setzte am 29. Dezember den Zugang zu ihrer Plattform nach einem Sicherheitsvorfall bei ihren Krypto-Wallets aus. Die Sicherheitsfirma Scam Sniffer schätzt, dass etwa 6,7 Millionen $ aus kompromittierten Wallets auf 15 Blockchains abflossen und dass etwa 3,9 Millionen $ an neuen Einzahlungen diese Wallets noch erreichten, nachdem der Diebstahl bereits begonnen hatte. Die Börse sagt, sie arbeite mit Partnern und Behörden zusammen, um die Mittel zu verfolgen, und bis zum 29. Dezember war keine Rückholung gemeldet.",
+   "waarom": "Geld auf einer Börse hängt von der Sicherheit dieses Unternehmens ab. Zahlen Sie während eines Vorfalls nie mehr ein und prüfen Sie offizielle Kanäle, bevor Sie einer Nachricht darüber glauben.",
    "bronnen": [
     {
-     "naam": "ChainHandbook – Coinbase attacker report, 28 December 2026",
-     "url": "https://chainhandbook.com/news/coinbase-hacker-tested-exchanges-19-months/"
+     "naam": "CryptoNews – Brasil Bitcoin hack, 30 December 2026",
+     "url": "https://cryptonews.net/news/security/33963481/"
+    }
+   ]
+  },
+  {
+   "cat": "Veiligheid",
+   "titel": "Coinbase beziffert Verlust am Weihnachtstag auf 87,5 Millionen $ eigenes Geld",
+   "tekst": "Coinbase sagte am 29. Dezember, die Ausnutzung seiner Solana-Einzahlungsprüfungen am 25. Dezember habe schätzungsweise 87,5 Millionen $ eigenes Unternehmensgeld gekostet, ohne dass Kundengelder betroffen waren. Ein Angreifer tätigte zwischen 07:45 und 08:19 UTC 298 falsche Einzahlungen über 54 Konten, und Coinbase sagt, es habe die falschen Gutschriften innerhalb von 34 Minuten gestoppt und den Fehler am selben Morgen behoben. Das Unternehmen sagt, es arbeite mit Strafverfolgungsbehörden zusammen, um das Geld zu verfolgen und zurückzuholen.",
+   "waarom": "Auch große Plattformen können Softwarefehler haben. Eine Lizenz oder ein bekannter Name beseitigt das Risiko nicht, Krypto bei einem Unternehmen zu halten.",
+   "bronnen": [
+    {
+     "naam": "Coinbase – update on the 25 December 2026 incident, 29 December 2026",
+     "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "land": "NL",
-   "titel": "Niederlande: Börsen fragen Kunden nach ihrer Bürgerservicenummer für DAC8",
-   "tekst": "Niederländische Kunden von Kryptobörsen werden gebeten, ihre Bürgerservicenummer (BSN) und andere Steuerdaten anzugeben, weil Plattformen gemäß den europäischen DAC8-Regeln seit dem 1. Januar 2026 Kunden- und Transaktionsdaten sammeln. Plattformen, die in den Niederlanden melden, müssen die Daten für 2026 spätestens bis zum 31. Januar 2027 an die Steuerverwaltung übermitteln. Wer die Daten nicht rechtzeitig liefert, kann vorübergehend den Zugang zu einigen Kontofunktionen verlieren.",
-   "waarom": "Kriminelle können solche Anfragen für Phishing missbrauchen. Prüfen Sie die Anfrage selbst in der App oder auf der offiziellen Website und nutzen Sie keine Links aus Nachrichten.",
+   "land": "DE",
+   "titel": "Deutschland: Einjährige Haltefrist gilt auch am 1. Januar noch",
+   "tekst": "In Deutschland gilt die einjährige Haltefrist für private Kryptogewinne auch zu Beginn des Jahres 2027 noch, weil das Kabinett den Gesetzentwurf zu ihrer Abschaffung 2026 nicht beschlossen hat. Der Entwurf des Finanzministeriums würde Gewinne aus neuen Käufen mit 25 % plus Solidaritätszuschlag besteuern, mit dem 31. Dezember 2026 als Stichtag für die alte Regel, aber ob er so kommt, ist offen. Solange kein neues Gesetz in Kraft ist, bleiben Gewinne nach mehr als einem Jahr steuerfrei und frühere Verkäufe fallen unter Ihren persönlichen Steuersatz, mit einer Freigrenze von 1.000 € pro Jahr für private Veräußerungsgewinne.",
+   "waarom": "Kaufen Sie nicht nur wegen eines Gesetzentwurfs, der sich noch ändern oder scheitern kann. Dies ist eine allgemeine Information, keine persönliche Steuerberatung.",
    "bronnen": [
     {
-     "naam": "CurrentCrypto – BSN-verzoeken voor DAC8, 28 december 2026",
-     "url": "https://currentcrypto.nl/cryptobeurzen-vragen-nederlandse-klanten-om-bsn-voor-dac8-regels/"
-    }
-   ]
-  },
-  {
-   "cat": "Regelgeving",
-   "land": "BE",
-   "titel": "Belgien: Eine Münze gegen eine andere zu tauschen kann steuerlich zählen",
-   "tekst": "In Belgien kann der Tausch von Bitcoin gegen eine andere Kryptomünze einen steuerpflichtigen Gewinn für 2026 auslösen, wie aus Hinweisen der Steuerverwaltung hervorgeht. Seit dem 1. Januar 2026 gilt bei normaler Verwaltung des Privatvermögens eine Kapitalertragsteuer von 10 %, mit einem Freibetrag von 10.000 € pro Person für die betroffenen Gewinne zusammen; dieselben Münzen einfach zwischen Ihren eigenen Wallets zu bewegen erzeugt keinen Gewinn. Für spekulativen oder beruflichen Handel können andere Regeln gelten.",
-   "waarom": "Halten Sie Ihre Tauschgeschäfte und Verkäufe vor Jahresende fest, damit Sie sie später nicht rekonstruieren müssen. Dies ist eine allgemeine Information, keine persönliche Steuerberatung.",
-   "bronnen": [
-    {
-     "naam": "Crypto Insiders – ruil van bitcoin en Belgische belasting, december 2026",
-     "url": "https://www.crypto-insiders.nl/nieuws/belastingen/ook-ruil-van-bitcoin-kan-in-belgie-meetellen-voor-de-belasting/"
+     "naam": "Mitrade – German crypto holding period, 30 December 2026",
+     "url": "https://www.mitradeglobal.com/de/insights/news/live-news/article-3-2340351-20261230"
     }
    ]
   }

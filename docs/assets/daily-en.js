@@ -2,96 +2,99 @@
    Our own summary plus sources. No buy or sell advice.
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
-  datum: "Tuesday 29 December 2026",
-  iso: "2026-12-29",
-  titel: "Bitcoin recovers toward $48,900, Mt. Gox moves $1.66 billion in bitcoin, Dutch exchanges ask customers for tax data",
-  kort: "Bitcoin rose 1.5% to about $48,900 on Tuesday morning after briefly dipping below $48,000, and Ether gained 2.0% to about $1,571, while sentiment stayed in extreme fear at 12. Wallets linked to the collapsed Mt. Gox exchange moved about 34,358 bitcoin, and in the Netherlands exchanges are asking customers for tax details under the European DAC8 rules. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
+  datum: "Wednesday 30 December 2026",
+  iso: "2026-12-30",
+  titel: "Bitcoin near $48,600 in extreme fear, EU platforms face 8 January stablecoin deadline, Brasil Bitcoin hacked",
+  kort: "Bitcoin traded at about $48,577 on Wednesday morning, down 0.4% in 24 hours, while Ether rose 0.5% to about $1,572 and sentiment fell to 10, in extreme fear. In the EU, crypto platforms must clear remaining exposure to stablecoins that do not comply with MiCA by 8 January, and Brazilian exchange Brasil Bitcoin suspended access after a suspected $6.7 million theft. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
   cijfers: [
     {
       label: "Bitcoin",
-      waarde: "≈ $48,900",
-      sub: "29 Dec 08:11 CET · +1.5% in 24h"
+      waarde: "≈ $48,577",
+      sub: "30 Dec 08:45 CET · −0.4% in 24h"
     },
     {
       label: "Ether",
-      waarde: "≈ $1,571",
-      sub: "29 Dec 08:11 CET · +2.0% in 24h"
+      waarde: "≈ $1,572",
+      sub: "30 Dec 08:45 CET · +0.5% in 24h"
     },
     {
       label: "Total crypto market",
-      waarde: "≈ $1.80 trillion",
-      sub: "+1.4% in 24h"
+      waarde: "≈ $1.78 trillion",
+      sub: "early 30 Dec · −3.8% in 24h"
     },
     {
       label: "Sentiment",
-      waarde: "12 · extreme fear",
-      sub: "Fear & Greed index, 29 Dec"
+      waarde: "10 · extreme fear",
+      sub: "Fear & Greed index, 30 Dec"
     }
   ],
   items: [
     {
       cat: "Markt",
-      titel: "Bitcoin back near $48,900 after a dip below $48,000",
-      tekst: "Bitcoin traded at about $48,900 on Tuesday morning at 08:11 CET, up 1.5% in 24 hours, after dipping as low as $47,647 on Kraken during the session. Ether gained 2.0% to about $1,571 and the total crypto market stood at about $1.80 trillion, up 1.4%. The Fear & Greed index slipped from 13 to 12, still in extreme fear.",
-      waarom: "Trading is thin at year-end, so prices can move quickly on little volume. Only use money you can truly afford to lose.",
+      titel: "Bitcoin near $48,600 after a dip below $48,000, sentiment at 10",
+      tekst: "Bitcoin traded at about $48,577 on Wednesday morning at 08:45 CET, down 0.4% in 24 hours, after a day range between $47,678 and $48,797. Ether rose 0.5% to about $1,572. The Fear & Greed index fell from 12 to 10, still in extreme fear, and the total crypto market was worth about $1.78 trillion early on Wednesday.",
+      waarom: "Thin year-end trading can make prices jump on little volume. Only use money you can truly afford to lose.",
       bronnen: [
         {
-          naam: "Enter The Crypto – daily brief, 29 December 2026",
-          url: "https://www.enterthecrypto.com/articles/daily-brief-2026-12-29"
+          naam: "AltVerdict – crypto market, 30 December 2026",
+          url: "https://altverdict.com/wrap/2026-12-30/"
         },
         {
-          naam: "AltcoinBuzz – Fear & Greed Index, 29 December 2026",
-          url: "https://www.altcoinbuzz.io/markets/fear-and-greed-index"
+          naam: "Coinbell – crypto market brief, 30 December 2026",
+          url: "https://coinbell.org/news/2026-12-30"
         }
       ]
     },
     {
-      cat: "Bedrijven",
-      titel: "Mt. Gox wallets move $1.66 billion in bitcoin; Strategy buys none",
-      tekst: "Wallets linked to the collapsed Mt. Gox exchange moved about 34,358 bitcoin, worth roughly $1.66 billion, to unidentified addresses in the night from Sunday to Monday, the first large move since June. There is no sign the coins were sold or paid out to creditors, and the trustee has not explained the transfer. Strategy, the largest corporate bitcoin holder, raised $300 million by selling shares between 21 and 27 December but bought no bitcoin, using $242.6 million to buy back preferred stock; its holdings stayed at 855,000 bitcoin.",
-      waarom: "A transfer is not a sale. Large moves like this can unsettle the market, but they only become selling pressure if the coins actually reach an exchange.",
+      cat: "Regelgeving",
+      titel: "EU platforms must clear non-MiCA stablecoins by 8 January",
+      tekst: "EU crypto platforms must finish clearing remaining exposure to stablecoins that do not comply with MiCA by 8 January 2027 at the latest, according to an ESMA supervisory opinion reported on 29 December. The restriction covers services such as trading, transfers, custody and advice; regulators may still allow limited exit services such as selling, exchanging or withdrawing, but no new purchases. Holding such a token yourself is not banned, and USDT, which has no MiCA authorisation, is reported to be the most affected.",
+      waarom: "If your platform still offers such a stablecoin, check its messages in the app or on the official website before 8 January, so a forced exit does not surprise you.",
       bronnen: [
         {
-          naam: "FXStreet – Mt. Gox wallets and Strategy, 28 December 2026",
-          url: "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-slips-below-50k-as-etfs-face-first-annual-outflows-202612282153"
+          naam: "Odaily – ESMA stablecoin deadline, 29 December 2026",
+          url: "https://www.odaily.com.cn/en/newsflash/552082"
+        },
+        {
+          naam: "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",
+          url: "https://turbo.gadgets360.com/en/cryptocurrency/esma-orders-crypto-firms-to-exit-non-compliant-stablecoins-within-three-months-crypto-regulations-law-european-union-news-12157079"
         }
       ]
     },
     {
       cat: "Veiligheid",
-      titel: "Coinbase attacker probed exchanges for 19 months, report says",
-      tekst: "Analytics firm BitOK reported on 28 December that the attacker behind the Christmas Day Coinbase exploit spent about 19 months testing exchanges and reused roughly $409,000 in stablecoins in fake deposits to take an estimated $87.6 million. Coinbase has not confirmed that figure, says customer funds were not affected and the flaw is patched, and shared details on 28 December with the Crypto ISAC group and other exchanges.",
-      waarom: "Open your exchange app or website yourself instead of using a link in a message, and never share your password, login code or recovery phrase.",
+      titel: "Brasil Bitcoin suspends access after suspected $6.7 million theft",
+      tekst: "Brazilian exchange Brasil Bitcoin suspended platform access on 29 December after a security incident involving its crypto wallets. Security firm Scam Sniffer estimates about $6.7 million left compromised wallets across 15 blockchains, and about $3.9 million in fresh deposits reached those wallets after the theft had already begun. The exchange says it is working with partners and authorities to trace the funds, and no recovery had been disclosed by 29 December.",
+      waarom: "Money kept on an exchange depends on that company's security. Never deposit more during an incident, and check official channels before trusting any message about it.",
       bronnen: [
         {
-          naam: "ChainHandbook – Coinbase attacker report, 28 December 2026",
-          url: "https://chainhandbook.com/news/coinbase-hacker-tested-exchanges-19-months/"
+          naam: "CryptoNews – Brasil Bitcoin hack, 30 December 2026",
+          url: "https://cryptonews.net/news/security/33963481/"
+        }
+      ]
+    },
+    {
+      cat: "Veiligheid",
+      titel: "Coinbase puts Christmas Day loss at $87.5 million of company money",
+      tekst: "Coinbase said on 29 December that the 25 December exploit of its Solana deposit checks cost an estimated $87.5 million of its own corporate funds, with no customer funds affected. An attacker made 298 fake deposits across 54 accounts between 07:45 and 08:19 UTC, and Coinbase says it stopped the fake credits within 34 minutes and fixed the bug the same morning. The company says it is working with law enforcement to trace and recover the money.",
+      waarom: "Even large platforms can have software flaws. A licence or a well-known name does not remove the risk of keeping crypto with a company.",
+      bronnen: [
+        {
+          naam: "Coinbase – update on the 25 December 2026 incident, 29 December 2026",
+          url: "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
         }
       ]
     },
     {
       cat: "Regelgeving",
-      land: "NL",
-      titel: "Netherlands: exchanges ask customers for their citizen service number for DAC8",
-      tekst: "Dutch customers of crypto exchanges are being asked to provide their citizen service number (BSN) and other tax details, because under the European DAC8 rules platforms have collected customer and transaction data since 1 January 2026. Platforms reporting in the Netherlands must pass the 2026 data to the Tax Administration by 31 January 2027 at the latest. Customers who do not provide the details in time may temporarily lose access to some account functions.",
-      waarom: "Criminals can misuse requests like this for phishing. Check the request in the app or on the official website yourself and do not use links from messages.",
+      land: "DE",
+      titel: "Germany: one-year holding period still applies on 1 January",
+      tekst: "In Germany, the one-year holding period for private crypto gains still applies at the start of 2027, because the cabinet did not adopt the draft law to abolish it in 2026. The finance ministry draft would tax gains on new purchases at 25% plus the solidarity surcharge, with 31 December 2026 as the cut-off for the old rules, but whether it will pass in that form is open. Until a new law takes effect, gains after more than one year remain tax-free and earlier sales fall under your personal tax rate, with a €1,000 exemption for private sales gains per year.",
+      waarom: "Do not buy only because of a draft law that may change or fail. This is general information, not personal tax advice.",
       bronnen: [
         {
-          naam: "CurrentCrypto – BSN-verzoeken voor DAC8, 28 december 2026",
-          url: "https://currentcrypto.nl/cryptobeurzen-vragen-nederlandse-klanten-om-bsn-voor-dac8-regels/"
-        }
-      ]
-    },
-    {
-      cat: "Regelgeving",
-      land: "BE",
-      titel: "Belgium: swapping one coin for another can count for tax",
-      tekst: "In Belgium, swapping bitcoin for another crypto coin can realise a taxable gain for 2026, according to guidance from the tax authorities. Since 1 January 2026 a 10% capital gains tax applies under normal management of private assets, with a €10,000 exemption per person for the gains concerned combined; simply moving the same coins between your own wallets creates no gain. Different rules can apply to speculative or professional trading.",
-      waarom: "Keep a record of your swaps and sales before the year ends, so you do not have to reconstruct them later. This is general information, not personal tax advice.",
-      bronnen: [
-        {
-          naam: "Crypto Insiders – ruil van bitcoin en Belgische belasting, december 2026",
-          url: "https://www.crypto-insiders.nl/nieuws/belastingen/ook-ruil-van-bitcoin-kan-in-belgie-meetellen-voor-de-belasting/"
+          naam: "Mitrade – German crypto holding period, 30 December 2026",
+          url: "https://www.mitradeglobal.com/de/insights/news/live-news/article-3-2340351-20261230"
         }
       ]
     }
