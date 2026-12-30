@@ -233,8 +233,8 @@ PAGES = [
     # ---- landgidsen ----
     P("g-BE", ["tools.js"],
       en=M("belgium.html", "Crypto in Belgium: buying, rules and taxes 2026 | CryptoLumora", "Everything about crypto in Belgium: buying safely, MiCA and the FSMA, the 10% capital gains tax since 2026, the exemption and your tax return.", "Guide to crypto for people in Belgium: buying safely, MiCA licences, FSMA warnings and the 10% capital gains tax with a calculator."),
-      nl=M("belgie.html", "Crypto in België: kopen, regels en belastingen 2026 | CryptoLumora", "Alles over crypto in België: veilig kopen, MiCA en de FSMA, de meerwaardebelasting van 10% sinds 2026, de vrijstelling en je aangifte.", "Gids over crypto voor Belgen: veilig kopen, MiCA-vergunningen, FSMA-waarschuwingen en de meerwaardebelasting van 10% met rekentool."),
-      fr=M("belgique.html", "La crypto en Belgique : achat, règles et fiscalité 2026 | CryptoLumora", "Tout sur la crypto en Belgique : acheter en sécurité, MiCA et la FSMA, la taxe de 10 % sur les plus-values depuis 2026, l'exonération et votre déclaration.", "Guide de la crypto pour les résidents belges : achat sûr, agréments MiCA, mises en garde de la FSMA et taxe de 10 % sur les plus-values avec calculateur.")),
+      nl=M("belgie.html", "Belasting op crypto in België 2026: 10% uitgelegd | CryptoLumora", "Hoeveel belasting betaal je op crypto in België? 10% boven € 10.000 vrijstelling, met rekentool, voorbeeld, aangifte, veelgestelde vragen en tips om veilig te kopen.", "Gids over crypto voor Belgen: veilig kopen, MiCA-vergunningen, FSMA-waarschuwingen en de meerwaardebelasting van 10% met rekentool."),
+      fr=M("belgique.html", "Fiscalité crypto en Belgique 2026 : la taxe de 10 % | CryptoLumora", "Fiscalité des cryptomonnaies en Belgique : taxe de 10 % au-delà de 10 000 € d'exonération, calculateur, exemple, déclaration, questions fréquentes et achat en sécurité.", "Guide de la crypto pour les résidents belges : achat sûr, agréments MiCA, mises en garde de la FSMA et taxe de 10 % sur les plus-values avec calculateur.")),
     P("g-NL", ["tools.js"],
       en=M("netherlands.html", "Crypto in the Netherlands: rules and box 3 tax 2026 | CryptoLumora", "Crypto in the Netherlands: buying safely, MiCA and the AFM, how box 3 taxes crypto in 2026 and what changes from 2029.", "Guide to crypto for people in the Netherlands: AFM supervision, MiCA, the box 3 wealth tax with a calculator and the new system from 2029."),
       nl=M("nederland.html", "Crypto in Nederland: regels en box 3 in 2026 | CryptoLumora", "Crypto in Nederland: veilig kopen, MiCA en de AFM, hoe box 3 crypto belast in 2026 en wat er vanaf 2029 verandert.", "Gids over crypto voor Nederlanders: toezicht door de AFM, MiCA, de box 3-heffing met rekentool en het nieuwe stelsel vanaf 2029.")),
@@ -425,7 +425,7 @@ def rel(frm, to, file):
     """Relatief adres van een pagina in taal 'to', gezien vanuit een pagina in taal 'frm'."""
     f = "" if file == "index.html" else file
     if frm == to:
-        return file
+        return f or "./"
     up = "" if frm == "en" else "../"
     path = up + DIRS[to] + f
     return path or "./"
@@ -501,7 +501,11 @@ def inhoud(p, lang):
         body = R.glossary(body, lang)
     elif p["key"].startswith("g-") and p["key"] != "g-EU":
         knop = f'<p><a class="btn ghost" href="{V.FILES[lang]}">{html.escape(V.X[lang]["card"])} &rarr;</a></p>\n\n'
-        body, n = re.subn(r'(?=<h2 id="(?:sources|bronnen)">)', lambda m: knop, body, count=1)
+        faq = TK.faq_html(p["key"], lang, html.escape)
+        if faq:
+            body, k = re.subn(r'(?=<a href="#(?:sources|bronnen)">)', lambda m: f'<a href="#faq">{html.escape(TK.FAQ[p["key"]][lang][0])}</a>', body, count=1)
+            assert k == 1, (lang, p["key"], "inhoudsbalk niet gevonden")
+        body, n = re.subn(r'(?=<h2 id="(?:sources|bronnen)">)', lambda m: faq + knop, body, count=1)
         assert n == 1, (lang, p["key"], "kop 'bronnen' niet gevonden")
     if not ad_slots_actief():
         body = re.sub(r'<div class="wrap">\s*<div class="ad"[^>]*></div>\s*</div>\n?', "", body)
@@ -672,7 +676,7 @@ def header(p, lang):
     return f"""<a class="sr" href="#main">{tx['skip']}</a>
 <div class="risk"><span data-only="BE">{tx['riskBE']}</span> <span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span> <a href="{risks}">{tx['riskl']}</a></div>
 <header class="top"><div class="wrap">
-<a class="logo" href="index.html" aria-label="{BRAND}, {tx['home']}"><img class="lg-l" src="{pre}assets/logo-light.png" alt="" width="218" height="34"><img class="lg-d" src="{pre}assets/logo-dark.png" alt="" width="218" height="34"></a>
+<a class="logo" href="./" aria-label="{BRAND}, {tx['home']}"><img class="lg-l" src="{pre}assets/logo-light.png" alt="" width="218" height="34"><img class="lg-d" src="{pre}assets/logo-dark.png" alt="" width="218" height="34"></a>
 <nav class="nav" id="nav" aria-label="Menu">
 {chr(10).join(nav)}
 </nav>
@@ -701,7 +705,7 @@ def footer(p, lang):
     return f"""</main>
 <footer class="foot"><div class="wrap">
 <div class="cols">
-<div><a class="logo" href="index.html" aria-label="{BRAND}, {tx['home']}"><img src="{pre}assets/logo-dark.png" alt="" width="230" height="36"></a>
+<div><a class="logo" href="./" aria-label="{BRAND}, {tx['home']}"><img src="{pre}assets/logo-dark.png" alt="" width="230" height="36"></a>
 <p style="margin-top:14px;font-size:15px">{tx['about']}</p></div>
 {''.join(cols)}
 </div>

@@ -29,7 +29,7 @@ Pas bestanden in `docs/*.html` nooit met de hand aan: ze worden bij elke bouw ov
 | Pagina's in het Engels en Nederlands | `src/pages/en`, `src/pages/nl` |
 | Vertalingen fr, es, de, it | `src/seg/<taal>`, daarna `python3 tools/gen_pages.py` |
 | Belastingvergelijker | `tools/vergelijk.py` en `docs/assets/vergelijk.js` (zelfde rekenregels) |
-| Correcties en bronnenbeleid | `tools/teksten.py` |
+| Correcties, bronnenbeleid en veelgestelde vragen | `tools/teksten.py` |
 | Naam en adres van de uitgever | `src/uitgever.json` |
 
 Alle zes talen bevatten altijd dezelfde berichten met dezelfde bronnen. `tools/controle.py` bewaakt dat.
