@@ -31,6 +31,7 @@ OUT = ROOT / "docs"   # GitHub Pages: branch main, map /docs
 SITE = "https://www.cryptolumora.com/"
 DOMAIN = "cryptolumora.com"
 PUB = "ca-pub-3975623197483325"
+GTM = "GTM-TLGXCN6C"  # Google Tag Manager (Google Analytics)
 BRAND = "CryptoLumora"
 EMAIL = "info@cryptolumora.com"
 # IndexNow (Bing e.a.): publieke verificatiesleutel, geen geheim. Het sleutelbestand
@@ -635,6 +636,10 @@ def head(p, lang):
 <link rel="stylesheet" href="{pre}assets/{asset_v('site.css')}">
 <link rel="stylesheet" href="{pre}assets/{asset_v('pages.css')}">
 <script>{vars_}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+gtag('consent','default',{{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','functionality_storage':'denied','personalization_storage':'denied','security_storage':'granted','wait_for_update':500}});
+gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);gtag('js',new Date());</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id={GTM}"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB}" crossorigin="anonymous"></script>
 {ld}{STACK if p.get('stack') else ''}
 </head>
