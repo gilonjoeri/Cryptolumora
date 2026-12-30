@@ -96,7 +96,7 @@ T = {  # vaste teksten per taal
                l1="You can lose all the money you put in.", l2="More about the risks",
                l3="CryptoLumora provides general information, not personal investment advice. Ads on this site are not recommendations. Prices are indicative.",
                theme="Theme", lang="Language", country="Country", locl="Language and country",
-               locnote="Chosen automatically from your time zone and browser language. Your choice is remembered.", inen=" (in English)"),
+               locnote="Chosen automatically from your time zone and browser language. Your choice is remembered."),
     "nl": dict(skip="Naar de inhoud", riskl="Lees de risico's", home="naar de startpagina", menu="Menu openen",
                riskBE="Virtuele munten, reële risico's. De enige garantie in crypto is het risico.",
                risk="Crypto is risicovol: je kunt je volledige inleg verliezen.",
@@ -105,7 +105,7 @@ T = {  # vaste teksten per taal
                l1="Je kunt je volledige inleg verliezen.", l2="Meer over de risico's",
                l3="CryptoLumora geeft algemene informatie en geen persoonlijk beleggingsadvies. Advertenties op deze site zijn geen aanbeveling. Koersen zijn indicatief.",
                theme="Thema", lang="Taal", country="Land", locl="Taal en land",
-               locnote="Automatisch gekozen op basis van je tijdzone en browsertaal. Je keuze wordt onthouden.", inen=" (in het Engels)"),
+               locnote="Automatisch gekozen op basis van je tijdzone en browsertaal. Je keuze wordt onthouden."),
     "fr": dict(skip="Aller au contenu", riskl="Lire les risques", home="vers la page d'accueil", menu="Ouvrir le menu",
                riskBE="Monnaie virtuelle, risques réels. En crypto seul le risque est garanti.",
                risk="Les crypto-actifs sont risqués : vous pouvez perdre la totalité de votre mise.",
@@ -114,7 +114,7 @@ T = {  # vaste teksten per taal
                l1="Vous pouvez perdre la totalité de votre mise.", l2="En savoir plus sur les risques",
                l3="CryptoLumora fournit des informations générales, pas de conseil en investissement personnalisé. Les publicités sur ce site ne sont pas des recommandations. Les cours sont indicatifs.",
                theme="Thème", lang="Langue", country="Pays", locl="Langue et pays",
-               locnote="Choisis automatiquement selon votre fuseau horaire et la langue du navigateur. Votre choix est mémorisé.", inen=" (en anglais)"),
+               locnote="Choisis automatiquement selon votre fuseau horaire et la langue du navigateur. Votre choix est mémorisé."),
     "es": dict(skip="Ir al contenido", riskl="Lee los riesgos", home="a la página de inicio", menu="Abrir el menú",
                riskBE="Monedas virtuales, riesgos reales. La única garantía en cripto es el riesgo.",
                risk="Los criptoactivos son de alto riesgo: puedes perder todo el dinero invertido.",
@@ -123,7 +123,7 @@ T = {  # vaste teksten per taal
                l1="Puedes perder todo el dinero invertido.", l2="Más sobre los riesgos",
                l3="CryptoLumora ofrece información general, no asesoramiento de inversión personalizado. Los anuncios de esta web no son recomendaciones. Los precios son orientativos.",
                theme="Tema", lang="Idioma", country="País", locl="Idioma y país",
-               locnote="Elegidos automáticamente según tu zona horaria y el idioma del navegador. Tu elección se recuerda.", inen=" (en inglés)"),
+               locnote="Elegidos automáticamente según tu zona horaria y el idioma del navegador. Tu elección se recuerda."),
     "de": dict(skip="Zum Inhalt", riskl="Mehr über die Risiken", home="zur Startseite", menu="Menü öffnen",
                riskBE="Virtuelle Währungen, reale Risiken. Die einzige Garantie bei Krypto ist das Risiko.",
                risk="Kryptowerte sind riskant: Sie können Ihren gesamten Einsatz verlieren.",
@@ -132,7 +132,7 @@ T = {  # vaste teksten per taal
                l1="Sie können Ihren gesamten Einsatz verlieren.", l2="Mehr über die Risiken",
                l3="CryptoLumora bietet allgemeine Informationen und keine persönliche Anlageberatung. Werbung auf dieser Website ist keine Empfehlung. Kurse sind Richtwerte.",
                theme="Design", lang="Sprache", country="Land", locl="Sprache und Land",
-               locnote="Automatisch nach Zeitzone und Browsersprache gewählt. Ihre Auswahl wird gespeichert.", inen=" (auf Englisch)"),
+               locnote="Automatisch nach Zeitzone und Browsersprache gewählt. Ihre Auswahl wird gespeichert."),
     "it": dict(skip="Vai al contenuto", riskl="Leggi i rischi", home="alla pagina iniziale", menu="Apri il menu",
                riskBE="Valute virtuali, rischi reali. L'unica garanzia nelle cripto è il rischio.",
                risk="Le cripto-attività sono rischiose: puoi perdere tutto il capitale investito.",
@@ -141,7 +141,7 @@ T = {  # vaste teksten per taal
                l1="Puoi perdere tutto il capitale investito.", l2="Di più sui rischi",
                l3="CryptoLumora fornisce informazioni generali, non consulenza personalizzata sugli investimenti. Gli annunci su questo sito non sono raccomandazioni. Le quotazioni sono indicative.",
                theme="Tema", lang="Lingua", country="Paese", locl="Lingua e paese",
-               locnote="Scelti automaticamente in base al fuso orario e alla lingua del browser. La tua scelta viene ricordata.", inen=" (in inglese)"),
+               locnote="Scelti automaticamente in base al fuso orario e alla lingua del browser. La tua scelta viene ricordata."),
 }
 NAVLBL = {"en": "Crypto %s", "nl": "Crypto %s", "fr": "Crypto %s", "es": "Cripto %s", "de": "Krypto %s", "it": "Cripto %s"}
 NAVCOUNTRIES = {"en": "Countries", "nl": "Landen", "fr": "Pays", "es": "Países", "de": "Länder", "it": "Paesi"}
@@ -381,7 +381,7 @@ def guide_links(lang, text, anchor="", cls="", current_key=None):
     out = []
     for c in COUNTRIES:
         href, en = guide_href(c, lang)
-        label = html.escape(text % IN[lang][c]) + (T[lang]["inen"] if en else "")
+        label = html.escape(text % IN[lang][c])
         cur = ' aria-current="page"' if current_key == "g-" + c else ""
         out.append(f'<a data-only="{c}" href="{href}{anchor}"{cls}{cur}>{label}</a>')
     return "".join(out)
@@ -397,7 +397,7 @@ def guide_menu(lang, current_key=None):
     links = []
     for c in COUNTRIES:
         href, en = guide_href(c, lang)
-        label = html.escape(CN[lang][c] if c == "EU" else CN_SHORT[lang][c]) + (T[lang]["inen"] if en else "")
+        label = html.escape(CN[lang][c] if c == "EU" else CN_SHORT[lang][c])
         cur = ' aria-current="page"' if current_key == "g-" + c else ""
         links.append(f'<a href="{href}"{cur}>{label}</a>')
     cur = " cur" if (current_key or "").startswith("g-") else ""
