@@ -131,6 +131,7 @@ T = {  # vaste teksten per taal
                locnote="Scelti automaticamente in base al fuso orario e alla lingua del browser. La tua scelta viene ricordata.", inen=" (in inglese)"),
 }
 NAVLBL = {"en": "Crypto %s", "nl": "Crypto %s", "fr": "Crypto %s", "es": "Cripto %s", "de": "Krypto %s", "it": "Cripto %s"}
+NAVCOUNTRIES = {"en": "Countries", "nl": "Landen", "fr": "Pays", "es": "Países", "de": "Länder", "it": "Paesi"}
 
 def P(key, js=(), hot=False, stack=False, **langs):
     return dict(key=key, js=list(js), hot=hot, stack=stack, **langs)
@@ -372,6 +373,27 @@ def guide_links(lang, text, anchor="", cls="", current_key=None):
         out.append(f'<a data-only="{c}" href="{href}{anchor}"{cls}{cur}>{label}</a>')
     return "".join(out)
 
+def guide_menu(lang, current_key=None):
+    """Alle landgidsen onder één uitklapknop in het hoofdmenu.
+
+    Vroeger stond er per land een verborgen link in het menu en toonde CSS
+    alleen het eigen land. Toen GB erbij kwam zonder CSS-regel, werden alle
+    links tegelijk zichtbaar en overlapte het menu. Eén korte knop met een
+    uitklappaneel blijft leesbaar, ook als er later landen bijkomen.
+    """
+    links = []
+    for c in COUNTRIES:
+        href, en = guide_href(c, lang)
+        label = html.escape(CN[lang][c] if c == "EU" else CN_SHORT[lang][c]) + (T[lang]["inen"] if en else "")
+        cur = ' aria-current="page"' if current_key == "g-" + c else ""
+        links.append(f'<a href="{href}"{cur}>{label}</a>')
+    cur = " cur" if (current_key or "").startswith("g-") else ""
+    chev = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>')
+    return (f'<div class="nav-drop"><button class="nav-drop-btn{cur}" id="countries-btn" type="button" '
+            f'aria-expanded="false" aria-controls="countries-menu">{NAVCOUNTRIES[lang]}{chev}</button>'
+            f'<div class="nav-drop-p" id="countries-menu">{"".join(links)}</div></div>')
+
 def expand(body, lang, key):
     def reg(_):
         return "".join(f'<span data-only="{c}">{REG[c] if c != "EU" else REG["EU"][lang]}</span>' for c in COUNTRIES)
@@ -480,13 +502,13 @@ def header(p, lang):
     nav = []
     for k, n in NAV[lang]:
         if k == "GUIDE":
-            nav.append(guide_links(lang, NAVLBL[lang], current_key=p["key"]))
+            nav.append(guide_menu(lang, current_key=p["key"]))
         else:
             cur = " aria-current=page" if k == p["key"] else ""
             nav.append(f'<a href="{BY[k][lang]["file"]}"{cur}>{n}</a>')
     risks = BY["risks"][lang]["file"] if p["key"] in BY and lang in p else BY["risks"][lang]["file"]
     return f"""<a class="sr" href="#main">{tx['skip']}</a>
-<div class="risk"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span> <a href="{risks}">{tx['riskl']}</a></div>
+<div class="risk"><span data-only="BE">{tx['riskBE']}</span> <span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span> <a href="{risks}">{tx['riskl']}</a></div>
 <header class="top"><div class="wrap">
 <a class="logo" href="index.html" aria-label="{BRAND}, {tx['home']}"><img class="lg-l" src="{pre}assets/logo-light.png" alt="" width="218" height="34"><img class="lg-d" src="{pre}assets/logo-dark.png" alt="" width="218" height="34"></a>
 <nav class="nav" id="nav" aria-label="Menu">
@@ -523,7 +545,7 @@ def footer(p, lang):
 {''.join(cols)}
 </div>
 <div class="legal">
-<p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span><span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
+<p><strong style="color:#fff"><span data-only="BE">{tx['riskBE']}</span> <span data-only="NL FR ES DE IT AT GB EU">{tx['risk']}</span></strong> <span data-only="BE">{tx['l1']}</span> <a href="{BY['risks'][lang]['file']}">{tx['l2']}</a>.</p>
 <p>{tx['l3']}</p>
 <p>&copy; 2026 {BRAND} &middot; {DOMAIN}</p>
 </div>

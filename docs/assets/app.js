@@ -122,6 +122,21 @@ window.CB = window.CB || {};
     menuBtn.setAttribute('aria-expanded', open);
   });
 
+  /* Landen-uitklapmenu in de kop: openen/sluiten, klik ernaast en Escape. */
+  const dropBtn = document.getElementById('countries-btn');
+  const drop = dropBtn?.closest('.nav-drop');
+  const setDrop = open => {
+    drop?.classList.toggle('open', open);
+    dropBtn?.setAttribute('aria-expanded', String(open));
+  };
+  dropBtn?.addEventListener('click', () => setDrop(!drop.classList.contains('open')));
+  document.addEventListener('click', e => {
+    if (drop?.classList.contains('open') && !drop.contains(e.target)) setDrop(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && drop?.classList.contains('open')) { setDrop(false); dropBtn.focus(); }
+  });
+
   /* ====== Advertenties (Google AdSense) ====== */
   CB.onOwnDomain = CB.config.domains.some(d => location.hostname === d || location.hostname.endsWith('.' + d));
   CB.fillAds = scope => (scope || document).querySelectorAll('.ad:not([data-done])').forEach(el => {
