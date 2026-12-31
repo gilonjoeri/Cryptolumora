@@ -1,101 +1,105 @@
 /* CryptoLumora — dagupdate (Nederlands). Eén dagobject, wordt dagelijks vervangen.
    Eigen samenvatting + bronnen. Geen koop- of verkoopadvies. */
 window.CB_DAG = {
-  datum: "woensdag 30 december 2026",
-  iso: "2026-12-30",
-  titel: "Bitcoin rond 48.600 $ in extreme angst, EU-platforms hebben deadline van 8 januari voor stablecoins, Brasil Bitcoin gehackt",
-  kort: "Bitcoin noteerde woensdagochtend rond 48.577 $, 0,4% lager in 24 uur, terwijl Ether 0,5% steeg naar ongeveer 1.572 $ en het sentiment zakte naar 10, in extreme angst. In de EU moeten cryptoplatforms hun resterende blootstelling aan stablecoins die niet aan MiCA voldoen tegen 8 januari afbouwen, en de Braziliaanse beurs Brasil Bitcoin schortte de toegang op na een vermoedelijke diefstal van 6,7 miljoen $. Crypto blijft riskant: koersen kunnen sterk dalen en je kunt je geld verliezen. Dit is informatie, geen beleggingsadvies.",
-  cijfers: [
+ datum: "donderdag 31 december 2026",
+ iso: "2026-12-31",
+ titel: "Bitcoin springt boven 51.000 $, EU-deadline voor belastinggegevens op 1 januari, Bittensor-hack",
+ kort: "Bitcoin steeg donderdagochtend vroeg naar ongeveer 51.129 $, 6,7% hoger in 24 uur, met Ether rond 1.643 $ en het sentiment hersteld naar 19, nog altijd extreme angst. In de EU moeten beurzen tegen 1 januari belastinggegevens van oudere klanten hebben verzameld onder DAC8, en Binance-accounts in Frankrijk, Spanje en Italië sluiten vandaag. Crypto blijft riskant: koersen kunnen sterk dalen en je kunt je geld verliezen. Dit is informatie, geen beleggingsadvies.",
+ cijfers: [
+  {
+   label: "Bitcoin",
+   waarde: "≈ 51.129 $",
+   sub: "31 dec 05:50 CET · +6,7% in 24u"
+  },
+  {
+   label: "Ether",
+   waarde: "≈ 1.643 $",
+   sub: "31 dec 05:50 CET · +6,6% in 24u"
+  },
+  {
+   label: "Totale cryptomarkt",
+   waarde: "≈ 1,87 biljoen $",
+   sub: "31 dec 05:50 CET · +5,0% in 24u"
+  },
+  {
+   label: "Sentiment",
+   waarde: "19 · extreme angst",
+   sub: "Fear & Greed-index, 31 dec"
+  }
+ ],
+ items: [
+  {
+   cat: "Markt",
+   titel: "Bitcoin boven 51.000 $ na scherpe stijging in de nacht, sentiment op 19",
+   tekst: "Bitcoin noteerde donderdagochtend om 05:50 CET rond 51.129 $, 6,7% hoger in 24 uur na een bandbreedte tussen 47.900 en 51.577 $. Ether steeg 6,6% naar ongeveer 1.643 $ en de totale cryptomarkt won zo'n 5,0% tot ruwweg 1,87 biljoen $. De Fear & Greed-index herstelde van 10 naar 19, nog altijd in extreme angst.",
+   waarom: "Een snelle stijging in dunne eindejaarshandel kan even snel keren. Kijk naar het tijdstip van een koers voor je iets doet en gebruik alleen geld dat je echt kunt missen.",
+   bronnen: [
     {
-      label: "Bitcoin",
-      waarde: "≈ 48.577 $",
-      sub: "30 dec 08:45 CET · −0,4% in 24u"
+     naam: "AltVerdict – crypto market, 31 December 2026",
+     url: "https://altverdict.com/wrap/2026-12-31/"
     },
     {
-      label: "Ether",
-      waarde: "≈ 1.572 $",
-      sub: "30 dec 08:45 CET · +0,5% in 24u"
-    },
-    {
-      label: "Totale cryptomarkt",
-      waarde: "≈ 1,78 biljoen $",
-      sub: "vroeg op 30 dec · −3,8% in 24u"
-    },
-    {
-      label: "Sentiment",
-      waarde: "10 · extreme angst",
-      sub: "Fear & Greed-index, 30 dec"
+     naam: "Blockdeck – daily brief, 31 December 2026",
+     url: "https://blockdeck.app/daily-brief/2026-12-31"
     }
-  ],
-  items: [
+   ]
+  },
+  {
+   cat: "Regelgeving",
+   titel: "EU-beurzen moeten je belastinggegevens hebben tegen 1 januari onder DAC8",
+   tekst: "Cryptoplatforms in de EU moeten tegen 1 januari 2027 de fiscale woonplaats en het belastingnummer hebben verzameld van klanten die vóór 2026 klant werden, onder de DAC8-richtlijn. Beurzen waaronder Bitvavo, Bitonic, Bybit EU en OKX Europe waarschuwden op 30 december dat ontbrekende gegevens handel, stortingen of opnames kunnen blokkeren, al eist de richtlijn twee herinneringen en minstens 60 dagen voor een blokkering. De eerste rapporten over 2026 gaan in 2027 naar de belastingdiensten.",
+   waarom: "Vraagt je platform belastinggegevens, vul het formulier dan alleen in via de officiële app of website — nooit via een link in een onverwacht bericht — zodat je account niet beperkt wordt.",
+   bronnen: [
     {
-      cat: "Markt",
-      titel: "Bitcoin rond 48.600 $ na dip onder 48.000 $, sentiment op 10",
-      tekst: "Bitcoin noteerde woensdagochtend om 08:45 CET rond 48.577 $, 0,4% lager in 24 uur, na een dagbereik tussen 47.678 $ en 48.797 $. Ether steeg 0,5% naar ongeveer 1.572 $. De Fear & Greed-index zakte van 12 naar 10, nog steeds in extreme angst, en de totale cryptomarkt was vroeg op woensdag ongeveer 1,78 biljoen $ waard.",
-      waarom: "Bij dunne handel aan het jaareinde kunnen koersen bij weinig volume snel bewegen. Gebruik alleen geld dat je echt kunt missen.",
-      bronnen: [
-        {
-          naam: "AltVerdict – crypto market, 30 December 2026",
-          url: "https://altverdict.com/wrap/2026-12-30/"
-        },
-        {
-          naam: "Coinbell – crypto market brief, 30 December 2026",
-          url: "https://coinbell.org/news/2026-12-30"
-        }
-      ]
-    },
-    {
-      cat: "Regelgeving",
-      titel: "EU-platforms moeten niet-MiCA-stablecoins tegen 8 januari afbouwen",
-      tekst: "Cryptoplatforms in de EU moeten hun resterende blootstelling aan stablecoins die niet aan MiCA voldoen uiterlijk op 8 januari 2027 hebben afgebouwd, volgens een toezichtsadvies van ESMA van 8 oktober 2026. De beperking geldt voor diensten zoals handel, overboekingen, bewaring en advies; toezichthouders mogen nog beperkte uitstapdiensten toestaan, zoals verkopen, omwisselen of opnemen, maar geen nieuwe aankopen. Zelf zo'n munt bezitten is niet verboden, en USDT, dat geen MiCA-vergunning heeft, zou het meest getroffen zijn.",
-      waarom: "Biedt je platform nog zo'n stablecoin aan, controleer dan vóór 8 januari de berichten in de app of op de officiële website, zodat een gedwongen uitstap je niet verrast.",
-      bronnen: [
-        {
-          naam: "CoinDesk – ESMA gives EU platforms three months, 8 October 2026",
-          url: "https://www.coindesk.com/policy/2026/10/08/eu-securities-regulator-gives-crypto-platforms-3-months-to-remove-unauthorized-stablecoins"
-        },
-        {
-          naam: "Gadgets 360 – ESMA and non-compliant stablecoins, 29 December 2026",
-          url: "https://turbo.gadgets360.com/en/cryptocurrency/esma-orders-crypto-firms-to-exit-non-compliant-stablecoins-within-three-months-crypto-regulations-law-european-union-news-12157079"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Brasil Bitcoin schort toegang op na vermoedelijke diefstal van 6,7 miljoen $",
-      tekst: "De Braziliaanse beurs Brasil Bitcoin schortte op 29 december de toegang tot het platform op na een beveiligingsincident met haar cryptowallets. Beveiligingsfirma Scam Sniffer schat dat ongeveer 6,7 miljoen $ uit gecompromitteerde wallets verdween over 15 blockchains, en dat ongeveer 3,9 miljoen $ aan nieuwe stortingen die wallets nog bereikte nadat de diefstal al was begonnen. De beurs zegt met partners en autoriteiten samen te werken om het geld te traceren, en op 29 december was nog geen terugvordering gemeld.",
-      waarom: "Geld op een beurs hangt af van de beveiliging van dat bedrijf. Stort nooit extra tijdens een incident en controleer officiële kanalen voordat je een bericht erover vertrouwt.",
-      bronnen: [
-        {
-          naam: "CryptoNews – Brasil Bitcoin hack, 30 December 2026",
-          url: "https://cryptonews.net/news/security/33963481/"
-        }
-      ]
-    },
-    {
-      cat: "Veiligheid",
-      titel: "Coinbase schat verlies op kerstdag op 87,5 miljoen $ eigen geld",
-      tekst: "Coinbase zei op 29 december dat de aanval van 25 december op zijn Solana-stortingscontroles naar schatting 87,5 miljoen $ eigen bedrijfsgeld kostte, zonder dat klantengeld werd geraakt. Een aanvaller deed tussen 07:45 en 08:19 UTC 298 valse stortingen over 54 accounts, en Coinbase zegt de valse bijschrijvingen binnen 34 minuten te hebben gestopt en de fout dezelfde ochtend te hebben hersteld. Het bedrijf zegt met de politie samen te werken om het geld te traceren en terug te halen.",
-      waarom: "Ook grote platforms kunnen softwarefouten hebben. Een vergunning of bekende naam neemt het risico van crypto bij een bedrijf niet weg.",
-      bronnen: [
-        {
-          naam: "Coinbase – update on the 25 December 2026 incident, 29 December 2026",
-          url: "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
-        }
-      ]
-    },
-    {
-      cat: "Regelgeving",
-      land: "DE",
-      titel: "Duitsland: aanhoudtermijn van één jaar geldt nog op 1 januari",
-      tekst: "In Duitsland geldt de aanhoudtermijn van één jaar voor private cryptowinsten nog aan het begin van 2027, omdat het kabinet het wetsontwerp om ze af te schaffen in 2026 niet heeft aangenomen. Het ontwerp van het ministerie van Financiën zou winsten op nieuwe aankopen belasten tegen 25% plus de solidariteitstoeslag, met 31 december 2026 als grens voor de oude regels, maar of het in die vorm wordt aangenomen, is open. Tot een nieuwe wet ingaat, blijven winsten na meer dan één jaar belastingvrij en vallen eerdere verkopen onder je persoonlijke tarief, met een vrijstelling van 1.000 € per jaar voor private verkoopwinsten.",
-      waarom: "Koop niet alleen vanwege een wetsontwerp dat nog kan veranderen of sneuvelen. Dit is algemene informatie, geen persoonlijk belastingadvies.",
-      bronnen: [
-        {
-          naam: "Mitrade – German crypto holding period, 30 December 2026",
-          url: "https://www.mitradeglobal.com/de/insights/news/live-news/article-3-2340351-20261230"
-        }
-      ]
+     naam: "CoinDesk – exchanges warn European users, 30 December 2026",
+     url: "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
     }
-  ]
+   ]
+  },
+  {
+   cat: "Veiligheid",
+   titel: "Bittensor stilgelegd na diefstal van zo'n 36 miljoen $ aan TAO op 30 december",
+   tekst: "Op woensdag 30 december leegde een aanvaller vijf grote Bittensor-wallets met ongeveer 230.000 TAO, ruwweg 36 miljoen $ waard, en het netwerk stopte zo'n elf uur met blokken maken. Ongeveer 91.000 TAO zou teruggehaald zijn, terwijl munten die over bruggen gingen omgezet werden in zo'n 12 miljoen $ aan ether. De oprichter zei dat getroffen gebruikers de komende weken in TAO terugbetaald worden; de keten draait weer.",
+   waarom: "Ook munten zelf bewaren draagt softwarerisico. Houd alleen wat je nodig hebt op één netwerk of platform en wees extra voorzichtig met nieuwe functies die walletsleutels veranderen.",
+   bronnen: [
+    {
+     naam: "CoinDesk – Bittensor founder pledges to repay users, 30 December 2026",
+     url: "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
+    },
+    {
+     naam: "Cryptonews – Bittensor halts chain after exploit, 30 December 2026",
+     url: "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
+    }
+   ]
+  },
+  {
+   cat: "Regelgeving",
+   titel: "Binance-accounts in Frankrijk, Spanje en Italië sluiten vandaag, 31 december",
+   tekst: "Binance sluit getroffen klantenaccounts in Frankrijk, Spanje, Italië en Polen met ingang van vandaag, 31 december 2026, omdat het geen MiCA-vergunning heeft in de EU. Die accounts konden sinds 1 juli alleen nog opnemen en achtergebleven saldi betalen sinds 29 november een maandelijkse kost. Crypto die nog op zo'n account staat, kan als inactief behandeld worden onder de voorwaarden van Binance.",
+   waarom: "Heb je nog crypto op een sluitend account, neem die dan vandaag op naar een vergunde aanbieder of je eigen wallet en download je transactiehistoriek voor je belastingdossier.",
+   bronnen: [
+    {
+     naam: "BeInCrypto – Binance EU accounts close December 31",
+     url: "https://beincrypto.com/binance-eu-accounts-close-december-31/"
+    }
+   ]
+  },
+  {
+   cat: "Regelgeving",
+   land: "GB",
+   titel: "Britse platforms: deadline belastingzelfcertificering vandaag, eerste rapport tegen 31 mei 2027",
+   tekst: "Britse cryptoplatforms moesten tegen vandaag, 31 december 2026, een geldige belastingzelfcertificering hebben verzameld van klanten die op 1 januari 2026 al een account hadden, onder het Cryptoasset Reporting Framework. HMRC zegt dat de eerste rapporten, over de activiteit van 2026, tegen 31 mei 2027 binnen moeten zijn en dat boetes tot 300 pond per gebruiker kunnen oplopen. Het formulier geeft je winsten niet aan: Britse belasting op crypto-inkomsten en -winsten loopt nog altijd via Self Assessment tegen 31 januari 2027.",
+   waarom: "Vraagt je Britse platform belastinggegevens, vul het formulier dan in via de officiële app; bewaar ook je eigen gegevens, want het platformrapport is niet je belastingaangifte.",
+   bronnen: [
+    {
+     naam: "GOV.UK – reporting cryptoasset user and transaction data",
+     url: "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data"
+    },
+    {
+     naam: "GOV.UK – HMRC penalties overview",
+     url: "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620"
+    }
+   ]
+  }
+ ]
 };
