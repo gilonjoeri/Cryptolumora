@@ -2,103 +2,94 @@
    Eigene Zusammenfassung plus Quellen. Keine Kauf- oder Verkaufsempfehlung.
    Das Feld "cat" behält den niederländischen Kategorieschlüssel; "land" begrenzt eine Meldung auf ein Land. */
 window.CB_DAG = {
- "datum": "Donnerstag, 31. Dezember 2026",
- "iso": "2026-12-31",
- "titel": "Bitcoin springt über 51.000 $, EU-Frist für Steuerdaten am 1. Januar, Bittensor-Hack",
- "kort": "Bitcoin stieg am frühen Donnerstag auf etwa 51.129 $, 6,7 % höher in 24 Stunden, mit Ether bei etwa 1.643 $ und einer Stimmung von 19, weiterhin in extremer Angst. In der EU müssen Börsen bis zum 1. Januar Steuerdaten älterer Kunden nach DAC8 eingesammelt haben, und Binance-Konten in Frankreich, Spanien und Italien schließen heute. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist eine Information, keine Anlageberatung.",
+ "datum": "Freitag, 1. Januar 2027",
+ "iso": "2027-01-01",
+ "titel": "Bitcoin wieder unter 50.000 $, DAC8-Frist heute, Datenwarnung von Crypto.com",
+ "kort": "Bitcoin fiel am frühen Freitag auf etwa 49.347 $, 3,5 % niedriger in 24 Stunden, mit Ether bei etwa 1.601 $ und einer Stimmung unverändert bei 19, weiterhin in extremer Angst. Heute, am 1. Januar, müssen EU-Plattformen nach DAC8 steuerliche Selbstauskünfte von Kunden haben, die vor 2026 Kunde wurden, und Crypto.com warnte am 31. Dezember, dass Transaktionsdaten von Exchange-Kunden über einen Dienstleister möglicherweise offengelegt wurden. Krypto bleibt riskant: Kurse können stark fallen und Sie können Ihr Geld verlieren. Dies ist eine Information, keine Anlageberatung.",
  "cijfers": [
   {
    "label": "Bitcoin",
-   "waarde": "≈ 51.129 $",
-   "sub": "31. Dez. 05:50 CET · +6,7 % in 24 Std."
+   "waarde": "≈ 49.347 $",
+   "sub": "1. Jan. 07:50 CET · −3,5 % in 24 Std."
   },
   {
    "label": "Ether",
-   "waarde": "≈ 1.643 $",
-   "sub": "31. Dez. 05:50 CET · +6,6 % in 24 Std."
+   "waarde": "≈ 1.601 $",
+   "sub": "1. Jan. 07:50 CET · −2,8 % in 24 Std."
   },
   {
    "label": "Gesamter Kryptomarkt",
-   "waarde": "≈ 1,87 Billionen $",
-   "sub": "31. Dez. 05:50 CET · +5,0 % in 24 Std."
+   "waarde": "≈ 1,81 Billionen $",
+   "sub": "1. Jan. 07:00 CET · −3,1 % in 24 Std."
   },
   {
    "label": "Sentiment",
    "waarde": "19 · extreme Angst",
-   "sub": "Fear-&-Greed-Index, 31. Dez."
+   "sub": "Fear-&-Greed-Index, 1. Jan."
   }
  ],
  "items": [
   {
    "cat": "Markt",
-   "titel": "Bitcoin über 51.000 $ nach scharfem Anstieg in der Nacht, Stimmung bei 19",
-   "tekst": "Bitcoin notierte am Donnerstagmorgen um 05:50 CET bei etwa 51.129 $, 6,7 % höher in 24 Stunden nach einer Spanne zwischen 47.900 und 51.577 $. Ether stieg um 6,6 % auf etwa 1.643 $ und der gesamte Kryptomarkt gewann rund 5,0 % auf etwa 1,87 Billionen $. Der Fear-&-Greed-Index erholte sich von 10 auf 19, weiterhin in extremer Angst.",
-   "waarom": "Ein schneller Anstieg im dünnen Jahresendhandel kann ebenso schnell drehen. Prüfen Sie die Uhrzeit eines Kurses, bevor Sie handeln, und nutzen Sie nur Geld, das Sie wirklich verlieren können.",
+   "titel": "Bitcoin am Neujahrsmorgen wieder unter 50.000 $, Stimmung bei 19",
+   "tekst": "Bitcoin notierte am Freitagmorgen um 07:50 CET bei etwa 49.347 $, 3,5 % niedriger in 24 Stunden nach einer Spanne zwischen 48.948 und 51.287 $. Ether fiel um 2,8 % auf etwa 1.601 $ und der gesamte Kryptomarkt lag um 07:00 CET bei etwa 1,81 Billionen $, 3,1 % niedriger. Der Fear-&-Greed-Index blieb bei 19, weiterhin in extremer Angst.",
+   "waarom": "Der Sprung über 51.000 $ vom Donnerstag ist bereits verpufft, ein einzelner Anstiegstag sagt also wenig. Prüfen Sie die Uhrzeit eines Kurses, bevor Sie handeln, und nutzen Sie nur Geld, dessen Verlust Sie wirklich verkraften können.",
    "bronnen": [
     {
-     "naam": "AltVerdict – crypto market, 31 December 2026",
-     "url": "https://altverdict.com/wrap/2026-12-31/"
+     "naam": "AltVerdict – crypto market, 1 January 2027",
+     "url": "https://altverdict.com/wrap/2027-01-01/"
     },
     {
-     "naam": "Blockdeck – daily brief, 31 December 2026",
-     "url": "https://blockdeck.app/daily-brief/2026-12-31"
+     "naam": "Bitcoins News – market sentiment, 1 January 2027",
+     "url": "https://bitcoinsnews.com/crypto-market-sentiment-2027-01-01-112321"
     }
    ]
   },
   {
    "cat": "Regelgeving",
-   "titel": "EU-Börsen müssen Ihre Steuerdaten bis zum 1. Januar haben (DAC8)",
-   "tekst": "Kryptoplattformen in der EU müssen bis zum 1. Januar 2027 Steuerwohnsitz und Steuernummer der Kunden eingesammelt haben, die vor 2026 Kunden wurden, nach der DAC8-Richtlinie. Börsen wie Bitvavo, Bitonic, Bybit EU und OKX Europe warnten am 30. Dezember, dass fehlende Daten Handel, Einzahlungen oder Auszahlungen blockieren können, auch wenn die Richtlinie zwei Erinnerungen und mindestens 60 Tage vor einer Sperre verlangt. Die ersten Berichte über die Aktivität von 2026 gehen 2027 an die Steuerbehörden.",
-   "waarom": "Fragt Ihre Plattform Steuerdaten ab, füllen Sie das Formular nur in der offiziellen App oder Website aus — nie über einen Link in einer unerwarteten Nachricht —, damit Ihr Konto nicht eingeschränkt wird.",
+   "titel": "DAC8-Frist ist heute: EU-Plattformen müssen Ihre Steuerdaten haben",
+   "tekst": "Ab heute, 1. Januar 2027, müssen Kryptoplattformen in der EU eine steuerliche Selbstauskunft von Kunden haben, die am 31. Dezember 2025 bereits ein Konto hatten, nach der DAC8-Richtlinie. Ein Konto wird heute nicht automatisch eingefroren: Die Richtlinie verlangt zwei Erinnerungen und mindestens 60 Tage nach der ersten Aufforderung, bevor eine Plattform meldepflichtige Transaktionen blockieren muss. Plattformen reichen ihre ersten Meldungen über die Aktivität von 2026 im Lauf von 2027 ein, und Finanzbehörden tauschen diese Daten bis zum 30. September 2027 aus.",
+   "waarom": "Fragt Ihre Plattform noch Steuerdaten ab, füllen Sie das Formular nur in der offiziellen App oder Website aus und laden Sie jetzt Ihre Transaktionshistorie von 2026 herunter, damit Ihre eigenen Unterlagen zu den gemeldeten Daten passen.",
    "bronnen": [
     {
      "naam": "CoinDesk – exchanges warn European users, 30 December 2026",
      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
+    },
+    {
+     "naam": "The Legation Times – DAC8 deadline arrives, 1 January 2027",
+     "url": "https://thelegationtimes.com/en/eu-crypto-platforms-dac8-deadline-existing-users-tax-residence-20270101-8493/"
     }
    ]
   },
   {
    "cat": "Veiligheid",
-   "titel": "Bittensor gestoppt nach Diebstahl von rund 36 Millionen $ an TAO am 30. Dezember",
-   "tekst": "Am Mittwoch, 30. Dezember, leerte ein Angreifer fünf große Bittensor-Wallets mit rund 230.000 TAO im Wert von etwa 36 Millionen $, und das Netzwerk stellte rund elf Stunden keine Blöcke mehr her. Etwa 91.000 TAO sollen zurückgeholt worden sein, während über Brücken abgeflossene Münzen in rund 12 Millionen $ an Ether umgewandelt wurden. Der Gründer sagte, betroffene Nutzer würden in den kommenden Wochen in TAO entschädigt; die Kette läuft wieder.",
-   "waarom": "Auch eigene Verwahrung trägt Software-Risiko. Halten Sie nur das Nötige auf einem Netzwerk oder einer Plattform und seien Sie bei neuen Funktionen, die Wallet-Schlüssel ändern, besonders vorsichtig.",
+   "titel": "Crypto.com: Transaktionsdaten von Exchange-Kunden möglicherweise offengelegt",
+   "tekst": "Crypto.com sagte am Donnerstag, 31. Dezember 2026, dass Transaktionsdaten seiner Exchange-Kunden von einem Sicherheitsvorfall beim Datenbankdienstleister ScyllaDB betroffen sein könnten, bei dem ein Angreifer zwischen dem 16. und 19. Dezember eindrang. Das Unternehmen sagt, es habe alle möglicherweise betroffenen Kunden kontaktiert, Kundengelder seien nie in Gefahr gewesen und Passwörter und Kartendaten seien nicht betroffen; wie viele Kunden betroffen sind, sagte es nicht.",
+   "waarom": "Transaktionsdaten in falschen Händen machen überzeugendes Phishing möglich. Prüfen Sie jede Nachricht in der offiziellen App, teilen Sie niemals Codes oder Passwörter und seien Sie bei unerwarteten Steuer- oder Sicherheitswarnungen besonders misstrauisch.",
    "bronnen": [
     {
-     "naam": "CoinDesk – Bittensor founder pledges to repay users, 30 December 2026",
-     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"
+     "naam": "crypto.news – Crypto.com warns of possible data exposure, 31 December 2026",
+     "url": "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
     },
     {
-     "naam": "Cryptonews – Bittensor halts chain after exploit, 30 December 2026",
-     "url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
+     "naam": "Crypto Briefing – Crypto.com ScyllaDB breach, 31 December 2026",
+     "url": "https://cryptobriefing.com/crypto-com-scylladb-breach-transaction-data/"
     }
    ]
   },
   {
-   "cat": "Regelgeving",
-   "titel": "Binance-Konten in Frankreich, Spanien und Italien schließen heute, 31. Dezember",
-   "tekst": "Binance schließt betroffene Kundenkonten in Frankreich, Spanien, Italien und Polen mit Wirkung von heute, 31. Dezember 2026, weil es keine MiCA-Lizenz in der EU hat. Diese Konten erlaubten seit dem 1. Juli nur noch Auszahlungen, und verbliebene Guthaben zahlen seit dem 29. November eine monatliche Gebühr. Krypto auf einem solchen Konto kann nach den Binance-Bedingungen als inaktiv behandelt werden.",
-   "waarom": "Haben Sie noch Krypto auf einem schließenden Konto, zahlen Sie sie heute an einen lizenzierten Anbieter oder Ihre eigene Wallet aus und laden Sie Ihre Transaktionshistorie für die Steuer herunter.",
+   "cat": "Veiligheid",
+   "titel": "Bittensor-Bericht: verpasster Sicherheitsfix, bisher 108.000 TAO zurückgezahlt",
+   "tekst": "In seinem Bericht am Donnerstag, 31. Dezember 2026, sagte Bittensor, der Diebstahl von etwa 229.157 TAO am 30. Dezember habe einen Fehler in RISC-Zero-Software genutzt, für den am 15. Dezember ein Fix veröffentlicht, aber nie eingespielt wurde. Die freiwillige Rückzahlung beträgt inzwischen 108.000 TAO, etwa 47 % des Entwendeten, Coinbase wurde vollständig erstattet und der Rest wird in den kommenden Wochen erwartet; etwa 158.994 TAO, die über Bridges abflossen, waren noch nicht zurückgeholt.",
+   "waarom": "Die Rückzahlung ist hier freiwillig, keine Garantie, auf die Sie sich anderswo verlassen können. Halten Sie nur das Nötige auf einem einzigen Netzwerk oder einer Plattform und misstrauen Sie jedem, der eine Erstattung im Tausch gegen Ihre Wallet-Schlüssel verspricht.",
    "bronnen": [
     {
-     "naam": "BeInCrypto – Binance EU accounts close December 31",
-     "url": "https://beincrypto.com/binance-eu-accounts-close-december-31/"
-    }
-   ]
-  },
-  {
-   "cat": "Regelgeving",
-   "land": "GB",
-   "titel": "Britische Plattformen: Frist für Steuer-Selbstzertifizierung heute, erster Bericht bis 31. Mai 2027",
-   "tekst": "Britische Kryptoplattformen mussten bis heute, 31. Dezember 2026, eine gültige Steuer-Selbstzertifizierung der Kunden einsammeln, die am 1. Januar 2026 bereits ein Konto hatten, nach dem Cryptoasset Reporting Framework. HMRC sagt, die ersten Berichte über die Aktivität von 2026 seien bis zum 31. Mai 2027 fällig und Strafen könnten bis zu 300 Pfund pro Nutzer betragen. Das Formular erklärt Ihre Gewinne nicht: britische Steuer auf Krypto-Einkünfte und -Gewinne läuft weiterhin über Self Assessment bis zum 31. Januar 2027.",
-   "waarom": "Fragt Ihre britische Plattform Steuerdaten ab, füllen Sie das Formular in der offiziellen App aus; bewahren Sie auch eigene Unterlagen auf, denn der Plattformbericht ist nicht Ihre Steuererklärung.",
-   "bronnen": [
-    {
-     "naam": "GOV.UK – reporting cryptoasset user and transaction data",
-     "url": "https://www.gov.uk/guidance/reporting-cryptoasset-user-and-transaction-data"
+     "naam": "TAO Media – Bittensor postmortem and restitution, 31 December 2026",
+     "url": "https://www.tao.media/bittensor-details-missed-risc-zero-patch-as-restitution-reaches-108000-tao/"
     },
     {
-     "naam": "GOV.UK – HMRC penalties overview",
-     "url": "https://www.gov.uk/hmrc-internal-manuals/international-exchange-of-information/ieim8000620"
+     "naam": "Cryptonews – Bittensor repayment, 31 December 2026",
+     "url": "https://cryptonews.mobile/news/bittensor-wtao-depeg-suspected-exploit"
     }
    ]
   }
