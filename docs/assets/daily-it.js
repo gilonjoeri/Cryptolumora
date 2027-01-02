@@ -2,96 +2,96 @@
    Riassunto con parole nostre più fonti. Nessun consiglio di acquisto o vendita.
    Il campo "cat" mantiene la chiave olandese; "land" limita una notizia a un paese. */
 window.CB_DAG = {
- "datum": "venerdì 1° gennaio 2027",
- "iso": "2027-01-01",
- "titel": "Bitcoin di nuovo sotto 50.000 $, scadenza DAC8 oggi, avviso dati di Crypto.com",
- "kort": "Bitcoin è sceso nelle prime ore di venerdì a circa 49.347 $, il 3,5% in meno in 24 ore, con ether a circa 1.601 $ e il sentiment invariato a 19, ancora in paura estrema. Oggi, 1° gennaio, le piattaforme UE devono avere le autocertificazioni fiscali dei clienti arrivati prima del 2026 secondo DAC8, e Crypto.com ha avvertito il 31 dicembre che dati di transazioni Exchange potrebbero essere stati esposti tramite un fornitore. Le crypto restano rischiose: i prezzi possono cadere forte e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
- "cijfers": [
-  {
-   "label": "Bitcoin",
-   "waarde": "≈ 49.347 $",
-   "sub": "1° gen. 07:50 CET · −3,5% in 24 ore"
-  },
-  {
-   "label": "Ether",
-   "waarde": "≈ 1.601 $",
-   "sub": "1° gen. 07:50 CET · −2,8% in 24 ore"
-  },
-  {
-   "label": "Mercato crypto totale",
-   "waarde": "≈ 1,81 bilioni $",
-   "sub": "1° gen. 07:00 CET · −3,1% in 24 ore"
-  },
-  {
-   "label": "Sentiment",
-   "waarde": "19 · paura estrema",
-   "sub": "Indice Fear & Greed, 1° gen."
-  }
- ],
- "items": [
-  {
-   "cat": "Markt",
-   "titel": "Bitcoin di nuovo sotto 50.000 $ la mattina di Capodanno, sentiment a 19",
-   "tekst": "Bitcoin quotava venerdì mattina alle 07:50 CET circa 49.347 $, il 3,5% in meno in 24 ore dopo un intervallo tra 48.948 e 51.287 $. Ether è sceso del 2,8% a circa 1.601 $ e il mercato crypto totale valeva circa 1,81 bilioni $ alle 07:00 CET, il 3,1% in meno. L'indice Fear & Greed è rimasto a 19, ancora in paura estrema.",
-   "waarom": "Il balzo sopra 51.000 $ di giovedì è già svanito, quindi un solo giorno di salita dice poco. Controlla l'orario di qualsiasi prezzo prima di agire e usa solo denaro che puoi davvero permetterti di perdere.",
-   "bronnen": [
-    {
-     "naam": "AltVerdict – crypto market, 1 January 2027",
-     "url": "https://altverdict.com/wrap/2027-01-01/"
-    },
-    {
-     "naam": "Bitcoins News – market sentiment, 1 January 2027",
-     "url": "https://bitcoinsnews.com/crypto-market-sentiment-2027-01-01-112321"
-    }
-   ]
-  },
-  {
-   "cat": "Regelgeving",
-   "titel": "La scadenza DAC8 è oggi: le piattaforme UE devono avere i tuoi dati fiscali",
-   "tekst": "Da oggi, 1° gennaio 2027, le piattaforme crypto nell'UE devono avere un'autocertificazione fiscale dai clienti che avevano già un conto il 31 dicembre 2025, secondo la direttiva DAC8. Un conto non viene congelato automaticamente oggi: la direttiva richiede due solleciti e almeno 60 giorni dalla prima richiesta prima che una piattaforma debba bloccare le transazioni da comunicare. Le piattaforme presenteranno le prime comunicazioni, sull'attività del 2026, nel corso del 2027 e le autorità fiscali scambieranno quei dati entro il 30 settembre 2027.",
-   "waarom": "Se la tua piattaforma chiede ancora dati fiscali, compila il modulo solo nell'app o nel sito ufficiale e scarica ora la cronologia delle transazioni 2026, così i tuoi dati corrispondono a quelli comunicati.",
-   "bronnen": [
-    {
-     "naam": "CoinDesk – exchanges warn European users, 30 December 2026",
-     "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
-    },
-    {
-     "naam": "The Legation Times – DAC8 deadline arrives, 1 January 2027",
-     "url": "https://thelegationtimes.com/en/eu-crypto-platforms-dac8-deadline-existing-users-tax-residence-20270101-8493/"
-    }
-   ]
-  },
-  {
-   "cat": "Veiligheid",
-   "titel": "Crypto.com: dati di transazioni Exchange forse esposti",
-   "tekst": "Crypto.com ha detto giovedì 31 dicembre 2026 che dati di transazioni dei suoi clienti Exchange potrebbero essere stati toccati da un incidente di sicurezza presso il fornitore di database ScyllaDB, dove un attaccante è entrato tra il 16 e il 19 dicembre. L'azienda dice di aver contattato tutti i clienti potenzialmente coinvolti, che i fondi dei clienti non sono mai stati a rischio e che password e dati carta non sono toccati; non ha detto quanti clienti sono coinvolti.",
-   "waarom": "Dati di transazioni nelle mani sbagliate rendono possibile un phishing convincente. Verifica ogni messaggio nell'app ufficiale, non condividere mai codici o password e diffida in particolare di avvisi fiscali o di sicurezza inattesi.",
-   "bronnen": [
-    {
-     "naam": "crypto.news – Crypto.com warns of possible data exposure, 31 December 2026",
-     "url": "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
-    },
-    {
-     "naam": "Crypto Briefing – Crypto.com ScyllaDB breach, 31 December 2026",
-     "url": "https://cryptobriefing.com/crypto-com-scylladb-breach-transaction-data/"
-    }
-   ]
-  },
-  {
-   "cat": "Veiligheid",
-   "titel": "Rapporto Bittensor: correzione di sicurezza mancata, 108.000 TAO già restituiti",
-   "tekst": "Nel suo rapporto di giovedì 31 dicembre 2026, Bittensor ha detto che il furto di circa 229.157 TAO il 30 dicembre ha usato un difetto del software RISC Zero per cui una correzione era stata pubblicata il 15 dicembre ma mai applicata. La restituzione volontaria ha raggiunto 108.000 TAO, circa il 47% di quanto sottratto, Coinbase è stata rimborsata per intero e il resto è atteso nelle prossime settimane; circa 158.994 TAO usciti tramite bridge non erano stati recuperati.",
-   "waarom": "La restituzione qui è volontaria, non una garanzia su cui contare altrove. Tieni solo ciò che ti serve su una sola rete o piattaforma e diffida di chi promette un rimborso in cambio delle chiavi del tuo portafoglio.",
-   "bronnen": [
-    {
-     "naam": "TAO Media – Bittensor postmortem and restitution, 31 December 2026",
-     "url": "https://www.tao.media/bittensor-details-missed-risc-zero-patch-as-restitution-reaches-108000-tao/"
-    },
-    {
-     "naam": "Cryptonews – Bittensor repayment, 31 December 2026",
-     "url": "https://cryptonews.mobile/news/bittensor-wtao-depeg-suspected-exploit"
-    }
-   ]
-  }
- ]
-};
+  "datum": "sabato 2 gennaio 2027",
+  "iso": "2027-01-02",
+  "titel": "Bitcoin sotto 47.000 $ dopo gli attacchi all'Iran, exploit su Relay, scadenza UE sulle stablecoin vicina",
+  "kort": "Bitcoin è sceso sabato mattina a circa 46.933 $, il 4,9% in meno in 24 ore, dopo che Stati Uniti e Israele hanno colpito l'Iran venerdì sera, con ether a circa 1.531 $ e il sentiment sceso a 12, paura estrema. Il servizio cross-chain Relay si è fermato il 1° gennaio dopo un presunto exploit di circa 12 milioni di dollari, e le piattaforme UE devono chiudere entro l'8 gennaio le stablecoin che non rispettano MiCA. Le crypto restano rischiose: i prezzi possono cadere forte e puoi perdere i tuoi soldi. Questa è informazione, non consulenza sugli investimenti.",
+  "cijfers": [
+   {
+    "label": "Bitcoin",
+    "waarde": "≈ 46.933 $",
+    "sub": "2 gen 08:06 CET · −4,9% in 24 ore"
+   },
+   {
+    "label": "Ether",
+    "waarde": "≈ 1.531 $",
+    "sub": "2 gen mattina · −3,7% in 24 ore"
+   },
+   {
+    "label": "Mercato crypto totale",
+    "waarde": "≈ 1,76 trilioni $",
+    "sub": "2 gen presto · −5,6% in 24 ore"
+   },
+   {
+    "label": "Sentiment",
+    "waarde": "12 · paura estrema",
+    "sub": "Indice Fear & Greed, 2 gen"
+   }
+  ],
+  "items": [
+   {
+    "cat": "Markt",
+    "titel": "Bitcoin sotto 47.000 $ dopo gli attacchi di Stati Uniti e Israele all'Iran",
+    "tekst": "Bitcoin valeva circa 46.933 $ sabato 2 gennaio alle 08:06 CET, il 4,9% in meno in 24 ore, dopo che Stati Uniti e Israele hanno lanciato nuovi attacchi contro l'Iran venerdì sera 1° gennaio. Ether è sceso di circa il 3,7% a circa 1.531 $, il mercato crypto totale ha perso circa il 5,6% a circa 1,76 trilioni di dollari, e le chiusure forzate di scommesse a leva hanno raggiunto circa 516 milioni di dollari in 24 ore, soprattutto scommesse al rialzo. L'indice Fear & Greed è caduto a 12, in piena paura estrema, contro 19 venerdì.",
+    "waarom": "Le borse statunitensi e i fondi bitcoin spot erano chiusi venerdì e riaprono lunedì 4 gennaio, quindi le crypto hanno reagito per prime in scambi festivi poco liquidi. Controlla l'orario di ogni prezzo prima di agire e non lasciare che un titolo del fine settimana ti spinga a una decisione affrettata.",
+    "bronnen": [
+     {
+      "naam": "EnterTheCrypto – briefing del giorno, 2 gennaio 2027",
+      "url": "https://www.enterthecrypto.com/articles/daily-brief-2027-01-02"
+     },
+     {
+      "naam": "CoinDoo – gli attacchi all'Iran colpiscono le crypto, 2 gennaio 2027",
+      "url": "https://coindoo.com/us-israel-strikes-on-iran-hit-crypto-with-wall-street-closed/"
+     }
+    ]
+   },
+   {
+    "cat": "Veiligheid",
+    "titel": "Relay si ferma dopo un presunto exploit, perdita stimata in circa 12 milioni di dollari",
+    "tekst": "Relay, il servizio cross-chain che molti wallet usano per scambiare tra blockchain, ha sospeso i servizi su tutte le chain supportate venerdì 1° gennaio 2027 dopo un presunto exploit. L'investigatore ZachXBT ha prima stimato circa 10,9 milioni di dollari persi; Relay ha poi indicato un totale di circa 12 milioni, soprattutto capitale dei solver usato per completare gli scambi, e ha detto che i fondi degli utenti non erano a rischio e che non serviva revocare le approvazioni. Entro sabato la maggior parte delle chain veniva ripristinata, con un rapporto completo ancora promesso e la causa non ancora confermata.",
+    "waarom": "Se uno scambio nel tuo wallet fallisce o una rotta sparisce, aspetta l'aggiornamento ufficiale invece di seguire link a bridge inviati da sconosciuti. Non riutilizzare mai un vecchio indirizzo di deposito se il servizio ne chiede uno nuovo, e considera truffa ogni offerta di rimborso che chiede le tue chiavi.",
+    "bronnen": [
+     {
+      "naam": "Cointelegraph – Relay si ferma dopo un presunto exploit, 1° gennaio 2027",
+      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     },
+     {
+      "naam": "The Onchain Diary – stima della perdita di Relay, 2 gennaio 2027",
+      "url": "https://theonchaindiary.com/articles/relay-protocol-hack/"
+     }
+    ]
+   },
+   {
+    "cat": "Bedrijven",
+    "titel": "I fondi bitcoin statunitensi nel 2026 primo anno di deflussi netti: 7,29 miliardi di dollari",
+    "tekst": "I fondi bitcoin spot statunitensi (ETF) hanno registrato 7,29 miliardi di dollari di deflussi netti nel 2026, il loro primo anno solare di prelievi netti dal lancio nel gennaio 2024, secondo i calcoli di Cointelegraph su dati Farside pubblicati il 1° gennaio 2027. La svolta è arrivata tardi: dopo 453,9 milioni di dollari di afflussi netti fino a ottobre, gli investitori hanno ritirato un record di 6,2 miliardi a novembre e 1,54 miliardi a dicembre. Bitcoin ha chiuso il 2026 a 49.320 $, oltre il 43% in meno nell'anno.",
+    "waarom": "Sono fondi statunitensi, non prodotti che puoi semplicemente comprare in Belgio o nel resto dell'UE, ma i loro flussi mostrano grandi investitori che riducono l'esposizione. Usali come contesto sull'umore del mercato, non come un segnale da copiare, e tieni presenti i tuoi limiti di rischio.",
+    "bronnen": [
+     {
+      "naam": "Cointelegraph – gli ETF bitcoin chiudono il 2026 con deflussi netti, 1° gennaio 2027",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     },
+     {
+      "naam": "The Bull Signal – gli ETF bitcoin spot statunitensi nel 2026, 1° gennaio 2027",
+      "url": "https://thebullsignal.com/news/us-spot-bitcoin-etfs-end-2026-with-7-29-billion-in-net-outflows/"
+     }
+    ]
+   },
+   {
+    "cat": "Regelgeving",
+    "titel": "Scadenza 8 gennaio: le piattaforme UE devono chiudere le stablecoin non-MiCA",
+    "tekst": "Le piattaforme crypto autorizzate nell'UE hanno tempo fino a venerdì 8 gennaio 2027 per chiudere i servizi rimasti sulle stablecoin che non rispettano MiCA, tre mesi dopo il parere dell'ESMA dell'8 ottobre 2026. L'ESMA si aspetta che le imprese interrompano servizi come negoziazione, custodia e trasferimenti di quei token per i clienti UE, con solo una chiusura limitata: vendere, convertire, prelevare o custodire le posizioni esistenti. Il parere non nomina alcun token, ma l'USDT di Tether non ha un'autorizzazione MiCA, mentre USDC ed EURC di Circle sono emessi con una licenza francese di moneta elettronica.",
+    "waarom": "Se detieni ancora USDT o una stablecoin simile su una piattaforma UE, leggi il suo messaggio ufficiale prima dell'8 gennaio e decidi nell'app ufficiale se convertire o prelevare. Possedere la moneta in sé non è l'obiettivo di questa scadenza; lo sono i servizi che la circondano.",
+    "bronnen": [
+     {
+      "naam": "BSCN – piattaforme UE e stablecoin non-MiCA, 2 gennaio 2027",
+      "url": "https://bsc.news/news/eu-crypto-exchanges-non-mica-stablecoins"
+     },
+     {
+      "naam": "Rumos – la scadenza UE sulle stablecoin spiegata, 31 dicembre 2026",
+      "url": "https://rumos.eu/news/eu-stablecoin-deadline-8-january-2027-explained"
+     }
+    ]
+   }
+  ]
+ };

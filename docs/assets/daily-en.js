@@ -2,96 +2,96 @@
    Our own summary plus sources. No buy or sell advice.
    The field "cat" keeps the Dutch category key; "land" limits a story to one country. */
 window.CB_DAG = {
- datum: "Friday 1 January 2027",
- iso: "2027-01-01",
- titel: "Bitcoin back below $50,000, DAC8 tax-data deadline today, Crypto.com data warning",
- kort: "Bitcoin fell to about $49,347 early on Friday, down 3.5% in 24 hours, with Ether at about $1,601 and sentiment unchanged at 19, still extreme fear. Today, 1 January, EU platforms must hold tax self-certifications from customers who joined before 2026 under DAC8, and Crypto.com warned on 31 December that Exchange transaction data may have been exposed through a supplier. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
- cijfers: [
-  {
-   label: "Bitcoin",
-   waarde: "≈ $49,347",
-   sub: "1 Jan 07:50 CET · −3.5% in 24h"
-  },
-  {
-   label: "Ether",
-   waarde: "≈ $1,601",
-   sub: "1 Jan 07:50 CET · −2.8% in 24h"
-  },
-  {
-   label: "Total crypto market",
-   waarde: "≈ $1.81 trillion",
-   sub: "1 Jan 07:00 CET · −3.1% in 24h"
-  },
-  {
-   label: "Sentiment",
-   waarde: "19 · extreme fear",
-   sub: "Fear & Greed index, 1 Jan"
-  }
- ],
- items: [
-  {
-   cat: "Markt",
-   titel: "Bitcoin back below $50,000 on New Year's morning, sentiment at 19",
-   tekst: "Bitcoin traded at about $49,347 on Friday morning at 07:50 CET, down 3.5% in 24 hours after a range between $48,948 and $51,287. Ether fell 2.8% to about $1,601 and the total crypto market was about $1.81 trillion at 07:00 CET, down 3.1%. The Fear & Greed index stayed at 19, still in extreme fear.",
-   waarom: "Thursday's jump above $51,000 has already faded, so a single day's rise says little. Check the time of any price before you act, and only use money you can truly afford to lose.",
-   bronnen: [
-    {
-     naam: "AltVerdict – crypto market, 1 January 2027",
-     url: "https://altverdict.com/wrap/2027-01-01/"
-    },
-    {
-     naam: "Bitcoins News – market sentiment, 1 January 2027",
-     url: "https://bitcoinsnews.com/crypto-market-sentiment-2027-01-01-112321"
-    }
-   ]
-  },
-  {
-   cat: "Regelgeving",
-   titel: "DAC8 deadline is today: EU platforms must hold your tax details",
-   tekst: "From today, 1 January 2027, crypto platforms in the EU must hold a tax self-certification from customers who already had an account on 31 December 2025, under the DAC8 directive. An account is not frozen automatically today: the directive requires two reminders and at least 60 days after the first request before a platform must block reportable transactions. Platforms file their first reports, covering 2026 activity, during 2027, and tax authorities exchange that data by 30 September 2027.",
-   waarom: "If your platform still asks for tax details, fill in the form in the official app or website only, and download your 2026 transaction history now so your own records match what is reported.",
-   bronnen: [
-    {
-     naam: "CoinDesk – exchanges warn European users, 30 December 2026",
-     url: "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
-    },
-    {
-     naam: "The Legation Times – DAC8 deadline arrives, 1 January 2027",
-     url: "https://thelegationtimes.com/en/eu-crypto-platforms-dac8-deadline-existing-users-tax-residence-20270101-8493/"
-    }
-   ]
-  },
-  {
-   cat: "Veiligheid",
-   titel: "Crypto.com: Exchange transaction data may have been exposed",
-   tekst: "Crypto.com said on Thursday 31 December 2026 that transaction data of its Exchange customers may have been affected by a security incident at database supplier ScyllaDB, where an attacker got in between 16 and 19 December. The company says it has contacted all potentially affected customers, that customer funds were never at risk, and that passwords and card details were not affected; it has not said how many customers are involved.",
-   waarom: "Transaction data in the wrong hands makes convincing phishing possible. Verify any message inside the official app, never share codes or passwords, and treat unexpected tax or security warnings with extra suspicion.",
-   bronnen: [
-    {
-     naam: "crypto.news – Crypto.com warns of possible data exposure, 31 December 2026",
-     url: "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
-    },
-    {
-     naam: "Crypto Briefing – Crypto.com ScyllaDB breach, 31 December 2026",
-     url: "https://cryptobriefing.com/crypto-com-scylladb-breach-transaction-data/"
-    }
-   ]
-  },
-  {
-   cat: "Veiligheid",
-   titel: "Bittensor postmortem: missed security fix, 108,000 TAO repaid so far",
-   tekst: "In its postmortem on Thursday 31 December 2026, Bittensor said the 30 December theft of about 229,157 TAO used a flaw in RISC Zero software for which a fix had been published on 15 December but never applied. Voluntary restitution has reached 108,000 TAO, about 47% of what was drained, Coinbase has been fully reimbursed, and the rest is expected over the coming weeks; about 158,994 TAO that left through bridges had not been recovered.",
-   waarom: "Repayment here is voluntary, not a guarantee you can count on elsewhere. Keep only what you need on any one network or platform, and be wary of anyone promising a refund in exchange for your wallet keys.",
-   bronnen: [
-    {
-     naam: "TAO Media – Bittensor postmortem and restitution, 31 December 2026",
-     url: "https://www.tao.media/bittensor-details-missed-risc-zero-patch-as-restitution-reaches-108000-tao/"
-    },
-    {
-     naam: "Cryptonews – Bittensor repayment, 31 December 2026",
-     url: "https://cryptonews.mobile/news/bittensor-wtao-depeg-suspected-exploit"
-    }
-   ]
-  }
- ]
-};
+  datum: "Saturday 2 January 2027",
+  iso: "2027-01-02",
+  titel: "Bitcoin below $47,000 after strikes on Iran, Relay exploit, EU stablecoin deadline near",
+  kort: "Bitcoin fell to about $46,933 on Saturday morning, down 4.9% in 24 hours, after the United States and Israel struck Iran on Friday evening, with Ether at about $1,531 and sentiment down to 12, extreme fear. Cross-chain service Relay halted on 1 January after a suspected exploit of about $12 million, and EU platforms face an 8 January deadline to wind down stablecoins that do not meet MiCA. Crypto stays risky: prices can fall sharply and you can lose your money. This is information, not investment advice.",
+  cijfers: [
+   {
+    label: "Bitcoin",
+    waarde: "≈ $46,933",
+    sub: "2 Jan 08:06 CET · −4.9% in 24h"
+   },
+   {
+    label: "Ether",
+    waarde: "≈ $1,531",
+    sub: "2 Jan morning · −3.7% in 24h"
+   },
+   {
+    label: "Total crypto market",
+    waarde: "≈ $1.76 trillion",
+    sub: "2 Jan early · −5.6% in 24h"
+   },
+   {
+    label: "Sentiment",
+    waarde: "12 · extreme fear",
+    sub: "Fear & Greed index, 2 Jan"
+   }
+  ],
+  items: [
+   {
+    cat: "Markt",
+    titel: "Bitcoin below $47,000 after US and Israeli strikes on Iran",
+    tekst: "Bitcoin traded at about $46,933 on Saturday 2 January at 08:06 CET, down 4.9% in 24 hours, after the United States and Israel launched new strikes on Iran on Friday evening 1 January. Ether fell about 3.7% to roughly $1,531, the total crypto market dropped about 5.6% to roughly $1.76 trillion, and forced closures of leveraged bets reached about $516 million in 24 hours, mostly bets on a rise. The Fear & Greed index fell to 12, deep in extreme fear, from 19 on Friday.",
+    waarom: "US stock markets and spot bitcoin funds were closed on Friday and reopen on Monday 4 January, so crypto reacted first in thin holiday trading. Check the time of any price before you act, and do not let a weekend headline push you into a hurried decision.",
+    bronnen: [
+     {
+      naam: "EnterTheCrypto – daily brief, 2 January 2027",
+      url: "https://www.enterthecrypto.com/articles/daily-brief-2027-01-02"
+     },
+     {
+      naam: "CoinDoo – strikes on Iran hit crypto, 2 January 2027",
+      url: "https://coindoo.com/us-israel-strikes-on-iran-hit-crypto-with-wall-street-closed/"
+     }
+    ]
+   },
+   {
+    cat: "Veiligheid",
+    titel: "Relay halts after suspected exploit, loss estimated at about $12 million",
+    tekst: "Cross-chain service Relay, which many wallets use to swap between blockchains, suspended services on all supported chains on Friday 1 January 2027 after a suspected exploit. Investigator ZachXBT first estimated about $10.9 million lost; Relay later put the total at around $12 million, mostly solver capital used to fill swaps, and said no user funds were at risk and users did not need to revoke approvals. Most chains were being restored by Saturday, with a full post-mortem still promised and the cause not yet confirmed.",
+    waarom: "If a swap in your wallet fails or a route disappears, wait for the official status update instead of following bridge links sent by strangers. Never reuse an old deposit address if the service asks for a fresh one, and treat refund offers asking for your keys as scams.",
+    bronnen: [
+     {
+      naam: "Cointelegraph – Relay halts amid suspected exploit, 1 January 2027",
+      url: "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     },
+     {
+      naam: "The Onchain Diary – Relay loss estimate, 2 January 2027",
+      url: "https://theonchaindiary.com/articles/relay-protocol-hack/"
+     }
+    ]
+   },
+   {
+    cat: "Bedrijven",
+    titel: "US bitcoin funds saw first year of net outflows in 2026: $7.29 billion",
+    tekst: "US spot bitcoin exchange-traded funds recorded $7.29 billion in net outflows in 2026, their first calendar year of net withdrawals since launching in January 2024, Cointelegraph calculated from Farside data on 1 January 2027. The turn came late: after $453.9 million of net inflows through October, investors pulled a record $6.2 billion in November and $1.54 billion in December. Bitcoin closed 2026 at $49,320, down more than 43% over the year.",
+    waarom: "These are US funds, not products you can simply buy in Belgium or elsewhere in the EU, but their flows show large investors reducing exposure. Use them as background on mood, not as a signal to copy, and keep your own risk limits in view.",
+    bronnen: [
+     {
+      naam: "Cointelegraph – bitcoin ETFs end 2026 with net outflows, 1 January 2027",
+      url: "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     },
+     {
+      naam: "The Bull Signal – US spot bitcoin ETFs in 2026, 1 January 2027",
+      url: "https://thebullsignal.com/news/us-spot-bitcoin-etfs-end-2026-with-7-29-billion-in-net-outflows/"
+     }
+    ]
+   },
+   {
+    cat: "Regelgeving",
+    titel: "8 January deadline: EU platforms must wind down non-MiCA stablecoins",
+    tekst: "EU-authorised crypto platforms have until Friday 8 January 2027 to clear remaining services in stablecoins that do not meet MiCA, three months after ESMA's opinion of 8 October 2026. ESMA expects firms to stop services such as trading, custody and transfers for those tokens for EU clients, with only a limited wind-down left: selling, converting, withdrawing or safeguarding existing holdings. The opinion names no token, but Tether's USDT has no MiCA authorisation, while Circle's USDC and EURC are issued under a French e-money licence.",
+    waarom: "If you still hold USDT or a similar stablecoin on an EU platform, read its official message before 8 January and decide in the official app whether to convert or withdraw. Owning the coin itself is not the target of this deadline; the services around it are.",
+    bronnen: [
+     {
+      naam: "BSCN – EU exchanges and non-MiCA stablecoins, 2 January 2027",
+      url: "https://bsc.news/news/eu-crypto-exchanges-non-mica-stablecoins"
+     },
+     {
+      naam: "Rumos – EU stablecoin deadline explained, 31 December 2026",
+      url: "https://rumos.eu/news/eu-stablecoin-deadline-8-january-2027-explained"
+     }
+    ]
+   }
+  ]
+ };
